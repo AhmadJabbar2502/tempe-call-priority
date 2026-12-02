@@ -1,0 +1,31 @@
+Raw: 556,464 rows x 45 columns
+Removed 35,545 rows: Priority 0 (no priority recorded, Jan-Jun 2022)
+Removed      1 rows: Priority 7 (only one call)
+Removed    103 rows: Missing InitialCaseType
+Removed 14 after-the-call columns: ['FinalCaseType', 'FinalCaseTypeTrans', 'FinalCaseTypeGroup', 'CallType', 'CallCategory', 'UnitID1', 'UnitID2', 'UnitID3', 'ReportFlag', 'CaseStatus', 'ClearedBy', 'ClearedByTrans', 'CreatedOn', 'LastEditedOn']
+Removed 13 other columns: ['HowReceived', 'XCoordinate', 'YCoordinate', 'Latitude', 'Longitude', 'Grid', 'CensusTractID', 'ParkName', 'NeighborhoodName', 'ObfuscatedAddress', 'OccurrenceDatePart', 'OccurrenceWeek', 'OBJECTID']
+Filled      0 missing Zone with 'Unknown'
+Filled 13,740 missing ReportBeat with 'Unknown'
+Filled 13,740 missing ReportDistrict with 'Unknown'
+Filled 11,228 missing CharacterArea with 'Unknown'
+Filled  7,792 missing PostalCode with 'Unknown'
+Filled 245,556 missing PlaceName with 'No place name'
+Grouped 1,570 calls of 49 rare call types into 'OTHER' (kept 144 types)
+Grouped 78,383 calls at rare places into 'Other place' (kept 314 places)
+Clean: 520,815 rows x 19 columns
+Columns: ['PrimaryKey', 'OccurrenceDatetime', 'OccurrenceYear', 'OccurrenceMonth', 'OccurrenceHour', 'OccurrenceWeekday', 'InitialCaseType', 'Priority', 'Zone', 'PlaceName', 'CharacterArea', 'ReportDistrict', 'ReportBeat', 'PostalCode', 'CallReceivedType', 'CallReceivedGroup', 'InitialCaseTypeTrans', 'InitialCaseTypeGroup', 'PartOfDay']
+
+train 2022-2023: 250,281 rows
+val   2024-2024: 136,073 rows
+test  2025-2025: 134,461 rows
+
+Priority share by split (%):
+          train   val  test
+Priority                   
+1           2.6   2.7   2.4
+2          67.2  65.8  67.2
+3          15.8  16.0  14.9
+4           7.0   8.7   9.3
+5           5.8   5.3   4.3
+6           0.1   0.2   0.4
+9           1.5   1.4   1.6

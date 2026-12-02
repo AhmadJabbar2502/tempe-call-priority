@@ -1,0 +1,115 @@
+Rows: 556,464   Columns: 45
+Duplicate PrimaryKey: 0
+Date range: 2022-01-01 00:00:10 -> 2025-12-31 23:59:12
+
+== Rows per year ==
+OccurrenceYear
+2022    138581
+2023    147347
+2024    136074
+2025    134462
+
+== Priority by year (counts) ==
+OccurrenceYear    2022    2023    2024    2025     All
+Priority                                              
+0                35545       0       0       0   35545
+1                 2762    3653    3657    3201   13273
+2                66951  101312   89517   90346  348126
+3                17682   21828   21725   20095   81330
+4                 6984   10598   11841   12456   41879
+5                 6724    7892    7163    5734   27513
+6                  155     196     309     476    1136
+7                    0       1       0       0       1
+9                 1778    1867    1862    2154    7661
+All             138581  147347  136074  134462  556464
+
+== Priority 0 by year-month (0 = no priority recorded) ==
+OccurrenceYear  OccurrenceMonth
+2022            1                  7012
+                2                  6007
+                3                  7113
+                4                  7217
+                5                  7126
+                6                  1070
+
+== Priority share, excluding 0 (%) ==
+Priority
+1     2.55
+2    66.83
+3    15.61
+4     8.04
+5     5.28
+6     0.22
+7     0.00
+9     1.47
+
+== Proposal columns present? ==
+all present
+Columns not in proposal: ['CallCategory', 'CallType', 'CaseStatus', 'ClearedBy', 'ClearedByTrans', 'CreatedOn', 'FinalCaseType', 'FinalCaseTypeGroup', 'FinalCaseTypeTrans', 'LastEditedOn', 'NeighborhoodName', 'OBJECTID', 'ObfuscatedAddress', 'ParkName', 'PlaceName', 'ReportFlag', 'UnitID1', 'UnitID2', 'UnitID3', 'XCoordinate', 'YCoordinate']
+Post-dispatch (leaky) columns to exclude from features: ['FinalCaseType', 'FinalCaseTypeTrans', 'FinalCaseTypeGroup', 'CaseStatus', 'ClearedBy', 'ClearedByTrans', 'ReportFlag', 'UnitID1', 'UnitID2', 'UnitID3', 'CallType', 'CallCategory', 'CreatedOn', 'LastEditedOn']
+
+== Null / blank rate per proposal column (%) ==
+Longitude               9.44
+Latitude                9.44
+ReportBeat              2.64
+ReportDistrict          2.64
+CharacterArea           2.15
+PostalCode              1.49
+Grid                    0.39
+InitialCaseType         0.02
+InitialCaseTypeTrans    0.02
+CensusTractID           0.01
+CallReceivedGroup       0.00
+CallReceivedType        0.00
+HowReceived             0.00
+PrimaryKey              0.00
+OccurrenceDatetime      0.00
+Zone                    0.00
+InitialCaseTypeGroup    0.00
+OccurrenceDatePart      0.00
+OccurrenceWeekday       0.00
+OccurrenceWeek          0.00
+OccurrenceHour          0.00
+OccurrenceMonth         0.00
+OccurrenceYear          0.00
+Priority                0.00
+
+== Cardinality of categorical features ==
+  InitialCaseType          194
+  InitialCaseTypeTrans      92
+  InitialCaseTypeGroup      15
+  HowReceived               13
+  CallReceivedType          13
+  CallReceivedGroup          2
+  Zone                      26
+  Grid                     422
+  ReportBeat                12
+  ReportDistrict             2
+  CharacterArea              8
+  PostalCode                 8
+  CensusTractID            448
+  OccurrenceDatePart        31
+  OccurrenceWeekday          7
+
+== How received (CallReceivedGroup / HowReceived) ==
+CallReceivedGroup
+Community Generated    383896
+Officer Initiated      172568
+HowReceived
+T    251843
+S    172568
+9    131754
+R       139
+I        67
+Z        38
+A        16
+X        14
+P        11
+N         7
+F         4
+M         2
+C         1
+
+== Quick baseline preview: majority priority per InitialCaseType ==
+  train 2022-23 -> validate 2024: accuracy 0.950, balanced accuracy 0.814
+  always-predict-2: balanced accuracy 0.143

@@ -1,0 +1,1151 @@
+{
+  "InitialCaseType": [
+    {
+      "InitialCaseType": "210",
+      "InitialCaseTypeTrans": "Robbery Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "211",
+      "InitialCaseTypeTrans": "Robbery Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "211A",
+      "InitialCaseTypeTrans": "Alarm Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "236",
+      "InitialCaseTypeTrans": "Threat Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "236R",
+      "InitialCaseTypeTrans": "Threat Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "237",
+      "InitialCaseTypeTrans": "Drugs Call",
+      "InitialCaseTypeGroup": "Drugs/Alcohol"
+    },
+    {
+      "InitialCaseType": "239",
+      "InitialCaseTypeTrans": "Fight Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "239F",
+      "InitialCaseTypeTrans": "Family Fight Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "240",
+      "InitialCaseTypeTrans": "Assault Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "240R",
+      "InitialCaseTypeTrans": "Assault Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "241",
+      "InitialCaseTypeTrans": "Endangerment Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "245",
+      "InitialCaseTypeTrans": "Assault Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "245R",
+      "InitialCaseTypeTrans": "Assault Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "261R",
+      "InitialCaseTypeTrans": "Rape Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "309R",
+      "InitialCaseTypeTrans": "Sexual Abuse Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "310R",
+      "InitialCaseTypeTrans": "Molesting Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "311",
+      "InitialCaseTypeTrans": "Indecent Exposure Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "313R",
+      "InitialCaseTypeTrans": "Child Neglect/Abuse Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "314",
+      "InitialCaseTypeTrans": "Child Custody Dispute Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "315",
+      "InitialCaseTypeTrans": "Forgery & Counterfeiting Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "315R",
+      "InitialCaseTypeTrans": "Forgery & Counterfeiting Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "315Z",
+      "InitialCaseTypeTrans": "Forgery & Counterfeiting Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "317",
+      "InitialCaseTypeTrans": "Soliciting Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "318",
+      "InitialCaseTypeTrans": "Fraud Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "319R",
+      "InitialCaseTypeTrans": "Loss Report Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "319Z",
+      "InitialCaseTypeTrans": "Loss Report Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "390",
+      "InitialCaseTypeTrans": "Drunk Disturbing Call",
+      "InitialCaseTypeGroup": "Drugs/Alcohol"
+    },
+    {
+      "InitialCaseType": "390D",
+      "InitialCaseTypeTrans": "Drunk Driver Call",
+      "InitialCaseTypeGroup": "Drugs/Alcohol"
+    },
+    {
+      "InitialCaseType": "390L",
+      "InitialCaseTypeTrans": "Liquor Violation Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "415A",
+      "InitialCaseTypeTrans": "Subject Disturbing/Harassing Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "415AZ",
+      "InitialCaseTypeTrans": "Subject Disturbing/Harassing Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "415E",
+      "InitialCaseTypeTrans": "Loud Music/Noise/Party Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "415H",
+      "InitialCaseTypeTrans": "Animal Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "415I",
+      "InitialCaseTypeTrans": "Disturbing Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "415J",
+      "InitialCaseTypeTrans": "Disturbing Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "415P",
+      "InitialCaseTypeTrans": "Loud Music/Noise/Party Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "416",
+      "InitialCaseTypeTrans": "Criminal Damage Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "416R",
+      "InitialCaseTypeTrans": "Criminal Damage Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "416Z",
+      "InitialCaseTypeTrans": "Criminal Damage Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "417D",
+      "InitialCaseTypeTrans": "Subject Disturbing/Harassing Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "417G",
+      "InitialCaseTypeTrans": "Subject W/ Weapon Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "417K",
+      "InitialCaseTypeTrans": "Subject W/ Weapon Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "418",
+      "InitialCaseTypeTrans": "Civil Matter/Standby/Dispute Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "418G",
+      "InitialCaseTypeTrans": "Unwanted Guest Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "418T",
+      "InitialCaseTypeTrans": "Trespassing Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "419",
+      "InitialCaseTypeTrans": "Criminal Information Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "419I",
+      "InitialCaseTypeTrans": "Identity Theft Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "419IZ",
+      "InitialCaseTypeTrans": "Identity Theft Call",
+      "InitialCaseTypeGroup": "Fraud"
+    },
+    {
+      "InitialCaseType": "419P",
+      "InitialCaseTypeTrans": "Fictitious Plates Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "419Z",
+      "InitialCaseTypeTrans": "Criminal Information Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "459",
+      "InitialCaseTypeTrans": "Burglary Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459A",
+      "InitialCaseTypeTrans": "Alarm Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459F",
+      "InitialCaseTypeTrans": "Theft/Burglary From Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459FR",
+      "InitialCaseTypeTrans": "Theft/Burglary From Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459FZ",
+      "InitialCaseTypeTrans": "Theft/Burglary From Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459N",
+      "InitialCaseTypeTrans": "Alarm Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459R",
+      "InitialCaseTypeTrans": "Burglary Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "459Z",
+      "InitialCaseTypeTrans": "Burglary Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487",
+      "InitialCaseTypeTrans": "Theft Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487B",
+      "InitialCaseTypeTrans": "Shoplifting Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487BR",
+      "InitialCaseTypeTrans": "Shoplifting Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487FR",
+      "InitialCaseTypeTrans": "Theft/Burglary From Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487FZ",
+      "InitialCaseTypeTrans": "Theft/Burglary From Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487R",
+      "InitialCaseTypeTrans": "Theft Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487V",
+      "InitialCaseTypeTrans": "Stolen Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487VR",
+      "InitialCaseTypeTrans": "Stolen Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "487Z",
+      "InitialCaseTypeTrans": "Theft Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "488",
+      "InitialCaseTypeTrans": "Recovered Stolen Property Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "488V",
+      "InitialCaseTypeTrans": "Recovered Stolen Vehicle Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "502",
+      "InitialCaseTypeTrans": "Citizen Assist Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "502A",
+      "InitialCaseTypeTrans": "Citizen Assist Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "502C",
+      "InitialCaseTypeTrans": "Citizen Assist Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "503",
+      "InitialCaseTypeTrans": "Violation Court Order Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "503P",
+      "InitialCaseTypeTrans": "Serve Court Order Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "503R",
+      "InitialCaseTypeTrans": "Violation Court Order Call",
+      "InitialCaseTypeGroup": "Domestic"
+    },
+    {
+      "InitialCaseType": "504",
+      "InitialCaseTypeTrans": "Illegal Dumping Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "505",
+      "InitialCaseTypeTrans": "Private Property Tow Violation Call",
+      "InitialCaseTypeGroup": "Vehicle"
+    },
+    {
+      "InitialCaseType": "506",
+      "InitialCaseTypeTrans": "City Code Violation Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "506F",
+      "InitialCaseTypeTrans": "City Code Violation Call",
+      "InitialCaseTypeGroup": "Code Violation"
+    },
+    {
+      "InitialCaseType": "507",
+      "InitialCaseTypeTrans": "Traffic Hazard Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "508",
+      "InitialCaseTypeTrans": "Traffic Condition Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "509",
+      "InitialCaseTypeTrans": "Traffic Condition Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "510",
+      "InitialCaseTypeTrans": "Vehicle Disturbance Call",
+      "InitialCaseTypeGroup": "Vehicle"
+    },
+    {
+      "InitialCaseType": "511",
+      "InitialCaseTypeTrans": "Traffic Hazard Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "585",
+      "InitialCaseTypeTrans": "Traffic Hazard Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "585M",
+      "InitialCaseTypeTrans": "Traffic Hazard Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "586",
+      "InitialCaseTypeTrans": "Illegal Parking Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "601",
+      "InitialCaseTypeTrans": "Missing Person/Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "601J",
+      "InitialCaseTypeTrans": "Missing Person/Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "601R",
+      "InitialCaseTypeTrans": "Runaway Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "602",
+      "InitialCaseTypeTrans": "Found Missing Person/Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "602J",
+      "InitialCaseTypeTrans": "Found Missing Person/Juvenile Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "602R",
+      "InitialCaseTypeTrans": "Returned Runaway Call",
+      "InitialCaseTypeGroup": "Juvenile"
+    },
+    {
+      "InitialCaseType": "647",
+      "InitialCaseTypeTrans": "Suspicious Person/Vehicle Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "647P",
+      "InitialCaseTypeTrans": "Suspicious Letter/Package Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "647V",
+      "InitialCaseTypeTrans": "Suspicious Person/Vehicle Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "651",
+      "InitialCaseTypeTrans": "Animal Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "651A",
+      "InitialCaseTypeTrans": "Animal Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "651C",
+      "InitialCaseTypeTrans": "Animal Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "651H",
+      "InitialCaseTypeTrans": "Animal Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "900",
+      "InitialCaseTypeTrans": "Check Welfare Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "901",
+      "InitialCaseTypeTrans": "Injured/Sick Person Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "901A",
+      "InitialCaseTypeTrans": "Attempted Suicide Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "901C",
+      "InitialCaseTypeTrans": "Cutting/Stabbing Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "901D",
+      "InitialCaseTypeTrans": "Subject Down Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "901G",
+      "InitialCaseTypeTrans": "Shooting Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "901H",
+      "InitialCaseTypeTrans": "Dead Body Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "901V",
+      "InitialCaseTypeTrans": "Overdose Call",
+      "InitialCaseTypeGroup": "Health and Welfare"
+    },
+    {
+      "InitialCaseType": "903D",
+      "InitialCaseTypeTrans": "Threat Call",
+      "InitialCaseTypeGroup": "Threat"
+    },
+    {
+      "InitialCaseType": "905",
+      "InitialCaseTypeTrans": "Arson/Fire Call",
+      "InitialCaseTypeGroup": "Fire"
+    },
+    {
+      "InitialCaseType": "910",
+      "InitialCaseTypeTrans": "Shots Fired Call",
+      "InitialCaseTypeGroup": "Assault/Homicide/Sex Related"
+    },
+    {
+      "InitialCaseType": "911",
+      "InitialCaseTypeTrans": "911 Hangup Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "917",
+      "InitialCaseTypeTrans": "Abandoned Vehicle Call",
+      "InitialCaseTypeGroup": "Vehicle"
+    },
+    {
+      "InitialCaseType": "927",
+      "InitialCaseTypeTrans": "Unknown Trouble Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "927A",
+      "InitialCaseTypeTrans": "Alarm Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "927N",
+      "InitialCaseTypeTrans": "Alarm Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "928",
+      "InitialCaseTypeTrans": "Found Property Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "928A",
+      "InitialCaseTypeTrans": "Safekeeping Property Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "928C",
+      "InitialCaseTypeTrans": "Found Property Call",
+      "InitialCaseTypeGroup": "Property"
+    },
+    {
+      "InitialCaseType": "929",
+      "InitialCaseTypeTrans": "Agency Assist Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "961",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "961A",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "961H",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "961HZ",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "961Z",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "962",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "962H",
+      "InitialCaseTypeTrans": "Traffic Accident Call",
+      "InitialCaseTypeGroup": "Traffic"
+    },
+    {
+      "InitialCaseType": "ATL",
+      "InitialCaseTypeTrans": "Attempt to Locate Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "CODE5",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "CRISIS",
+      "InitialCaseTypeTrans": "Null (No Type Listed)",
+      "InitialCaseTypeGroup": "Undefined"
+    },
+    {
+      "InitialCaseType": "INVEST",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "OTHER",
+      "InitialCaseTypeTrans": "Other (rare call type)",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "PARK",
+      "InitialCaseTypeTrans": "Park",
+      "InitialCaseTypeGroup": "Undefined"
+    },
+    {
+      "InitialCaseType": "PEND",
+      "InitialCaseTypeTrans": "Null (No Type Listed)",
+      "InitialCaseTypeGroup": "Undefined"
+    },
+    {
+      "InitialCaseType": "PRKCHK",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "PROJ",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "SECCHK",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "SELFIN",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "SUBJEC",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "SUPPLE",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "TEST",
+      "InitialCaseTypeTrans": "Test Call",
+      "InitialCaseTypeGroup": "Administrative"
+    },
+    {
+      "InitialCaseType": "TRANS",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "VEHICL",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "WARRAN",
+      "InitialCaseTypeTrans": "Other Officer Initiated Call",
+      "InitialCaseTypeGroup": "Other"
+    },
+    {
+      "InitialCaseType": "XPAT",
+      "InitialCaseTypeTrans": "Extra Patrol Request Call",
+      "InitialCaseTypeGroup": "Administrative"
+    }
+  ],
+  "PlaceName": [
+    "1221BROADWAY APARTMENTS",
+    "4TH AVE JAIL",
+    "505WEST",
+    "6TH ST PARK",
+    "909WEST APARTMENTS",
+    "922PLACE",
+    "A MOUNTAIN",
+    "AGAVE APARTMENTS",
+    "ALEGRE PARK",
+    "ALIGHT TEMPE APARTMENTS",
+    "ALLURE AT TEMPE APARTMENTS",
+    "ALOFT",
+    "AMPM",
+    "ANOCHE CANTINA",
+    "APACHE SUBSTATION",
+    "APACHE TRANSITIONAL",
+    "APOLLO TEMPE APARTMENTS",
+    "ARIZONA MILLS MALL",
+    "ASTERIA APARTMENT HOMES",
+    "ATMOSPHERE APARTMENTS",
+    "AURA NIGHTCLUB",
+    "AURA WATERMARK APARTMENTS",
+    "AURORA BEHAVIORAL HEALTHCARE",
+    "AVANA TEMPE APARTMENTS",
+    "BROADWAY PARK APARTMENTS",
+    "BURGER KING",
+    "CAMDEN TEMPE APARTMENTS",
+    "CANVAS TEMPE APARTMENTS",
+    "CASA SPEAKEASY",
+    "CASA SUNBA",
+    "CHAPARRAL TRAILER PARK",
+    "CHASE BANK",
+    "CHASE BUILDING",
+    "CHESAPEAKE APARTMENTS",
+    "CHEVRON",
+    "CHICK FIL A",
+    "CIRCLE K",
+    "CITY HALL",
+    "CITYSCAPE APARTMENTS",
+    "CLARK PARK",
+    "COBBLESTONE AUTO SPA",
+    "CONNOLLY MIDDLE SCHOOL",
+    "CONTEMPO TEMPE TP",
+    "CORONA DEL SOL",
+    "CORTLAND SOUTH MOUNTAIN",
+    "COSTCO",
+    "COT TRANSIT VACANT BUILDING",
+    "CREAMERY PARK",
+    "CSL PLASMA",
+    "CUBESMART",
+    "CVS",
+    "DALEY PARK",
+    "DALTILE",
+    "DANELLE PLAZA",
+    "DENNYS",
+    "DESERT PALM VILLAGE APARTMENTS",
+    "DEVIL'S ADVOCATE",
+    "DOLLAR TREE",
+    "DOUBLE TREE HOTEL",
+    "DUNKIN DONUTS",
+    "DUTCH BROS COFFEE",
+    "DWIGHT PARK",
+    "EAST VALLEY BUS OPERATIONS",
+    "EASTRIDGE APARTMENTS",
+    "EHRHARDT PARK",
+    "EL DIABLO APARTMENTS",
+    "ELEVATE AT DISCOVERY PARK",
+    "EMBASSY SUITES",
+    "EMERSON MILL AVENUE",
+    "EMERSON PARK",
+    "EOS FITNESS",
+    "ESCALANTE COMMUNITY CENTER",
+    "ESCALANTE PARK",
+    "ESQUER PARK",
+    "EVELYN HALLMAN PARK",
+    "EXTEND A SUITES",
+    "EXTENDED STAY AMERICA HOTEL",
+    "EXTRA SPACE STORAGE",
+    "FAT TUESDAY in CENTERPOINT",
+    "FEES SCHOOL",
+    "FILIBERTOS",
+    "FINISTERA APARTMENTS",
+    "FIRE STATION ADMIN",
+    "FIRST WATCH",
+    "FOOD CITY",
+    "FRYS ELECTRONICS",
+    "FRYS FOOD & DRUG STORE",
+    "FRYS FUEL CENTER",
+    "GALLERIA PALMS APARTMENTS",
+    "GARDEN GROVE APARTMENTS",
+    "GATEWAY AT TEMPE APARTMENTS",
+    "GENEVA EPPS MOSLEY MIDDLE SCHOOL",
+    "GOODWILL",
+    "GRACIES VILLAGE APARTMENTS",
+    "GRANDES CORTES APARTMENTS",
+    "HAMPTON INN SUITES",
+    "HARDY SUBSTATION",
+    "HARPER APARTMENTS",
+    "HAYDEN FLOUR MILL",
+    "HAYDEN SQUARE",
+    "HIGHLAND PARK APTS",
+    "HILLEL JEWISH STUDENT CENTER",
+    "HOLIDAY INN EXPRESS",
+    "HOLLIS PARK",
+    "HOME DEPOT",
+    "HUDSON PARK",
+    "HYATT HOUSE",
+    "IKE SMART CITY KIOSK",
+    "IKEA",
+    "ILLEGAL PETES",
+    "IN N OUT BURGER",
+    "INDIAN BEND WASH",
+    "ITR",
+    "JACK IN THE BOX",
+    "JACKSONS CAR WASH",
+    "JAIL",
+    "JAYCEE PARK",
+    "JC PENNEY in TEMPE MARKETPLACE",
+    "JERRYS LIQUORS",
+    "JOYCE PARK",
+    "KIWANIS PARK",
+    "KYRENE MIDDLE SCHOOL",
+    "LA ESTANCIA APARTMENTS",
+    "LA MIRAGE APARTMENTS",
+    "LA PALOMA APARTMENTS",
+    "LA QUINTA INN",
+    "LA SERENA APARTMENTS",
+    "LAKEVIEW AT THE BAY APARTMENTS",
+    "LIGHT RAIL STATION",
+    "LOW KEY PIANO BAR",
+    "LOWE'S",
+    "MADISON ST JAIL",
+    "MAIN EVENT",
+    "MARCOS DE NIZA HIGH SCHOOL",
+    "MARQUEE THEATER",
+    "MARRIOTT PARKING GARAGE",
+    "MARSHALLS in TEMPE MARKETPLACE",
+    "MC CLINTOCK CENTER",
+    "MCCLINTOCK HIGH SCHOOL",
+    "MCDONALDS",
+    "MEADOWS TP",
+    "MERCURY ON MILL",
+    "MERIDIAN AT 101",
+    "MESA FIRE STATION 207",
+    "METRO 101 APARTMENTS",
+    "METRO TEMPE",
+    "MILL AVENUE BRIDGE",
+    "MISSION SPRINGS APARTMENTS",
+    "MITCHELL PARK",
+    "MODERNETTE TP",
+    "MOEUR PARK",
+    "MOTEL 6",
+    "MOXY",
+    "NEXA APARTMENTS",
+    "NINETY NINE CENTS ONLY STORE",
+    "NORDSTROM RACK in TEMPE MARKETPLACE",
+    "OLIV TEMPE APARTMENTS",
+    "OMNIA BASELINE APARTMENTS",
+    "OMNIA MCCLINTOCK",
+    "OMNIA ON 8TH STREET",
+    "ONNIX APARTMENTS",
+    "OPTIMIST PARK",
+    "OVATION APARTMENTS",
+    "PALMS ON SCOTTSDALE ROAD APARTMENTS",
+    "PAPAGO PARK",
+    "PAPAGO PARK VILLAGE",
+    "PARC BROADWAY",
+    "PARK AND RIDE",
+    "PARK PLACE TEMPE APARTMENTS",
+    "PARK VIEW APARTMENTS",
+    "PARKSIDE APARTMENTS",
+    "PARQ ON 5TH",
+    "PARQUE DE SOZA",
+    "PASEO ON UNIVERSITY APARTMENTS",
+    "PLANET FITNESS",
+    "PONDEROSA RANCH",
+    "POST OFFICE",
+    "PRIDE",
+    "PUBLIC STORAGE",
+    "QUIKTRIP",
+    "RAC",
+    "RAISING CANE'S",
+    "RANCHO TEMPE TP",
+    "RED ROOF INN",
+    "REDPOINT TEMPE",
+    "RESIDENCES AT FOUNTAINHEAD",
+    "RIO PARADISO APARTMENT HOMES",
+    "RIVER AT EASTLINE",
+    "RIVERSIDE APARTMENTS",
+    "ROBERT HAWK PD SUBSTATION",
+    "RODEO RANCH",
+    "ROSS DRESS FOR LESS",
+    "SAFEWAY",
+    "SAGE POINT",
+    "SAKARA AT TEMPE",
+    "SALADO SPRINGS APARTMENTS",
+    "SALT APARTMENTS",
+    "SAN CAPELLA",
+    "SAN MARBEYA APARTMENTS",
+    "SAN MARINO APARTMENTS",
+    "SAN MARQUIS APARTMENTS",
+    "SAN PALMILLA APARTMENTS",
+    "SAN PORTELLA APARTMENTS",
+    "SAN SONOMA",
+    "SANCTUARY ON BROADWAY",
+    "SANTE FE COURT APARTMENTS",
+    "SCENE ONE CONDOS",
+    "SCOTTSDALE GATEWAY APARTMENTS",
+    "SCOTTSDALE PD DISTRICT 1",
+    "SCUDDER PARK",
+    "SELLEH PARK",
+    "SEVEN ELEVEN",
+    "SHELL",
+    "SHORELINE AT THE LAKES APARTMENTS",
+    "SKYE AT MCCLINTOCK STATION",
+    "SKYWATER AT TOWN LAKE APARTMENTS",
+    "SNAKES & LATTES",
+    "SOFIA APARTMENTS",
+    "SOL APARTMENTS",
+    "SOLAIRE APARTMENTS",
+    "SONESTA ES SUITES",
+    "SONESTA SIMPLY SUITES",
+    "SOTELO",
+    "SPRINGHILL SUITES",
+    "SPRINGTREE CONDOS",
+    "SPROUTS",
+    "STAPLES",
+    "STARBUCKS",
+    "STERLING 920 TERRACE APTS",
+    "STRADA APARTMENTS",
+    "STROUD PARK",
+    "STUDIO 6",
+    "STUDIO 710",
+    "SUN DEVIL CAR WASH",
+    "SUPER EIGHT MOTEL",
+    "SURESTAY PLUS",
+    "TACO BELL",
+    "TACO BELL CANTINA",
+    "TALAVERA",
+    "TAMARAK APARTMENTS",
+    "TANGLEWOOD APARTMENTS",
+    "TARGET",
+    "TARGET in TEMPE MARKETPLACE",
+    "TEMPE BEACH PARK",
+    "TEMPE CASCADES TP",
+    "TEMPE CENTER FOR THE ARTS",
+    "TEMPE CITY COURT",
+    "TEMPE COMMUNITY ACTION AGENCY",
+    "TEMPE HIGH SCHOOL",
+    "TEMPE LIBRARY",
+    "TEMPE MARKETPLACE",
+    "TEMPE METRO APARTMENTS",
+    "TEMPE MISSION PALMS",
+    "TEMPE PARK PLACE APARTMENTS",
+    "TEMPE POLICE HEADQUARTERS",
+    "TEMPE POST ACUTE",
+    "TEMPE SAINT LUKES",
+    "TEMPE SPORTS COMPLEX",
+    "TEMPE STATION APARTMENTS",
+    "TEMPE TOWN LAKE MARINA",
+    "TEMPE TRANSIT CENTER",
+    "TEMPE VILLA APARTMENTS",
+    "TEMPE VISTA APARTMENTS",
+    "TEMPE WOMENS PARK",
+    "TEN01 ON THE LAKE APARTMENTS",
+    "TERROS HEALTH",
+    "THE ACCESS APARTMENTS",
+    "THE CAMERON APARTMENTS",
+    "THE CARMIN",
+    "THE DISTRICT ON APACHE",
+    "THE LOCAL APARTMENTS",
+    "THE PIEDMONT",
+    "THE RETREAT RIO SALADO",
+    "THE REV APARTMENTS",
+    "THE WESTIN",
+    "THEW SCHOOL",
+    "TIDES AT DOWNTOWN TEMPE",
+    "TIDES AT SOUTH MILL APARTMENTS",
+    "TIDES AT SOUTH TEMPE",
+    "TIDES LAKESIDE APARTMENTS",
+    "TIDES ON 5TH",
+    "TIDES ON EAST BROADWAY APARTMENTS",
+    "TOWNHOMES AT KYRENE",
+    "TROVITA RIO APARTMENTS",
+    "TWENTY ONE 41 APARTMENTS",
+    "UHAUL STORAGE",
+    "ULTA BEAUTY",
+    "UNION TEMPE APARTMENTS",
+    "UNIVERSITY HOUSE",
+    "UNIVERSITY POINTE APARTMENTS",
+    "UNIVERSITY VALLEY APARTMENTS",
+    "VARSITY TAVERN",
+    "VELA APARTMENTS",
+    "VIB BEST WESTERN TEMPE",
+    "VICTORY PARK",
+    "VILLAGIO APARTMENTS",
+    "VILLAGIO AT TEMPE",
+    "VILLATREE APTS",
+    "VUE NINETEEN01",
+    "W6TH APARTMENTS",
+    "WALGREENS",
+    "WALMART",
+    "WASH N CLEAN WORLD",
+    "WATERMARK TEMPE",
+    "WELLS FARGO BANK",
+    "WELLS OF HOPE",
+    "WENDYS",
+    "WESTMOUNT AT DOWNTOWN TEMPE",
+    "WESTSIDE COMMUNITY CENTER",
+    "WHOLE FOODS in THE LOCAL APARTMENTS",
+    "WILLOW CREEK APARTMENTS",
+    "YUCCA TAP ROOM",
+    "ZIPPS SPORTS GRILL",
+    "ZUMA GRILL",
+    "Other place",
+    "No place name"
+  ],
+  "Zone": [
+    "1",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "19",
+    "2",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "3",
+    "4",
+    "5",
+    "6",
+    "9",
+    "A2",
+    "A4",
+    "ALL",
+    "CW",
+    "DT",
+    "GUAD",
+    "INV",
+    "UI"
+  ],
+  "ReportBeat": [
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "DT",
+    "Unknown"
+  ],
+  "ReportDistrict": [
+    "N",
+    "S",
+    "Unknown"
+  ],
+  "CharacterArea": [
+    "Alameda",
+    "Apache",
+    "Corona/South Tempe",
+    "Diablo/Double Butte",
+    "Kiwanis/The Lakes",
+    "Mills/Emerald",
+    "Papago/North Tempe",
+    "Rio Salado/DT/ASU/NW Neighborhoods",
+    "Unknown"
+  ],
+  "PostalCode": [
+    "85042",
+    "85044",
+    "85048",
+    "85281",
+    "85282",
+    "85283",
+    "85284",
+    "85288",
+    "Unknown"
+  ],
+  "CallReceivedType": [
+    "911 System",
+    "Alarm",
+    "Catch-Up",
+    "External Source",
+    "Front Counter",
+    "Internet/Email",
+    "Mail",
+    "Non-Emergency Line",
+    "Officer Initiated (Self-Initiated)",
+    "PSAP",
+    "Ringdown Line",
+    "Teletype",
+    "Text to 911"
+  ],
+  "CallReceivedGroup": [
+    "Community Generated",
+    "Officer Initiated"
+  ],
+  "OccurrenceWeekday": [
+    "Friday",
+    "Monday",
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday",
+    "Wednesday"
+  ],
+  "PartOfDay": [
+    "Afternoon",
+    "Evening",
+    "Morning",
+    "Night"
+  ]
+}

@@ -1,0 +1,12 @@
+# Data is re-created by running src/ingest.py and src/clean.py
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+mlruns/
+mlartifacts/
+__pycache__/
+.venv/
+.DS_Store
+.ipynb_checkpoints/

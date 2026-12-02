@@ -1,0 +1,1001 @@
+PrimaryKey,OccurrenceDatetime,OccurrenceYear,OccurrenceMonth,OccurrenceHour,OccurrenceWeekday,InitialCaseType,Priority,Zone,PlaceName,CharacterArea,ReportDistrict,ReportBeat,PostalCode,CallReceivedType,CallReceivedGroup,InitialCaseTypeTrans,InitialCaseTypeGroup,PartOfDay
+TE202490,2024-01-01 02:18:53,2024,1,2,Monday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024142,2024-01-01 07:45:07,2024,1,7,Monday,VEHICL,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024204,2024-01-01 11:40:40,2024,1,11,Monday,237,3,20,TIDES ON EAST BROADWAY APARTMENTS,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Drugs Call,Drugs/Alcohol,Morning
+TE2024333,2024-01-01 19:08:01,2024,1,19,Monday,928,4,11,SHELL,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Found Property Call,Property,Evening
+TE2024428,2024-01-02 01:28:45,2024,1,1,Tuesday,415P,2,14,APOLLO TEMPE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE2024442,2024-01-02 03:09:22,2024,1,3,Tuesday,900,2,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE2024516,2024-01-02 09:24:21,2024,1,9,Tuesday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024581,2024-01-02 12:17:32,2024,1,12,Tuesday,911,2,21,AURORA BEHAVIORAL HEALTHCARE,Mills/Emerald,S,21,85283,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE2024583,2024-01-02 12:19:29,2024,1,12,Tuesday,239F,2,22,Other place,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Afternoon
+TE2024816,2024-01-02 23:53:26,2024,1,23,Tuesday,PRKCHK,2,11,PAPAGO PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE20241038,2024-01-03 14:15:30,2024,1,14,Wednesday,647V,2,21,HOLIDAY INN EXPRESS,Mills/Emerald,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE20241048,2024-01-03 14:25:44,2024,1,14,Wednesday,418,3,14,GRACIES VILLAGE APARTMENTS,Apache,N,14,85281,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE20241167,2024-01-03 18:59:57,2024,1,18,Wednesday,390,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Drunk Disturbing Call,Drugs/Alcohol,Evening
+TE20241250,2024-01-04 00:59:58,2024,1,0,Thursday,901D,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Subject Down Call,Health and Welfare,Night
+TE20242015,2024-01-05 20:21:21,2024,1,20,Friday,SECCHK,2,14,MOXY,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE20242039,2024-01-05 21:35:10,2024,1,21,Friday,319Z,5,11,Other place,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Loss Report Call,Administrative,Evening
+TE20242169,2024-01-06 07:24:09,2024,1,7,Saturday,459A,2,19,TIDES AT SOUTH TEMPE,Alameda,S,19,85282,911 System,Community Generated,Alarm Call,Property,Morning
+TE20242193,2024-01-06 09:02:01,2024,1,9,Saturday,239,2,11,TEMPE TOWN LAKE MARINA,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Morning
+TE20242437,2024-01-06 23:15:55,2024,1,23,Saturday,510,3,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Vehicle Disturbance Call,Vehicle,Evening
+TE20242494,2024-01-07 02:28:06,2024,1,2,Sunday,459A,2,23,No place name,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE20242888,2024-01-08 13:19:41,2024,1,13,Monday,647,2,15,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE20242965,2024-01-08 16:52:55,2024,1,16,Monday,VEHICL,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE20243314,2024-01-09 15:18:57,2024,1,15,Tuesday,928,4,23,HARDY SUBSTATION,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Found Property Call,Property,Afternoon
+TE20243403,2024-01-09 19:11:25,2024,1,19,Tuesday,900,2,15,LA PALOMA APARTMENTS,Apache,N,15,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE20243454,2024-01-09 23:00:49,2024,1,23,Tuesday,900,2,14,UNIVERSITY POINTE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE20243588,2024-01-10 10:25:14,2024,1,10,Wednesday,651H,2,11,No place name,Papago/North Tempe,N,11,85288,911 System,Community Generated,Animal Call,Other,Morning
+TE20243609,2024-01-10 11:37:14,2024,1,11,Wednesday,SUBJEC,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20243638,2024-01-10 12:52:35,2024,1,12,Wednesday,VEHICL,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE20244291,2024-01-12 01:37:35,2024,1,1,Friday,ATL,5,14,DEVIL'S ADVOCATE,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Night
+TE20244421,2024-01-12 12:00:55,2024,1,12,Friday,586,4,11,VELA APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Illegal Parking Call,Traffic,Afternoon
+TE20244599,2024-01-12 20:26:54,2024,1,20,Friday,390D,2,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE20244622,2024-01-12 21:10:06,2024,1,21,Friday,905,2,20,SELLEH PARK,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Arson/Fire Call,Fire,Evening
+TE20244698,2024-01-13 00:11:51,2024,1,0,Saturday,SUBJEC,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE20244757,2024-01-13 03:50:02,2024,1,3,Saturday,647V,2,13,SHELL,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Night
+TE20244779,2024-01-13 08:03:12,2024,1,8,Saturday,502,4,21,ROBERT HAWK PD SUBSTATION,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Morning
+TE20245528,2024-01-15 10:15:23,2024,1,10,Monday,418T,2,DT,STARBUCKS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE20245644,2024-01-15 14:47:50,2024,1,14,Monday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE20245760,2024-01-15 21:06:43,2024,1,21,Monday,237,3,DT,TEMPE TRANSIT CENTER,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Drugs Call,Drugs/Alcohol,Evening
+TE20245780,2024-01-15 22:18:32,2024,1,22,Monday,SUBJEC,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE20245834,2024-01-16 01:32:10,2024,1,1,Tuesday,VEHICL,2,13,No place name,Diablo/Double Butte,N,13,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE20245911,2024-01-16 07:59:40,2024,1,7,Tuesday,311,2,19,Other place,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Indecent Exposure Call,Assault/Homicide/Sex Related,Morning
+TE20245958,2024-01-16 10:42:02,2024,1,10,Tuesday,VEHICL,2,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20246102,2024-01-16 16:19:48,2024,1,16,Tuesday,961,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE20246162,2024-01-16 18:28:11,2024,1,18,Tuesday,459FR,3,11,RIO PARADISO APARTMENT HOMES,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Theft/Burglary From Vehicle Call,Property,Evening
+TE20246187,2024-01-16 20:31:48,2024,1,20,Tuesday,418T,2,20,BURGER KING,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE20246382,2024-01-17 10:42:10,2024,1,10,Wednesday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20246772,2024-01-18 11:02:27,2024,1,11,Thursday,928,4,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Found Property Call,Property,Morning
+TE20246780,2024-01-18 11:24:07,2024,1,11,Thursday,SUBJEC,2,11,No place name,Papago/North Tempe,Unknown,Unknown,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20247021,2024-01-18 21:34:18,2024,1,21,Thursday,459A,2,15,NORDSTROM RACK in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Alarm Call,Property,Evening
+TE20247035,2024-01-18 22:10:26,2024,1,22,Thursday,SECCHK,2,14,922PLACE,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE20247314,2024-01-19 14:55:33,2024,1,14,Friday,647V,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE20247656,2024-01-20 11:18:34,2024,1,11,Saturday,VEHICL,2,24,No place name,Kiwanis/The Lakes,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20247754,2024-01-20 16:20:32,2024,1,16,Saturday,900,2,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE20247855,2024-01-20 21:56:21,2024,1,21,Saturday,647V,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Evening
+TE20248329,2024-01-22 10:48:22,2024,1,10,Monday,VEHICL,2,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE20248372,2024-01-22 12:43:26,2024,1,12,Monday,927,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Unknown Trouble Call,Other,Afternoon
+TE20248718,2024-01-23 12:55:21,2024,1,12,Tuesday,OTHER,1,14,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Other (rare call type),Property,Afternoon
+TE20248795,2024-01-23 16:54:24,2024,1,16,Tuesday,961,2,14,No place name,Apache,N,14,85288,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE20248875,2024-01-23 21:25:26,2024,1,21,Tuesday,929,2,15,RAC,Unknown,Unknown,Unknown,Unknown,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Evening
+TE20248933,2024-01-24 03:29:43,2024,1,3,Wednesday,900,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE20249024,2024-01-24 09:43:35,2024,1,9,Wednesday,647,2,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE20249234,2024-01-24 17:21:46,2024,1,17,Wednesday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE20249295,2024-01-24 20:03:20,2024,1,20,Wednesday,415E,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE20249431,2024-01-25 07:19:05,2024,1,7,Thursday,XPAT,5,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE20249469,2024-01-25 09:01:44,2024,1,9,Thursday,506,4,11,Other place,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Morning
+TE20249487,2024-01-25 09:51:48,2024,1,9,Thursday,647,2,13,BROADWAY PARK APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE20249857,2024-01-26 03:37:42,2024,1,3,Friday,487VR,3,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Stolen Vehicle Call,Property,Night
+TE202410016,2024-01-26 11:32:57,2024,1,11,Friday,OTHER,2,14,ONNIX APARTMENTS,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Other (rare call type),Domestic,Morning
+TE202410191,2024-01-26 18:52:17,2024,1,18,Friday,236,2,13,CIRCLE K,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Threat Call,Threat,Evening
+TE202410325,2024-01-26 23:07:57,2024,1,23,Friday,417D,2,11,MARQUEE THEATER,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202410357,2024-01-26 23:58:21,2024,1,23,Friday,VEHICL,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202410437,2024-01-27 06:31:49,2024,1,6,Saturday,459A,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Alarm Call,Property,Morning
+TE202410460,2024-01-27 08:35:17,2024,1,8,Saturday,VEHICL,2,20,No place name,Kiwanis/The Lakes,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202410484,2024-01-27 09:26:47,2024,1,9,Saturday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202410497,2024-01-27 09:52:29,2024,1,9,Saturday,SELFIN,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202410536,2024-01-27 12:12:44,2024,1,12,Saturday,VEHICL,2,20,No place name,Kiwanis/The Lakes,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202410884,2024-01-28 02:12:39,2024,1,2,Sunday,239F,2,21,AVANA TEMPE APARTMENTS,Mills/Emerald,S,21,85282,911 System,Community Generated,Family Fight Call,Domestic,Night
+TE202410950,2024-01-28 08:55:51,2024,1,8,Sunday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202410963,2024-01-28 09:35:16,2024,1,9,Sunday,961,2,15,No place name,Alameda,S,20,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202410974,2024-01-28 10:03:06,2024,1,10,Sunday,ATL,5,21,No place name,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Attempt to Locate Call,Other,Morning
+TE202411071,2024-01-28 13:44:53,2024,1,13,Sunday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202411358,2024-01-29 09:20:09,2024,1,9,Monday,585,2,21,No place name,Unknown,S,21,85282,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Morning
+TE202411558,2024-01-29 19:03:29,2024,1,19,Monday,417D,2,11,Other place,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202411615,2024-01-29 23:27:39,2024,1,23,Monday,487R,3,15,No place name,Apache,N,15,85288,911 System,Community Generated,Theft Call,Property,Evening
+TE202411703,2024-01-30 07:46:25,2024,1,7,Tuesday,961,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202411794,2024-01-30 11:11:09,2024,1,11,Tuesday,911,2,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE202411825,2024-01-30 12:16:39,2024,1,12,Tuesday,487R,5,15,ASTERIA APARTMENT HOMES,Apache,N,15,85288,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202412064,2024-01-30 21:44:04,2024,1,21,Tuesday,418T,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Trespassing Call,Other,Evening
+TE202412087,2024-01-30 22:27:39,2024,1,22,Tuesday,VEHICL,2,19,WALMART,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202412113,2024-01-30 23:13:29,2024,1,23,Tuesday,390,2,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Drunk Disturbing Call,Drugs/Alcohol,Evening
+TE202412250,2024-01-31 07:59:09,2024,1,7,Wednesday,ATL,5,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Attempt to Locate Call,Other,Morning
+TE202412618,2024-02-01 01:56:20,2024,2,1,Thursday,900,2,15,LA PALOMA APARTMENTS,Apache,N,15,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202412747,2024-02-01 10:26:15,2024,2,10,Thursday,ATL,5,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Morning
+TE202412807,2024-02-01 12:03:33,2024,2,12,Thursday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202412837,2024-02-01 13:03:40,2024,2,13,Thursday,SECCHK,2,11,SANTE FE COURT APARTMENTS,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202412981,2024-02-01 18:49:46,2024,2,18,Thursday,961H,2,13,SANCTUARY ON BROADWAY,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202413038,2024-02-01 21:05:42,2024,2,21,Thursday,585,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Evening
+TE202413278,2024-02-02 12:13:42,2024,2,12,Friday,318,3,14,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Fraud Call,Fraud,Afternoon
+TE202413587,2024-02-03 00:56:04,2024,2,0,Saturday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202413766,2024-02-03 11:44:53,2024,2,11,Saturday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202413835,2024-02-03 15:44:09,2024,2,15,Saturday,ATL,5,20,Other place,Alameda,S,20,85282,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202413887,2024-02-03 18:18:11,2024,2,18,Saturday,900,2,12,SKYWATER AT TOWN LAKE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202413998,2024-02-03 22:58:39,2024,2,22,Saturday,502,4,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Evening
+TE202414131,2024-02-04 06:49:40,2024,2,6,Sunday,586,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202414240,2024-02-04 15:07:48,2024,2,15,Sunday,900,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202414291,2024-02-04 18:23:36,2024,2,18,Sunday,417D,2,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202414403,2024-02-05 01:25:55,2024,2,1,Monday,647,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Night
+TE202414408,2024-02-05 01:46:01,2024,2,1,Monday,900,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202414419,2024-02-05 02:51:50,2024,2,2,Monday,900,2,20,Other place,Alameda,S,20,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202414441,2024-02-05 06:52:11,2024,2,6,Monday,961HZ,5,20,No place name,Alameda,N,15,85282,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202414497,2024-02-05 09:58:55,2024,2,9,Monday,651,3,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,911 System,Community Generated,Animal Call,Other,Morning
+TE202414503,2024-02-05 10:11:15,2024,2,10,Monday,900,2,20,TIDES ON EAST BROADWAY APARTMENTS,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202414876,2024-02-06 09:36:27,2024,2,9,Tuesday,418T,3,14,No place name,Apache,N,14,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202414989,2024-02-06 13:53:53,2024,2,13,Tuesday,911,2,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202415045,2024-02-06 16:44:16,2024,2,16,Tuesday,586,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Afternoon
+TE202415063,2024-02-06 17:39:56,2024,2,17,Tuesday,417D,2,21,505WEST,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202415101,2024-02-06 19:35:09,2024,2,19,Tuesday,503,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Evening
+TE202415164,2024-02-06 23:32:17,2024,2,23,Tuesday,459A,2,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Alarm Call,Property,Evening
+TE202415204,2024-02-07 03:23:21,2024,2,3,Wednesday,415E,3,15,Other place,Alameda,N,15,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202415516,2024-02-08 01:25:06,2024,2,1,Thursday,SECCHK,2,11,TEN01 ON THE LAKE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202415526,2024-02-08 01:50:02,2024,2,1,Thursday,416R,3,15,APACHE TRANSITIONAL,Apache,N,15,85281,Non-Emergency Line,Community Generated,Criminal Damage Call,Property,Night
+TE202415676,2024-02-08 12:32:41,2024,2,12,Thursday,419,4,13,GENEVA EPPS MOSLEY MIDDLE SCHOOL,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Afternoon
+TE202415713,2024-02-08 14:34:21,2024,2,14,Thursday,PRKCHK,2,11,INDIAN BEND WASH,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202415845,2024-02-08 22:18:28,2024,2,22,Thursday,VEHICL,2,15,No place name,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202415911,2024-02-09 02:27:09,2024,2,2,Friday,SECCHK,2,11,PAPAGO PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202416108,2024-02-09 15:53:51,2024,2,15,Friday,239F,2,15,Other place,Apache,N,15,85281,911 System,Community Generated,Family Fight Call,Domestic,Afternoon
+TE202416360,2024-02-10 03:11:24,2024,2,3,Saturday,929,3,13,TEMPE SAINT LUKES,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Night
+TE202416706,2024-02-11 00:49:26,2024,2,0,Sunday,415E,3,23,ALLURE AT TEMPE APARTMENTS,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202417026,2024-02-12 01:38:26,2024,2,1,Monday,VEHICL,2,20,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202417047,2024-02-12 04:13:05,2024,2,4,Monday,502,4,22,TIDES LAKESIDE APARTMENTS,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Citizen Assist Call,Health and Welfare,Night
+TE202417258,2024-02-12 18:15:58,2024,2,18,Monday,239F,2,DT,UNION TEMPE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE202417613,2024-02-13 17:50:59,2024,2,17,Tuesday,961H,3,15,TEMPE STATION APARTMENTS,Apache,N,15,85288,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202417809,2024-02-14 08:45:30,2024,2,8,Wednesday,487R,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE202417868,2024-02-14 11:35:39,2024,2,11,Wednesday,928,4,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Found Property Call,Property,Morning
+TE202417950,2024-02-14 15:12:41,2024,2,15,Wednesday,961,2,11,No place name,Papago/North Tempe,N,11,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202418237,2024-02-15 11:21:48,2024,2,11,Thursday,651,3,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Animal Call,Other,Morning
+TE202418480,2024-02-15 22:17:13,2024,2,22,Thursday,417D,2,19,Other place,Alameda,S,19,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202418597,2024-02-16 08:48:54,2024,2,8,Friday,586,4,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202418842,2024-02-16 20:25:48,2024,2,20,Friday,418,3,15,Other place,Apache,N,15,85281,911 System,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Evening
+TE202419228,2024-02-17 19:32:20,2024,2,19,Saturday,929,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Evening
+TE202419254,2024-02-17 21:02:31,2024,2,21,Saturday,417G,1,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Subject W/ Weapon Call,Threat,Evening
+TE202419282,2024-02-17 22:20:07,2024,2,22,Saturday,910,1,15,Other place,Apache,N,15,85281,911 System,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Evening
+TE202419675,2024-02-19 01:37:55,2024,2,1,Monday,SUBJEC,2,19,Other place,Diablo/Double Butte,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202419781,2024-02-19 10:18:09,2024,2,10,Monday,VEHICL,2,23,No place name,Kiwanis/The Lakes,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202420173,2024-02-20 09:56:54,2024,2,9,Tuesday,VEHICL,2,23,No place name,Corona/South Tempe,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202420349,2024-02-20 18:02:37,2024,2,18,Tuesday,SUBJEC,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202420360,2024-02-20 18:20:45,2024,2,18,Tuesday,487R,3,15,MARSHALLS in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Theft Call,Property,Evening
+TE202420370,2024-02-20 18:49:57,2024,2,18,Tuesday,585M,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Evening
+TE202420654,2024-02-21 14:06:34,2024,2,14,Wednesday,506,4,23,No place name,Unknown,Unknown,Unknown,85283,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Afternoon
+TE202420665,2024-02-21 14:32:18,2024,2,14,Wednesday,647,2,14,No place name,Apache,N,14,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202420880,2024-02-22 01:43:18,2024,2,1,Thursday,SECCHK,2,11,SANTE FE COURT APARTMENTS,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202420905,2024-02-22 05:43:03,2024,2,5,Thursday,PRKCHK,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202420951,2024-02-22 08:49:13,2024,2,8,Thursday,962,1,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Accident Call,Traffic,Morning
+TE202420958,2024-02-22 09:10:17,2024,2,9,Thursday,418T,3,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202421261,2024-02-22 21:41:17,2024,2,21,Thursday,487B,2,23,DOLLAR TREE,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Evening
+TE202421505,2024-02-23 13:10:36,2024,2,13,Friday,SUBJEC,2,11,QUIKTRIP,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202421553,2024-02-23 15:24:16,2024,2,15,Friday,459FR,3,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Theft/Burglary From Vehicle Call,Property,Afternoon
+TE202422157,2024-02-25 00:11:16,2024,2,0,Sunday,415P,2,14,UNIVERSITY POINTE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202422321,2024-02-25 12:48:44,2024,2,12,Sunday,510,3,15,No place name,Alameda,S,20,85282,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE202422333,2024-02-25 13:52:15,2024,2,13,Sunday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202422456,2024-02-25 20:24:58,2024,2,20,Sunday,415P,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202422512,2024-02-25 23:39:17,2024,2,23,Sunday,SECCHK,2,21,No place name,Mills/Emerald,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202422524,2024-02-26 00:45:19,2024,2,0,Monday,417D,2,21,PONDEROSA RANCH,Mills/Emerald,S,21,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Night
+TE202422579,2024-02-26 08:17:05,2024,2,8,Monday,506,4,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Morning
+TE202422603,2024-02-26 09:53:07,2024,2,9,Monday,INVEST,2,15,QUIKTRIP,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202422657,2024-02-26 11:55:10,2024,2,11,Monday,318,3,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Fraud Call,Fraud,Morning
+TE202422686,2024-02-26 13:13:39,2024,2,13,Monday,418T,3,15,PAPAGO PARK VILLAGE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202422800,2024-02-26 19:10:05,2024,2,19,Monday,418T,2,14,QUIKTRIP,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202422993,2024-02-27 10:02:44,2024,2,10,Tuesday,961,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202423013,2024-02-27 10:40:37,2024,2,10,Tuesday,418T,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Trespassing Call,Other,Morning
+TE202423136,2024-02-27 16:19:09,2024,2,16,Tuesday,961,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202423147,2024-02-27 16:39:34,2024,2,16,Tuesday,961H,3,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202423343,2024-02-28 08:11:31,2024,2,8,Wednesday,418T,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202423387,2024-02-28 10:43:24,2024,2,10,Wednesday,239,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Morning
+TE202423484,2024-02-28 14:48:53,2024,2,14,Wednesday,647,2,15,No place name,Apache,Unknown,Unknown,85288,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202423764,2024-02-29 10:05:40,2024,2,10,Thursday,417D,2,11,MOTEL 6,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202423766,2024-02-29 10:08:19,2024,2,10,Thursday,502,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Morning
+TE202423834,2024-02-29 12:55:37,2024,2,12,Thursday,417D,2,14,Other place,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202424373,2024-03-01 19:42:42,2024,3,19,Friday,239,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Evening
+TE202424415,2024-03-01 21:40:49,2024,3,21,Friday,415E,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202424535,2024-03-02 02:22:14,2024,3,2,Saturday,900,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202424576,2024-03-02 07:06:42,2024,3,7,Saturday,311,2,DT,A MOUNTAIN,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Indecent Exposure Call,Assault/Homicide/Sex Related,Morning
+TE202424775,2024-03-02 18:31:35,2024,3,18,Saturday,417D,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202424799,2024-03-02 19:16:13,2024,3,19,Saturday,VEHICL,2,14,No place name,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202424820,2024-03-02 20:13:15,2024,3,20,Saturday,900,2,13,MOTEL 6,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202425002,2024-03-03 08:57:21,2024,3,8,Sunday,417D,2,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202425164,2024-03-03 20:02:56,2024,3,20,Sunday,502,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Evening
+TE202425439,2024-03-04 15:25:48,2024,3,15,Monday,417D,2,15,TARGET in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202425487,2024-03-04 17:46:45,2024,3,17,Monday,911,2,21,AURORA BEHAVIORAL HEALTHCARE,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202425724,2024-03-05 10:44:47,2024,3,10,Tuesday,586,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Illegal Parking Call,Traffic,Morning
+TE202425903,2024-03-05 18:58:25,2024,3,18,Tuesday,962,1,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202426008,2024-03-06 05:03:35,2024,3,5,Wednesday,459A,2,15,VILLATREE APTS,Alameda,N,15,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE202426040,2024-03-06 07:26:54,2024,3,7,Wednesday,459FZ,5,24,EOS FITNESS,Corona/South Tempe,S,24,85284,911 System,Community Generated,Theft/Burglary From Vehicle Call,Property,Morning
+TE202426083,2024-03-06 09:39:38,2024,3,9,Wednesday,900,2,23,WALMART,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202426280,2024-03-06 18:12:18,2024,3,18,Wednesday,905,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Arson/Fire Call,Fire,Evening
+TE202426570,2024-03-07 13:35:19,2024,3,13,Thursday,961HZ,5,23,No place name,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202426580,2024-03-07 14:17:35,2024,3,14,Thursday,417D,2,14,No place name,Alameda,N,14,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202426583,2024-03-07 14:29:29,2024,3,14,Thursday,418T,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202426768,2024-03-08 01:44:42,2024,3,1,Friday,390,2,DT,JACK IN THE BOX,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Drunk Disturbing Call,Drugs/Alcohol,Night
+TE202427000,2024-03-08 16:39:49,2024,3,16,Friday,586,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Afternoon
+TE202427065,2024-03-08 19:40:00,2024,3,19,Friday,962,1,13,No place name,Diablo/Double Butte,Unknown,Unknown,Unknown,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202427124,2024-03-08 22:44:09,2024,3,22,Friday,911,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,911 Hangup Call,Administrative,Evening
+TE202427245,2024-03-09 08:37:32,2024,3,8,Saturday,900,2,21,CHAPARRAL TRAILER PARK,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202427290,2024-03-09 11:17:04,2024,3,11,Saturday,651C,2,11,TEMPE TOWN LAKE MARINA,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Non-Emergency Line,Community Generated,Animal Call,Other,Morning
+TE202427349,2024-03-09 14:34:05,2024,3,14,Saturday,510,3,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE202427454,2024-03-09 20:15:04,2024,3,20,Saturday,418T,2,13,MOTEL 6,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202427476,2024-03-09 21:16:37,2024,3,21,Saturday,239F,2,13,Other place,Diablo/Double Butte,N,13,85281,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE202427600,2024-03-10 04:53:36,2024,3,4,Sunday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202427881,2024-03-11 01:17:28,2024,3,1,Monday,929,3,19,No place name,Diablo/Double Butte,Unknown,Unknown,85282,Officer Initiated (Self-Initiated),Officer Initiated,Agency Assist Call,Administrative,Night
+TE202427972,2024-03-11 09:19:28,2024,3,9,Monday,459R,3,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Burglary Call,Property,Morning
+TE202428050,2024-03-11 12:34:00,2024,3,12,Monday,PRKCHK,2,11,INDIAN BEND WASH,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202428114,2024-03-11 15:10:42,2024,3,15,Monday,510,2,15,No place name,Apache,N,14,85288,Non-Emergency Line,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE202428228,2024-03-11 20:38:37,2024,3,20,Monday,647,2,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202428305,2024-03-12 04:11:29,2024,3,4,Tuesday,911,2,11,QUIKTRIP,Papago/North Tempe,N,11,85288,911 System,Community Generated,911 Hangup Call,Administrative,Night
+TE202428412,2024-03-12 10:23:42,2024,3,10,Tuesday,317,3,11,CIRCLE K,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Soliciting Call,Other,Morning
+TE202428442,2024-03-12 11:46:04,2024,3,11,Tuesday,XPAT,5,23,Other place,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE202428557,2024-03-12 16:04:57,2024,3,16,Tuesday,419,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202428628,2024-03-12 21:02:09,2024,3,21,Tuesday,647,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202428832,2024-03-13 12:42:46,2024,3,12,Wednesday,VEHICL,2,24,No place name,Corona/South Tempe,S,24,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202429005,2024-03-13 21:34:52,2024,3,21,Wednesday,647V,2,21,No place name,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202429396,2024-03-14 22:55:30,2024,3,22,Thursday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202429546,2024-03-15 11:28:59,2024,3,11,Friday,418G,2,15,Other place,Apache,N,15,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Morning
+TE202429551,2024-03-15 11:45:15,2024,3,11,Friday,487R,3,14,Other place,Apache,N,14,85281,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE202429772,2024-03-15 23:53:24,2024,3,23,Friday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202429830,2024-03-16 04:19:10,2024,3,4,Saturday,239F,2,24,ELEVATE AT DISCOVERY PARK,Kiwanis/The Lakes,S,24,85283,911 System,Community Generated,Family Fight Call,Domestic,Night
+TE202429868,2024-03-16 08:31:09,2024,3,8,Saturday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202429947,2024-03-16 12:59:18,2024,3,12,Saturday,459R,3,14,CUBESMART,Apache,N,14,85281,Non-Emergency Line,Community Generated,Burglary Call,Property,Afternoon
+TE202430115,2024-03-16 21:50:27,2024,3,21,Saturday,417D,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,S,19,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202430343,2024-03-17 11:57:55,2024,3,11,Sunday,SUBJEC,2,11,No place name,Papago/North Tempe,Unknown,Unknown,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202430361,2024-03-17 13:15:25,2024,3,13,Sunday,651C,2,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Non-Emergency Line,Community Generated,Animal Call,Other,Afternoon
+TE202430397,2024-03-17 15:16:11,2024,3,15,Sunday,900,2,15,THE CAMERON APARTMENTS,Apache,N,15,85288,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202430407,2024-03-17 16:09:19,2024,3,16,Sunday,900,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202430460,2024-03-17 19:24:41,2024,3,19,Sunday,961,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202430463,2024-03-17 19:27:40,2024,3,19,Sunday,415E,3,DT,CASA SPEAKEASY,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202430603,2024-03-18 07:10:22,2024,3,7,Monday,417D,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202430788,2024-03-18 16:27:58,2024,3,16,Monday,418T,2,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202430806,2024-03-18 17:34:23,2024,3,17,Monday,418T,2,15,LIGHT RAIL STATION,Apache,N,15,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202430818,2024-03-18 18:20:19,2024,3,18,Monday,SUBJEC,2,15,THE ACCESS APARTMENTS,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202430834,2024-03-18 19:31:18,2024,3,19,Monday,240,2,15,CIRCLE K,Apache,N,15,85281,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE202431014,2024-03-19 09:25:32,2024,3,9,Tuesday,459A,2,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Alarm Call,Property,Morning
+TE202431341,2024-03-20 03:51:11,2024,3,3,Wednesday,459A,2,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE202431432,2024-03-20 10:28:20,2024,3,10,Wednesday,INVEST,2,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202431580,2024-03-20 17:26:34,2024,3,17,Wednesday,585,2,19,No place name,Alameda,N,13,85282,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202431778,2024-03-21 08:39:57,2024,3,8,Thursday,418T,3,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202431896,2024-03-21 14:23:33,2024,3,14,Thursday,459A,2,23,No place name,Corona/South Tempe,S,23,85284,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202431910,2024-03-21 15:22:14,2024,3,15,Thursday,917,4,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Abandoned Vehicle Call,Vehicle,Afternoon
+TE202432000,2024-03-21 19:30:32,2024,3,19,Thursday,415P,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202432092,2024-03-22 02:09:55,2024,3,2,Friday,487,2,23,COBBLESTONE AUTO SPA,Mills/Emerald,S,23,85284,911 System,Community Generated,Theft Call,Property,Night
+TE202432229,2024-03-22 12:10:17,2024,3,12,Friday,585M,2,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202432358,2024-03-22 18:14:56,2024,3,18,Friday,SUPPLE,5,11,LA MIRAGE APARTMENTS,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Evening
+TE202432385,2024-03-22 19:37:28,2024,3,19,Friday,507,2,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Hazard Call,Traffic,Evening
+TE202432618,2024-03-23 10:20:47,2024,3,10,Saturday,927,2,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Unknown Trouble Call,Other,Morning
+TE202432874,2024-03-23 22:00:16,2024,3,22,Saturday,927,2,11,PAPAGO PARK VILLAGE,Papago/North Tempe,N,11,85288,911 System,Community Generated,Unknown Trouble Call,Other,Evening
+TE202433044,2024-03-24 10:41:27,2024,3,10,Sunday,647V,2,19,Other place,Diablo/Double Butte,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Morning
+TE202433080,2024-03-24 13:20:56,2024,3,13,Sunday,240,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Afternoon
+TE202433195,2024-03-24 21:10:23,2024,3,21,Sunday,911,2,15,No place name,Apache,N,15,85288,911 System,Community Generated,911 Hangup Call,Administrative,Evening
+TE202433791,2024-03-26 11:07:29,2024,3,11,Tuesday,417D,2,14,SEVEN ELEVEN,Apache,N,14,85281,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202433850,2024-03-26 14:12:54,2024,3,14,Tuesday,961H,2,12,No place name,Diablo/Double Butte,N,12,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202433903,2024-03-26 16:16:19,2024,3,16,Tuesday,VEHICL,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202434137,2024-03-27 08:24:59,2024,3,8,Wednesday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202434214,2024-03-27 12:23:15,2024,3,12,Wednesday,911,2,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202434274,2024-03-27 15:19:33,2024,3,15,Wednesday,900,2,21,Other place,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202434340,2024-03-27 17:29:17,2024,3,17,Wednesday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202434668,2024-03-28 13:25:57,2024,3,13,Thursday,647V,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202434678,2024-03-28 13:45:14,2024,3,13,Thursday,459A,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202434838,2024-03-28 20:04:48,2024,3,20,Thursday,VEHICL,2,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202434888,2024-03-28 22:18:19,2024,3,22,Thursday,417D,2,15,LIGHT RAIL STATION,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202435076,2024-03-29 11:24:49,2024,3,11,Friday,911,2,15,Other place,Alameda,N,15,85288,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE202435135,2024-03-29 14:15:58,2024,3,14,Friday,418T,2,14,APOLLO TEMPE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202435360,2024-03-30 00:33:35,2024,3,0,Saturday,SUBJEC,2,DT,VARSITY TAVERN,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202435472,2024-03-30 08:22:38,2024,3,8,Saturday,487,2,14,RAISING CANE'S,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE202435535,2024-03-30 11:07:39,2024,3,11,Saturday,459A,2,13,Other place,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202435564,2024-03-30 12:35:03,2024,3,12,Saturday,418T,2,15,No place name,Apache,N,15,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202435637,2024-03-30 16:15:00,2024,3,16,Saturday,418,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE202435705,2024-03-30 19:10:09,2024,3,19,Saturday,418,3,15,APACHE SUBSTATION,Apache,N,15,85281,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Evening
+TE202435858,2024-03-31 03:35:18,2024,3,3,Sunday,900,2,21,RANCHO TEMPE TP,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202435980,2024-03-31 15:19:35,2024,3,15,Sunday,XPAT,5,15,No place name,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Afternoon
+TE202436084,2024-03-31 21:49:13,2024,3,21,Sunday,900,2,24,ELEVATE AT DISCOVERY PARK,Kiwanis/The Lakes,S,24,85283,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202436394,2024-04-01 20:12:28,2024,4,20,Monday,487R,3,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Evening
+TE202436507,2024-04-02 08:37:56,2024,4,8,Tuesday,586,4,24,No place name,Corona/South Tempe,S,24,85283,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202436655,2024-04-02 14:41:19,2024,4,14,Tuesday,418T,3,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202436689,2024-04-02 15:56:53,2024,4,15,Tuesday,917,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Abandoned Vehicle Call,Vehicle,Afternoon
+TE202436712,2024-04-02 16:30:39,2024,4,16,Tuesday,419,4,11,MOTEL 6,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Afternoon
+TE202436792,2024-04-02 21:02:49,2024,4,21,Tuesday,416,2,19,CIRCLE K,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Criminal Damage Call,Property,Evening
+TE202436828,2024-04-02 23:23:19,2024,4,23,Tuesday,459A,2,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Alarm Call,Property,Evening
+TE202437007,2024-04-03 12:40:32,2024,4,12,Wednesday,418T,3,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202437052,2024-04-03 14:28:52,2024,4,14,Wednesday,418T,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Trespassing Call,Other,Afternoon
+TE202437456,2024-04-04 14:51:30,2024,4,14,Thursday,239F,2,19,WALMART,Alameda,S,19,85282,911 System,Community Generated,Family Fight Call,Domestic,Afternoon
+TE202437494,2024-04-04 16:17:10,2024,4,16,Thursday,VEHICL,2,15,No place name,Apache,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202437619,2024-04-04 22:09:49,2024,4,22,Thursday,245,1,11,TEMPE TOWN LAKE MARINA,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE202437654,2024-04-05 00:29:38,2024,4,0,Friday,VEHICL,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202437659,2024-04-05 01:06:49,2024,4,1,Friday,239,2,DT,RODEO RANCH,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Night
+TE202437840,2024-04-05 15:02:38,2024,4,15,Friday,459A,2,12,No place name,Diablo/Double Butte,N,12,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202437931,2024-04-05 19:33:29,2024,4,19,Friday,927,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Unknown Trouble Call,Other,Evening
+TE202438061,2024-04-06 02:08:35,2024,4,2,Saturday,961,2,22,No place name,Kiwanis/The Lakes,S,24,85283,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Night
+TE202438113,2024-04-06 08:26:30,2024,4,8,Saturday,PRKCHK,2,21,KIWANIS PARK,Kiwanis/The Lakes,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202438119,2024-04-06 08:46:08,2024,4,8,Saturday,417D,2,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202438224,2024-04-06 14:27:46,2024,4,14,Saturday,927N,1,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202438270,2024-04-06 17:48:08,2024,4,17,Saturday,510,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE202438509,2024-04-07 07:17:18,2024,4,7,Sunday,506,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Morning
+TE202438630,2024-04-07 16:55:05,2024,4,16,Sunday,929,3,15,RAC,Unknown,Unknown,Unknown,Unknown,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Afternoon
+TE202438704,2024-04-07 22:11:38,2024,4,22,Sunday,ATL,5,21,No place name,Diablo/Double Butte,S,21,85283,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Evening
+TE202439254,2024-04-09 12:59:06,2024,4,12,Tuesday,487R,3,21,Other place,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202439360,2024-04-09 18:30:02,2024,4,18,Tuesday,510,3,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Evening
+TE202439364,2024-04-09 18:44:15,2024,4,18,Tuesday,507,2,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Evening
+TE202439567,2024-04-10 12:07:43,2024,4,12,Wednesday,900,2,15,No place name,Apache,N,15,85288,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202439701,2024-04-10 17:27:48,2024,4,17,Wednesday,419,4,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202439710,2024-04-10 17:54:15,2024,4,17,Wednesday,506,4,23,CIRCLE K,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Afternoon
+TE202439992,2024-04-11 13:13:19,2024,4,13,Thursday,961,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202439995,2024-04-11 13:21:00,2024,4,13,Thursday,601J,2,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Missing Person/Juvenile Call,Juvenile,Afternoon
+TE202440103,2024-04-11 18:14:40,2024,4,18,Thursday,419,4,23,No place name,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Evening
+TE202440206,2024-04-11 23:54:02,2024,4,23,Thursday,962,1,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202440290,2024-04-12 06:20:08,2024,4,6,Friday,901V,1,11,No place name,Papago/North Tempe,N,11,85288,911 System,Community Generated,Overdose Call,Health and Welfare,Morning
+TE202440373,2024-04-12 12:03:32,2024,4,12,Friday,236,2,21,Other place,Diablo/Double Butte,S,21,85283,Non-Emergency Line,Community Generated,Threat Call,Threat,Afternoon
+TE202440772,2024-04-13 11:08:25,2024,4,11,Saturday,961,2,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202441043,2024-04-13 23:50:48,2024,4,23,Saturday,SUBJEC,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202441046,2024-04-13 23:54:59,2024,4,23,Saturday,415H,3,21,No place name,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Animal Call,Other,Evening
+TE202441113,2024-04-14 03:35:14,2024,4,3,Sunday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202441448,2024-04-15 09:26:42,2024,4,9,Monday,VEHICL,2,24,No place name,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202441468,2024-04-15 10:14:00,2024,4,10,Monday,VEHICL,2,24,Other place,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202441562,2024-04-15 15:18:06,2024,4,15,Monday,487R,3,DT,STARBUCKS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202441567,2024-04-15 15:26:25,2024,4,15,Monday,SECCHK,2,15,No place name,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202441921,2024-04-16 13:16:35,2024,4,13,Tuesday,928C,3,14,CSL PLASMA,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Found Property Call,Property,Afternoon
+TE202442553,2024-04-18 08:22:10,2024,4,8,Thursday,586,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202442609,2024-04-18 12:00:17,2024,4,12,Thursday,585,2,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202442842,2024-04-18 22:30:54,2024,4,22,Thursday,ATL,5,15,CIRCLE K,Apache,N,15,85288,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE202443017,2024-04-19 11:29:26,2024,4,11,Friday,900,2,20,CONNOLLY MIDDLE SCHOOL,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Check Welfare Call,Health and Welfare,Morning
+TE202443248,2024-04-19 22:35:10,2024,4,22,Friday,VEHICL,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202443273,2024-04-19 23:26:23,2024,4,23,Friday,910,1,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Evening
+TE202443405,2024-04-20 09:20:32,2024,4,9,Saturday,585M,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Morning
+TE202443728,2024-04-21 00:25:50,2024,4,0,Sunday,961,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Accident Call,Traffic,Night
+TE202443922,2024-04-21 14:10:05,2024,4,14,Sunday,962,1,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202443942,2024-04-21 15:21:02,2024,4,15,Sunday,502,4,21,No place name,Kiwanis/The Lakes,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Afternoon
+TE202444255,2024-04-22 10:53:10,2024,4,10,Monday,502,4,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Morning
+TE202444611,2024-04-23 10:34:11,2024,4,10,Tuesday,901,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Injured/Sick Person Call,Health and Welfare,Morning
+TE202444614,2024-04-23 10:44:27,2024,4,10,Tuesday,SECCHK,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202444646,2024-04-23 11:51:44,2024,4,11,Tuesday,962,1,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202444919,2024-04-24 05:11:15,2024,4,5,Wednesday,459R,3,19,Other place,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Burglary Call,Property,Night
+TE202444952,2024-04-24 08:21:18,2024,4,8,Wednesday,417D,2,13,TEMPE SAINT LUKES,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202445050,2024-04-24 13:33:21,2024,4,13,Wednesday,961,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202445099,2024-04-24 15:37:03,2024,4,15,Wednesday,928C,3,23,No place name,Mills/Emerald,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Found Property Call,Property,Afternoon
+TE202445131,2024-04-24 17:02:14,2024,4,17,Wednesday,417D,3,15,No place name,Apache,N,15,85281,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202445179,2024-04-24 19:31:24,2024,4,19,Wednesday,647V,2,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202445360,2024-04-25 11:10:29,2024,4,11,Thursday,585,2,22,No place name,Kiwanis/The Lakes,S,24,85283,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Morning
+TE202445545,2024-04-25 19:31:28,2024,4,19,Thursday,415E,3,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202445716,2024-04-26 08:32:46,2024,4,8,Friday,417D,2,20,HOLLIS PARK,Alameda,S,20,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202445813,2024-04-26 13:25:51,2024,4,13,Friday,SUPPLE,3,15,MARSHALLS in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Afternoon
+TE202446001,2024-04-26 21:30:36,2024,4,21,Friday,459A,2,23,No place name,Mills/Emerald,S,23,85283,911 System,Community Generated,Alarm Call,Property,Evening
+TE202446100,2024-04-27 04:30:58,2024,4,4,Saturday,ATL,5,21,No place name,Diablo/Double Butte,S,21,85283,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Night
+TE202446251,2024-04-27 13:35:45,2024,4,13,Saturday,459A,2,21,Other place,Mills/Emerald,S,21,85283,911 System,Community Generated,Alarm Call,Property,Afternoon
+TE202446332,2024-04-27 18:00:01,2024,4,18,Saturday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202446733,2024-04-28 18:29:12,2024,4,18,Sunday,418T,2,12,REDPOINT TEMPE,Diablo/Double Butte,N,12,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202447066,2024-04-29 16:20:39,2024,4,16,Monday,927,2,14,SAFEWAY,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Unknown Trouble Call,Other,Afternoon
+TE202447080,2024-04-29 17:09:14,2024,4,17,Monday,459A,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202447154,2024-04-29 21:27:10,2024,4,21,Monday,459,1,15,No place name,Apache,N,15,85288,911 System,Community Generated,Burglary Call,Property,Evening
+TE202447411,2024-04-30 13:12:04,2024,4,13,Tuesday,586,4,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Illegal Parking Call,Traffic,Afternoon
+TE202447457,2024-04-30 15:23:16,2024,4,15,Tuesday,INVEST,2,20,MCDONALDS,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202447612,2024-05-01 01:28:43,2024,5,1,Wednesday,910,1,21,CHAPARRAL TRAILER PARK,Mills/Emerald,S,21,85283,911 System,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Night
+TE202448035,2024-05-02 04:58:57,2024,5,4,Thursday,459A,2,21,No place name,Mills/Emerald,S,21,85283,911 System,Community Generated,Alarm Call,Property,Night
+TE202448157,2024-05-02 11:34:11,2024,5,11,Thursday,647,2,14,Other place,Apache,N,14,85288,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE202448235,2024-05-02 15:16:08,2024,5,15,Thursday,CODE5,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202448390,2024-05-02 22:38:36,2024,5,22,Thursday,647,2,15,WILLOW CREEK APARTMENTS,Alameda,N,15,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202448463,2024-05-03 04:23:58,2024,5,4,Friday,PRKCHK,2,11,PAPAGO PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202448526,2024-05-03 09:42:54,2024,5,9,Friday,CODE5,2,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202448565,2024-05-03 11:23:59,2024,5,11,Friday,418T,2,19,TIDES AT SOUTH TEMPE,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Trespassing Call,Other,Morning
+TE202448594,2024-05-03 13:03:33,2024,5,13,Friday,419,4,13,TEMPE SAINT LUKES,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202448634,2024-05-03 15:29:53,2024,5,15,Friday,929,3,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Afternoon
+TE202448704,2024-05-03 18:55:02,2024,5,18,Friday,SUBJEC,2,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202449197,2024-05-04 21:48:14,2024,5,21,Saturday,245R,3,21,Other place,Mills/Emerald,S,21,85282,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE202449298,2024-05-05 02:21:15,2024,5,2,Sunday,585M,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Night
+TE202449458,2024-05-05 13:44:11,2024,5,13,Sunday,487Z,5,22,HARPER APARTMENTS,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202449473,2024-05-05 14:43:42,2024,5,14,Sunday,239F,2,14,ONNIX APARTMENTS,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Afternoon
+TE202449959,2024-05-07 00:44:39,2024,5,0,Tuesday,SUBJEC,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202450009,2024-05-07 07:17:30,2024,5,7,Tuesday,VEHICL,2,24,Other place,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202450040,2024-05-07 08:53:51,2024,5,8,Tuesday,OTHER,3,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Other (rare call type),Other,Morning
+TE202450087,2024-05-07 10:49:26,2024,5,10,Tuesday,502,4,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Morning
+TE202450436,2024-05-08 09:36:15,2024,5,9,Wednesday,INVEST,2,13,TEMPE HIGH SCHOOL,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202450441,2024-05-08 09:52:11,2024,5,9,Wednesday,418T,2,23,CIRCLE K,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202450574,2024-05-08 16:22:07,2024,5,16,Wednesday,961,2,19,No place name,Alameda,N,13,85282,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202450740,2024-05-09 02:54:25,2024,5,2,Thursday,PRKCHK,2,22,SCUDDER PARK,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202450776,2024-05-09 06:50:59,2024,5,6,Thursday,SUPPLE,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Morning
+TE202450900,2024-05-09 12:57:09,2024,5,12,Thursday,418T,2,11,IN N OUT BURGER,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202450975,2024-05-09 16:20:40,2024,5,16,Thursday,928C,3,11,HAMPTON INN SUITES,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Found Property Call,Property,Afternoon
+TE202451140,2024-05-10 01:32:44,2024,5,1,Friday,647V,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Night
+TE202451376,2024-05-10 17:23:02,2024,5,17,Friday,419,4,21,SOFIA APARTMENTS,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202451496,2024-05-10 22:21:03,2024,5,22,Friday,418T,2,13,DALEY PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Trespassing Call,Other,Evening
+TE202451584,2024-05-11 02:44:52,2024,5,2,Saturday,585M,2,21,No place name,Diablo/Double Butte,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Night
+TE202451724,2024-05-11 14:42:57,2024,5,14,Saturday,419,4,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202452155,2024-05-12 17:30:30,2024,5,17,Sunday,901,2,11,No place name,Papago/North Tempe,N,11,85288,911 System,Community Generated,Injured/Sick Person Call,Health and Welfare,Afternoon
+TE202452364,2024-05-13 11:07:51,2024,5,11,Monday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202452537,2024-05-13 20:38:47,2024,5,20,Monday,901D,2,21,MCDONALDS,Mills/Emerald,S,21,85283,911 System,Community Generated,Subject Down Call,Health and Welfare,Evening
+TE202452833,2024-05-14 16:32:41,2024,5,16,Tuesday,487B,2,21,FRYS FOOD & DRUG STORE,Diablo/Double Butte,S,21,85283,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Afternoon
+TE202452976,2024-05-15 01:27:24,2024,5,1,Wednesday,901D,2,14,NEXA APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Subject Down Call,Health and Welfare,Night
+TE202453268,2024-05-15 18:50:08,2024,5,18,Wednesday,ATL,5,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE202453746,2024-05-17 01:11:27,2024,5,1,Friday,415E,3,22,TIDES LAKESIDE APARTMENTS,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202453827,2024-05-17 09:24:52,2024,5,9,Friday,929,3,GUAD,No place name,Unknown,Unknown,Unknown,85283,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE202453904,2024-05-17 12:50:38,2024,5,12,Friday,900,2,11,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202453993,2024-05-17 16:24:11,2024,5,16,Friday,928,4,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Found Property Call,Property,Afternoon
+TE202454051,2024-05-17 19:14:24,2024,5,19,Friday,SUBJEC,2,11,LIGHT RAIL STATION,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202454054,2024-05-17 19:37:30,2024,5,19,Friday,647V,2,15,CIRCLE K,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Evening
+TE202454140,2024-05-17 23:22:45,2024,5,23,Friday,900,3,11,MOTEL 6,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202454296,2024-05-18 10:24:51,2024,5,10,Saturday,961,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202454302,2024-05-18 10:39:49,2024,5,10,Saturday,911,2,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE202454418,2024-05-18 16:39:39,2024,5,16,Saturday,390D,2,15,No place name,Apache,N,14,85281,Non-Emergency Line,Community Generated,Drunk Driver Call,Drugs/Alcohol,Afternoon
+TE202454452,2024-05-18 18:38:22,2024,5,18,Saturday,928,4,DT,CASA SUNBA,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Found Property Call,Property,Evening
+TE202454593,2024-05-19 00:41:04,2024,5,0,Sunday,PEND,9,11,RIO PARADISO APARTMENT HOMES,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Null (No Type Listed),Undefined,Night
+TE202454620,2024-05-19 01:55:25,2024,5,1,Sunday,XPAT,5,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Night
+TE202454652,2024-05-19 04:04:19,2024,5,4,Sunday,487B,2,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Night
+TE202454661,2024-05-19 05:00:23,2024,5,5,Sunday,PRKCHK,2,11,PAPAGO PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202454777,2024-05-19 13:50:00,2024,5,13,Sunday,647,2,14,DUTCH BROS COFFEE,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202454784,2024-05-19 14:34:34,2024,5,14,Sunday,ATL,5,23,No place name,Unknown,Unknown,Unknown,Unknown,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202454808,2024-05-19 16:15:28,2024,5,16,Sunday,459A,2,15,No place name,Apache,N,15,85288,911 System,Community Generated,Alarm Call,Property,Afternoon
+TE202455150,2024-05-20 12:23:16,2024,5,12,Monday,900,2,20,CONNOLLY MIDDLE SCHOOL,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Check Welfare Call,Health and Welfare,Afternoon
+TE202455359,2024-05-20 23:00:29,2024,5,23,Monday,900,2,21,MERCURY ON MILL,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202455545,2024-05-21 12:29:06,2024,5,12,Tuesday,INVEST,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202455557,2024-05-21 13:03:24,2024,5,13,Tuesday,487R,3,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202455563,2024-05-21 13:21:50,2024,5,13,Tuesday,OTHER,2,23,No place name,Mills/Emerald,S,23,85283,911 System,Community Generated,Other (rare call type),Property,Afternoon
+TE202455599,2024-05-21 14:45:48,2024,5,14,Tuesday,585M,2,20,No place name,Kiwanis/The Lakes,S,20,85282,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202455704,2024-05-21 19:39:44,2024,5,19,Tuesday,502,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Evening
+TE202455744,2024-05-21 21:49:54,2024,5,21,Tuesday,961,2,15,No place name,Apache,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Accident Call,Traffic,Evening
+TE202455781,2024-05-22 01:17:43,2024,5,1,Wednesday,585M,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,911 System,Community Generated,Traffic Hazard Call,Traffic,Night
+TE202455796,2024-05-22 03:53:30,2024,5,3,Wednesday,239,2,DT,LIGHT RAIL STATION,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Fight Call,Assault/Homicide/Sex Related,Night
+TE202455894,2024-05-22 09:55:10,2024,5,9,Wednesday,318,3,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Fraud Call,Fraud,Morning
+TE202456124,2024-05-22 22:04:32,2024,5,22,Wednesday,OTHER,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Other (rare call type),Other,Evening
+TE202456154,2024-05-23 00:28:51,2024,5,0,Thursday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202456165,2024-05-23 01:58:12,2024,5,1,Thursday,418T,2,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202456280,2024-05-23 10:59:00,2024,5,10,Thursday,647,2,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE202456880,2024-05-24 19:24:35,2024,5,19,Friday,900,2,21,MISSION SPRINGS APARTMENTS,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202457123,2024-05-25 08:28:52,2024,5,8,Saturday,459A,2,13,Other place,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202457182,2024-05-25 11:19:42,2024,5,11,Saturday,SUPPLE,2,15,THE ACCESS APARTMENTS,Apache,N,15,85281,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Morning
+TE202457431,2024-05-26 00:44:25,2024,5,0,Sunday,900,2,15,Other place,Apache,N,15,85288,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202457473,2024-05-26 02:31:23,2024,5,2,Sunday,418T,2,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202457940,2024-05-27 10:16:39,2024,5,10,Monday,487B,2,23,WALMART,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Morning
+TE202458907,2024-05-29 20:36:52,2024,5,20,Wednesday,901D,2,15,No place name,Apache,N,14,85281,Non-Emergency Line,Community Generated,Subject Down Call,Health and Welfare,Evening
+TE202459005,2024-05-30 05:21:21,2024,5,5,Thursday,VEHICL,2,21,No place name,Kiwanis/The Lakes,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202459151,2024-05-30 13:23:47,2024,5,13,Thursday,928,4,23,DOLLAR TREE,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Found Property Call,Property,Afternoon
+TE202459254,2024-05-30 17:30:45,2024,5,17,Thursday,SUPPLE,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Afternoon
+TE202459344,2024-05-30 22:30:22,2024,5,22,Thursday,585M,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Evening
+TE202459359,2024-05-30 23:21:48,2024,5,23,Thursday,ATL,5,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE202459672,2024-05-31 18:31:04,2024,5,18,Friday,239,2,15,Other place,Apache,N,15,85288,911 System,Community Generated,Fight Call,Assault/Homicide/Sex Related,Evening
+TE202459736,2024-05-31 21:23:37,2024,5,21,Friday,OTHER,5,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Other (rare call type),Vehicle,Evening
+TE202459740,2024-05-31 21:27:33,2024,5,21,Friday,647,2,13,CIRCLE K,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202460001,2024-06-01 12:37:49,2024,6,12,Saturday,PRKCHK,2,11,PAPAGO PARK VILLAGE,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202460201,2024-06-01 21:50:44,2024,6,21,Saturday,SUBJEC,2,20,TIDES ON EAST BROADWAY APARTMENTS,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202460665,2024-06-03 07:46:12,2024,6,7,Monday,651,3,11,Other place,Papago/North Tempe,N,11,85288,911 System,Community Generated,Animal Call,Other,Morning
+TE202460961,2024-06-04 07:05:12,2024,6,7,Tuesday,962H,1,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202461088,2024-06-04 13:18:35,2024,6,13,Tuesday,900,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202461151,2024-06-04 16:18:06,2024,6,16,Tuesday,SUBJEC,2,15,Other place,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202461160,2024-06-04 16:30:03,2024,6,16,Tuesday,961H,2,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202461183,2024-06-04 17:26:55,2024,6,17,Tuesday,900,2,23,No place name,Kiwanis/The Lakes,S,23,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202461428,2024-06-05 13:09:13,2024,6,13,Wednesday,236R,3,23,No place name,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Threat Call,Threat,Afternoon
+TE202461590,2024-06-05 21:08:28,2024,6,21,Wednesday,502,4,11,MOEUR PARK,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Evening
+TE202461619,2024-06-05 22:29:17,2024,6,22,Wednesday,417D,2,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202461719,2024-06-06 09:13:18,2024,6,9,Thursday,SUPPLE,3,23,STRADA APARTMENTS,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Morning
+TE202461723,2024-06-06 09:22:58,2024,6,9,Thursday,SUBJEC,2,14,CVS,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202461750,2024-06-06 11:10:10,2024,6,11,Thursday,419,4,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Morning
+TE202461848,2024-06-06 16:54:45,2024,6,16,Thursday,SECCHK,2,15,ESQUER PARK,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202461937,2024-06-06 21:25:52,2024,6,21,Thursday,900,2,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202462010,2024-06-07 02:07:20,2024,6,2,Friday,418T,2,11,CIRCLE K,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202462554,2024-06-08 14:12:07,2024,6,14,Saturday,511,2,21,No place name,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202463005,2024-06-09 17:26:15,2024,6,17,Sunday,236R,3,19,Other place,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Threat Call,Threat,Afternoon
+TE202463317,2024-06-10 15:20:45,2024,6,15,Monday,419,4,15,Other place,Alameda,N,15,85288,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202463434,2024-06-10 23:29:19,2024,6,23,Monday,647V,2,23,No place name,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE202463530,2024-06-11 08:21:20,2024,6,8,Tuesday,586,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202463625,2024-06-11 13:22:27,2024,6,13,Tuesday,585M,2,15,No place name,Apache,N,15,85288,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202463905,2024-06-12 08:56:50,2024,6,8,Wednesday,SUBJEC,2,19,Other place,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202463942,2024-06-12 11:06:34,2024,6,11,Wednesday,SUBJEC,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202464002,2024-06-12 14:03:20,2024,6,14,Wednesday,SECCHK,2,11,PAPAGO PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202464110,2024-06-12 18:54:44,2024,6,18,Wednesday,901D,2,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Subject Down Call,Health and Welfare,Evening
+TE202464157,2024-06-12 22:32:07,2024,6,22,Wednesday,418T,2,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202464585,2024-06-14 02:38:58,2024,6,2,Friday,XPAT,5,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Night
+TE202464612,2024-06-14 05:56:54,2024,6,5,Friday,459A,2,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE202464645,2024-06-14 08:32:18,2024,6,8,Friday,459A,2,22,LAKEVIEW AT THE BAY APARTMENTS,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202464829,2024-06-14 19:22:28,2024,6,19,Friday,900,2,15,No place name,Alameda,N,15,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202464848,2024-06-14 20:13:33,2024,6,20,Friday,OTHER,1,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Other (rare call type),Health and Welfare,Evening
+TE202465012,2024-06-15 02:54:19,2024,6,2,Saturday,237,3,11,STARBUCKS,Papago/North Tempe,N,11,85288,911 System,Community Generated,Drugs Call,Drugs/Alcohol,Night
+TE202465057,2024-06-15 07:41:57,2024,6,7,Saturday,418T,3,11,QUIKTRIP,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE202465075,2024-06-15 08:25:36,2024,6,8,Saturday,VEHICL,2,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202465583,2024-06-16 18:46:19,2024,6,18,Sunday,417G,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Subject W/ Weapon Call,Threat,Evening
+TE202465624,2024-06-16 21:42:20,2024,6,21,Sunday,601R,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Runaway Juvenile Call,Juvenile,Evening
+TE202465732,2024-06-17 07:51:17,2024,6,7,Monday,900,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202465792,2024-06-17 10:26:25,2024,6,10,Monday,VEHICL,2,24,RAISING CANE'S,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202466006,2024-06-18 01:52:19,2024,6,1,Tuesday,418G,2,23,SAN SONOMA,Mills/Emerald,S,23,85284,911 System,Community Generated,Unwanted Guest Call,Domestic,Night
+TE202466094,2024-06-18 10:06:46,2024,6,10,Tuesday,900,2,11,AURA WATERMARK APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Check Welfare Call,Health and Welfare,Morning
+TE202466116,2024-06-18 10:51:50,2024,6,10,Tuesday,VEHICL,2,15,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202466620,2024-06-19 18:40:02,2024,6,18,Wednesday,459FR,3,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Theft/Burglary From Vehicle Call,Property,Evening
+TE202466721,2024-06-20 01:09:22,2024,6,1,Thursday,900,2,23,WALMART,Mills/Emerald,S,23,85284,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202466736,2024-06-20 02:30:02,2024,6,2,Thursday,418T,2,14,QUIKTRIP,Alameda,N,14,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202466813,2024-06-20 10:27:40,2024,6,10,Thursday,928C,3,DT,THE LOCAL APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Found Property Call,Property,Morning
+TE202466814,2024-06-20 10:30:59,2024,6,10,Thursday,502,4,19,WALMART,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Morning
+TE202466832,2024-06-20 11:26:16,2024,6,11,Thursday,900,2,21,MERCURY ON MILL,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202466915,2024-06-20 16:12:12,2024,6,16,Thursday,900,2,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202466946,2024-06-20 17:53:01,2024,6,17,Thursday,415E,3,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Afternoon
+TE202466992,2024-06-20 20:54:56,2024,6,20,Thursday,900,2,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202467141,2024-06-21 09:17:15,2024,6,9,Friday,VEHICL,2,15,No place name,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202467300,2024-06-21 18:01:52,2024,6,18,Friday,929,3,15,Other place,Apache,N,15,85288,911 System,Community Generated,Agency Assist Call,Administrative,Evening
+TE202467319,2024-06-21 19:15:27,2024,6,19,Friday,TRANS,9,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202467564,2024-06-22 10:11:26,2024,6,10,Saturday,416R,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Criminal Damage Call,Property,Morning
+TE202467588,2024-06-22 11:13:02,2024,6,11,Saturday,SUBJEC,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202467674,2024-06-22 17:12:54,2024,6,17,Saturday,419IZ,5,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Identity Theft Call,Fraud,Afternoon
+TE202467825,2024-06-23 00:23:10,2024,6,0,Sunday,910,1,21,OMNIA BASELINE APARTMENTS,Mills/Emerald,S,21,85283,911 System,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Night
+TE202468473,2024-06-24 20:04:20,2024,6,20,Monday,ATL,5,15,No place name,Apache,N,15,85281,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Evening
+TE202468515,2024-06-24 22:43:37,2024,6,22,Monday,VEHICL,2,23,No place name,Mills/Emerald,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202468743,2024-06-25 13:52:36,2024,6,13,Tuesday,417D,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202468886,2024-06-25 23:34:52,2024,6,23,Tuesday,488V,3,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Recovered Stolen Vehicle Call,Property,Evening
+TE202468918,2024-06-26 03:45:59,2024,6,3,Wednesday,239F,2,23,FINISTERA APARTMENTS,Mills/Emerald,S,23,85283,911 System,Community Generated,Family Fight Call,Domestic,Night
+TE202469335,2024-06-27 06:50:57,2024,6,6,Thursday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202469667,2024-06-28 00:57:17,2024,6,0,Friday,647,2,11,MOTEL 6,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Night
+TE202469861,2024-06-28 15:08:14,2024,6,15,Friday,311,2,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Indecent Exposure Call,Assault/Homicide/Sex Related,Afternoon
+TE202470021,2024-06-28 23:03:56,2024,6,23,Friday,901,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Injured/Sick Person Call,Health and Welfare,Evening
+TE202470092,2024-06-29 02:33:07,2024,6,2,Saturday,418T,3,15,TARGET in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202470411,2024-06-30 00:01:19,2024,6,0,Sunday,586,4,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Illegal Parking Call,Traffic,Night
+TE202470587,2024-06-30 12:04:39,2024,6,12,Sunday,459A,2,21,No place name,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE202470669,2024-06-30 17:44:52,2024,6,17,Sunday,417D,2,21,Other place,Mills/Emerald,S,21,85282,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Afternoon
+TE202470722,2024-06-30 21:31:08,2024,6,21,Sunday,418T,2,20,MCCLINTOCK HIGH SCHOOL,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202471386,2024-07-02 18:08:43,2024,7,18,Tuesday,SUBJEC,2,11,Other place,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202471502,2024-07-03 03:54:55,2024,7,3,Wednesday,459A,2,24,FRYS FUEL CENTER,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE202471595,2024-07-03 10:02:49,2024,7,10,Wednesday,961,2,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202471696,2024-07-03 15:58:41,2024,7,15,Wednesday,240,2,19,Other place,Alameda,S,19,85282,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Afternoon
+TE202471807,2024-07-03 22:40:00,2024,7,22,Wednesday,240,2,14,Other place,Alameda,N,14,85282,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE202471838,2024-07-04 01:59:01,2024,7,1,Thursday,419,4,13,MOTEL 6,Diablo/Double Butte,N,13,85281,911 System,Community Generated,Criminal Information Call,Administrative,Night
+TE202472126,2024-07-04 21:11:39,2024,7,21,Thursday,506F,3,22,Other place,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Evening
+TE202472194,2024-07-04 22:54:50,2024,7,22,Thursday,390D,2,15,PARKSIDE APARTMENTS,Apache,N,15,85281,Non-Emergency Line,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE202472197,2024-07-04 22:56:46,2024,7,22,Thursday,506F,3,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Evening
+TE202472457,2024-07-05 15:24:40,2024,7,15,Friday,911,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202472486,2024-07-05 16:56:56,2024,7,16,Friday,900,2,DT,MARRIOTT PARKING GARAGE,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202472603,2024-07-05 21:46:41,2024,7,21,Friday,506F,3,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Evening
+TE202472637,2024-07-05 23:18:48,2024,7,23,Friday,VEHICL,2,11,No place name,Papago/North Tempe,Unknown,Unknown,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202472720,2024-07-06 03:43:39,2024,7,3,Saturday,VEHICL,2,20,No place name,Kiwanis/The Lakes,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202472863,2024-07-06 14:06:06,2024,7,14,Saturday,487VR,3,21,Other place,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Stolen Vehicle Call,Property,Afternoon
+TE202472933,2024-07-06 19:22:49,2024,7,19,Saturday,ATL,5,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Evening
+TE202473111,2024-07-07 04:30:22,2024,7,4,Sunday,415E,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202473904,2024-07-09 16:13:46,2024,7,16,Tuesday,900,2,23,CVS,Corona/South Tempe,S,23,85284,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202474062,2024-07-10 05:34:25,2024,7,5,Wednesday,VEHICL,2,23,No place name,Corona/South Tempe,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202474229,2024-07-10 14:54:57,2024,7,14,Wednesday,418,3,21,No place name,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE202474277,2024-07-10 17:29:40,2024,7,17,Wednesday,459A,2,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Alarm Call,Property,Afternoon
+TE202474460,2024-07-11 08:22:54,2024,7,8,Thursday,585M,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Morning
+TE202474544,2024-07-11 13:42:56,2024,7,13,Thursday,585M,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Traffic Hazard Call,Traffic,Afternoon
+TE202474706,2024-07-11 22:54:30,2024,7,22,Thursday,VEHICL,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202474898,2024-07-12 11:58:25,2024,7,11,Friday,647,2,23,SEVEN ELEVEN,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Suspicious Person/Vehicle Call,Other,Morning
+TE202475236,2024-07-13 10:02:47,2024,7,10,Saturday,459A,2,23,SAN MARINO APARTMENTS,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202475322,2024-07-13 16:19:15,2024,7,16,Saturday,419,4,15,THE ACCESS APARTMENTS,Apache,N,15,85281,911 System,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202475333,2024-07-13 16:51:34,2024,7,16,Saturday,418T,2,19,FRYS FOOD & DRUG STORE,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202475380,2024-07-13 19:16:59,2024,7,19,Saturday,VEHICL,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202475482,2024-07-13 23:39:25,2024,7,23,Saturday,417D,2,21,EMBASSY SUITES,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE202475569,2024-07-14 06:11:21,2024,7,6,Sunday,961H,3,14,Other place,Alameda,N,14,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202475646,2024-07-14 11:40:07,2024,7,11,Sunday,SUPPLE,3,13,No place name,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Morning
+TE202475679,2024-07-14 13:21:49,2024,7,13,Sunday,900,2,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202475949,2024-07-15 10:19:31,2024,7,10,Monday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202476045,2024-07-15 16:18:10,2024,7,16,Monday,503R,3,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Afternoon
+TE202476087,2024-07-15 19:10:22,2024,7,19,Monday,928C,3,12,WESTMOUNT AT DOWNTOWN TEMPE,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Found Property Call,Property,Evening
+TE202476100,2024-07-15 20:13:51,2024,7,20,Monday,239,2,DT,TEMPE BEACH PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Fight Call,Assault/Homicide/Sex Related,Evening
+TE202476134,2024-07-15 22:40:31,2024,7,22,Monday,510,3,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Evening
+TE202476206,2024-07-16 06:48:20,2024,7,6,Tuesday,900,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE202476229,2024-07-16 07:55:57,2024,7,7,Tuesday,647,2,21,No place name,Diablo/Double Butte,S,21,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE202476304,2024-07-16 11:05:27,2024,7,11,Tuesday,961H,3,24,No place name,Kiwanis/The Lakes,S,24,85283,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202476319,2024-07-16 11:37:49,2024,7,11,Tuesday,CODE5,2,11,FOOD CITY,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202476570,2024-07-17 04:47:01,2024,7,4,Wednesday,419IZ,5,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Identity Theft Call,Fraud,Night
+TE202476752,2024-07-17 13:27:34,2024,7,13,Wednesday,239F,2,23,No place name,Corona/South Tempe,S,23,85284,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Afternoon
+TE202476785,2024-07-17 15:01:14,2024,7,15,Wednesday,TEST,9,15,APACHE SUBSTATION,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Test Call,Administrative,Afternoon
+TE202476844,2024-07-17 18:13:57,2024,7,18,Wednesday,390D,2,22,No place name,Kiwanis/The Lakes,S,22,85282,911 System,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE202477001,2024-07-18 09:07:27,2024,7,9,Thursday,585,2,23,No place name,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Morning
+TE202477020,2024-07-18 09:44:18,2024,7,9,Thursday,418,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Morning
+TE202477159,2024-07-18 16:16:30,2024,7,16,Thursday,961,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202477343,2024-07-19 06:05:57,2024,7,6,Friday,VEHICL,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202477431,2024-07-19 11:09:08,2024,7,11,Friday,962,2,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202477461,2024-07-19 12:39:53,2024,7,12,Friday,647,2,21,AVANA TEMPE APARTMENTS,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202477466,2024-07-19 12:48:34,2024,7,12,Friday,647V,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE202477514,2024-07-19 15:03:40,2024,7,15,Friday,487B,2,20,DOLLAR TREE,Alameda,S,20,85282,911 System,Community Generated,Shoplifting Call,Property,Afternoon
+TE202477721,2024-07-20 02:58:36,2024,7,2,Saturday,415P,2,15,Other place,Apache,N,15,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202477943,2024-07-20 19:57:31,2024,7,19,Saturday,900,2,23,GARDEN GROVE APARTMENTS,Mills/Emerald,S,23,85283,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202478064,2024-07-21 02:13:58,2024,7,2,Sunday,VEHICL,2,14,RAISING CANE'S,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202478086,2024-07-21 04:20:08,2024,7,4,Sunday,XPAT,5,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Night
+TE202478208,2024-07-21 14:51:42,2024,7,14,Sunday,503,2,21,HIGHLAND PARK APTS,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Afternoon
+TE202478475,2024-07-22 10:25:21,2024,7,10,Monday,901D,2,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Subject Down Call,Health and Welfare,Morning
+TE202478501,2024-07-22 11:45:26,2024,7,11,Monday,SUBJEC,2,23,WALMART,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202478503,2024-07-22 11:51:53,2024,7,11,Monday,419,4,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE202478610,2024-07-22 18:45:18,2024,7,18,Monday,ATL,5,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE202478638,2024-07-22 20:31:03,2024,7,20,Monday,418G,2,21,CIRCLE K,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Evening
+TE202478936,2024-07-23 16:27:47,2024,7,16,Tuesday,418T,2,14,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE202478973,2024-07-23 17:52:27,2024,7,17,Tuesday,ATL,5,23,CIRCLE K,Mills/Emerald,S,23,85283,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202478997,2024-07-23 20:03:03,2024,7,20,Tuesday,SUPPLE,2,21,Other place,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Evening
+TE202479079,2024-07-24 05:54:55,2024,7,5,Wednesday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202479283,2024-07-24 13:36:02,2024,7,13,Wednesday,319Z,5,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Loss Report Call,Administrative,Afternoon
+TE202479476,2024-07-25 02:31:55,2024,7,2,Thursday,418T,2,21,No place name,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Trespassing Call,Other,Night
+TE202479674,2024-07-25 13:21:25,2024,7,13,Thursday,506,4,12,No place name,Diablo/Double Butte,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Afternoon
+TE202479687,2024-07-25 13:40:56,2024,7,13,Thursday,CODE5,2,11,SURESTAY PLUS,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Afternoon
+TE202479823,2024-07-25 19:46:32,2024,7,19,Thursday,ATL,5,11,No place name,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Evening
+TE202480015,2024-07-26 09:27:54,2024,7,9,Friday,929,2,11,WALGREENS,Unknown,Unknown,Unknown,Unknown,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE202480055,2024-07-26 10:38:15,2024,7,10,Friday,240R,3,23,DOLLAR TREE,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Morning
+TE202480272,2024-07-26 21:09:40,2024,7,21,Friday,236R,3,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Threat Call,Threat,Evening
+TE202480516,2024-07-27 10:10:09,2024,7,10,Saturday,503P,2,14,Other place,Alameda,N,14,85281,911 System,Community Generated,Serve Court Order Call,Administrative,Morning
+TE202480520,2024-07-27 10:20:20,2024,7,10,Saturday,VEHICL,2,22,TARGET,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202480579,2024-07-27 13:47:14,2024,7,13,Saturday,601,2,11,MOTEL 6,Papago/North Tempe,N,11,85288,911 System,Community Generated,Missing Person/Juvenile Call,Juvenile,Afternoon
+TE202480732,2024-07-27 23:08:51,2024,7,23,Saturday,390D,2,21,No place name,Mills/Emerald,S,21,85283,911 System,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE202480793,2024-07-28 01:42:04,2024,7,1,Sunday,VEHICL,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202480995,2024-07-28 16:50:50,2024,7,16,Sunday,601R,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Runaway Juvenile Call,Juvenile,Afternoon
+TE202481127,2024-07-29 03:23:45,2024,7,3,Monday,502,4,19,CIRCLE K,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Night
+TE202481459,2024-07-29 23:06:55,2024,7,23,Monday,SUBJEC,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202481582,2024-07-30 10:01:13,2024,7,10,Tuesday,418G,2,15,CIRCLE K,Apache,N,15,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Morning
+TE202482149,2024-07-31 23:43:11,2024,7,23,Wednesday,SECCHK,2,11,Other place,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202482206,2024-08-01 07:23:40,2024,8,7,Thursday,419,4,14,PASEO ON UNIVERSITY APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE202482440,2024-08-01 19:49:01,2024,8,19,Thursday,239F,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE202482465,2024-08-01 21:39:06,2024,8,21,Thursday,INVEST,2,12,STUDIO 710,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202482788,2024-08-02 19:21:46,2024,8,19,Friday,900,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202482966,2024-08-03 03:00:57,2024,8,3,Saturday,SUBJEC,2,DT,CITY HALL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202483353,2024-08-04 02:29:08,2024,8,2,Sunday,900,2,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202483641,2024-08-05 02:04:03,2024,8,2,Monday,415E,3,21,MERCURY ON MILL,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202483829,2024-08-05 15:58:33,2024,8,15,Monday,419,4,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202483839,2024-08-05 16:14:21,2024,8,16,Monday,487B,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Shoplifting Call,Property,Afternoon
+TE202483860,2024-08-05 17:36:36,2024,8,17,Monday,236,2,23,No place name,Corona/South Tempe,S,23,85284,911 System,Community Generated,Threat Call,Threat,Afternoon
+TE202483922,2024-08-05 22:02:47,2024,8,22,Monday,418T,2,14,CANVAS TEMPE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Trespassing Call,Other,Evening
+TE202483993,2024-08-06 07:11:03,2024,8,7,Tuesday,VEHICL,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202484052,2024-08-06 10:04:46,2024,8,10,Tuesday,929,3,21,No place name,Mills/Emerald,Unknown,Unknown,85283,Officer Initiated (Self-Initiated),Officer Initiated,Agency Assist Call,Administrative,Morning
+TE202484200,2024-08-06 16:35:25,2024,8,16,Tuesday,487VR,3,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Stolen Vehicle Call,Property,Afternoon
+TE202484400,2024-08-07 08:20:24,2024,8,8,Wednesday,961,2,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Morning
+TE202484423,2024-08-07 09:37:31,2024,8,9,Wednesday,901D,2,22,Other place,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Subject Down Call,Health and Welfare,Morning
+TE202484438,2024-08-07 10:25:14,2024,8,10,Wednesday,PRKCHK,2,11,EVELYN HALLMAN PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202484749,2024-08-08 05:55:59,2024,8,5,Thursday,900,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,S,19,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202484830,2024-08-08 09:54:57,2024,8,9,Thursday,419,4,11,SURESTAY PLUS,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE202484974,2024-08-08 16:03:43,2024,8,16,Thursday,961,2,23,No place name,Unknown,Unknown,Unknown,Unknown,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202485122,2024-08-09 00:53:39,2024,8,0,Friday,390D,2,23,FILIBERTOS,Mills/Emerald,S,23,85284,911 System,Community Generated,Drunk Driver Call,Drugs/Alcohol,Night
+TE202485180,2024-08-09 07:12:53,2024,8,7,Friday,SUBJEC,2,15,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202485310,2024-08-09 14:16:31,2024,8,14,Friday,927,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Unknown Trouble Call,Other,Afternoon
+TE202485311,2024-08-09 14:19:15,2024,8,14,Friday,911,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202485857,2024-08-10 21:15:09,2024,8,21,Saturday,315R,3,21,Other place,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Forgery & Counterfeiting Call,Fraud,Evening
+TE202485996,2024-08-11 02:53:31,2024,8,2,Sunday,SECCHK,2,11,MOTEL 6,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202486033,2024-08-11 07:43:54,2024,8,7,Sunday,487VR,3,20,TEMPE VISTA APARTMENTS,Alameda,S,20,85282,911 System,Community Generated,Stolen Vehicle Call,Property,Morning
+TE202486188,2024-08-11 19:28:06,2024,8,19,Sunday,487R,3,15,No place name,Apache,N,15,85281,911 System,Community Generated,Theft Call,Property,Evening
+TE202486352,2024-08-12 09:30:16,2024,8,9,Monday,PRKCHK,2,13,DALEY PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202486393,2024-08-12 11:30:07,2024,8,11,Monday,SECCHK,2,11,Other place,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202486967,2024-08-14 00:16:27,2024,8,0,Wednesday,390,2,15,Other place,Apache,N,15,85281,911 System,Community Generated,Drunk Disturbing Call,Drugs/Alcohol,Night
+TE202487003,2024-08-14 06:15:21,2024,8,6,Wednesday,PRKCHK,2,14,PARQUE DE SOZA,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202487054,2024-08-14 08:57:21,2024,8,8,Wednesday,VEHICL,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202487068,2024-08-14 09:39:46,2024,8,9,Wednesday,SUBJEC,2,15,No place name,Alameda,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202487370,2024-08-15 03:30:01,2024,8,3,Thursday,962H,1,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Night
+TE202487373,2024-08-15 04:39:44,2024,8,4,Thursday,929,3,21,AURORA BEHAVIORAL HEALTHCARE,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Night
+TE202487389,2024-08-15 05:55:28,2024,8,5,Thursday,929,3,11,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Night
+TE202487581,2024-08-15 15:50:20,2024,8,15,Thursday,INVEST,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202487589,2024-08-15 16:13:35,2024,8,16,Thursday,506,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Afternoon
+TE202487631,2024-08-15 17:55:22,2024,8,17,Thursday,419,4,23,No place name,Corona/South Tempe,S,23,85283,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202487768,2024-08-16 01:36:34,2024,8,1,Friday,ATL,5,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Night
+TE202487912,2024-08-16 14:00:07,2024,8,14,Friday,487B,2,15,TARGET in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Afternoon
+TE202488099,2024-08-17 00:40:38,2024,8,0,Saturday,900,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202488112,2024-08-17 01:04:54,2024,8,1,Saturday,929,2,15,RAC,Unknown,Unknown,Unknown,Unknown,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Night
+TE202488134,2024-08-17 02:21:57,2024,8,2,Saturday,487R,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Night
+TE202488313,2024-08-17 18:22:52,2024,8,18,Saturday,503P,3,23,ALLURE AT TEMPE APARTMENTS,Mills/Emerald,S,23,85283,Officer Initiated (Self-Initiated),Officer Initiated,Serve Court Order Call,Administrative,Evening
+TE202488447,2024-08-18 00:43:04,2024,8,0,Sunday,VEHICL,2,21,No place name,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202488461,2024-08-18 01:17:17,2024,8,1,Sunday,SUBJEC,2,DT,CASA SUNBA,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202488738,2024-08-18 22:26:48,2024,8,22,Sunday,239F,2,22,SHORELINE AT THE LAKES APARTMENTS,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE202489079,2024-08-20 02:42:53,2024,8,2,Tuesday,390D,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Drunk Driver Call,Drugs/Alcohol,Night
+TE202489091,2024-08-20 04:58:52,2024,8,4,Tuesday,INVEST,2,CW,No place name,Unknown,Unknown,Unknown,Unknown,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202489230,2024-08-20 13:32:17,2024,8,13,Tuesday,911,2,11,WATERMARK TEMPE,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,911 System,Community Generated,911 Hangup Call,Administrative,Afternoon
+TE202489306,2024-08-20 17:40:13,2024,8,17,Tuesday,510,3,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE202489326,2024-08-20 18:29:53,2024,8,18,Tuesday,961,2,23,No place name,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202489390,2024-08-20 23:00:34,2024,8,23,Tuesday,961HZ,5,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202489411,2024-08-21 01:02:40,2024,8,1,Wednesday,PRKCHK,2,11,PAPAGO PARK VILLAGE,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202489676,2024-08-21 19:26:46,2024,8,19,Wednesday,487B,2,22,TARGET,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Shoplifting Call,Property,Evening
+TE202489709,2024-08-21 22:06:21,2024,8,22,Wednesday,418T,2,21,EMBASSY SUITES,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE202489874,2024-08-22 10:51:37,2024,8,10,Thursday,585,3,15,No place name,Apache,N,15,85281,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Morning
+TE202489941,2024-08-22 14:23:24,2024,8,14,Thursday,237,3,20,MCCLINTOCK HIGH SCHOOL,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Drugs Call,Drugs/Alcohol,Afternoon
+TE202490074,2024-08-22 19:27:50,2024,8,19,Thursday,240,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE202490125,2024-08-22 22:07:57,2024,8,22,Thursday,VEHICL,2,24,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202490214,2024-08-23 05:06:52,2024,8,5,Friday,311,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Indecent Exposure Call,Assault/Homicide/Sex Related,Night
+TE202490290,2024-08-23 09:24:07,2024,8,9,Friday,586,4,22,Other place,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Morning
+TE202490333,2024-08-23 11:53:04,2024,8,11,Friday,459A,2,24,No place name,Corona/South Tempe,S,24,85283,911 System,Community Generated,Alarm Call,Property,Morning
+TE202490363,2024-08-23 13:18:19,2024,8,13,Friday,900,2,23,No place name,Corona/South Tempe,S,23,85284,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202490516,2024-08-23 21:54:11,2024,8,21,Friday,SUBJEC,2,DT,EMERSON MILL AVENUE,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202490670,2024-08-24 05:12:41,2024,8,5,Saturday,900,2,21,No place name,Mills/Emerald,S,21,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202490782,2024-08-24 14:44:24,2024,8,14,Saturday,418,3,23,IKEA,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE202490834,2024-08-24 17:27:37,2024,8,17,Saturday,ATL,5,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202491211,2024-08-25 01:50:53,2024,8,1,Sunday,900,2,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE202491323,2024-08-25 10:10:25,2024,8,10,Sunday,239F,2,21,PONDEROSA RANCH,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Morning
+TE202491424,2024-08-25 18:58:28,2024,8,18,Sunday,ATL,5,22,OPTIMIST PARK,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE202491783,2024-08-26 20:09:51,2024,8,20,Monday,927,2,21,Other place,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Unknown Trouble Call,Other,Evening
+TE202491868,2024-08-27 04:25:00,2024,8,4,Tuesday,ATL,5,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Attempt to Locate Call,Other,Night
+TE202492089,2024-08-27 17:54:22,2024,8,17,Tuesday,900,2,23,Other place,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202492185,2024-08-27 23:42:47,2024,8,23,Tuesday,929,3,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Agency Assist Call,Administrative,Evening
+TE202492340,2024-08-28 10:01:57,2024,8,10,Wednesday,418G,2,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Morning
+TE202492391,2024-08-28 11:55:37,2024,8,11,Wednesday,417D,3,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE202492538,2024-08-28 20:30:05,2024,8,20,Wednesday,962,1,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE202492674,2024-08-29 08:46:22,2024,8,8,Thursday,487R,3,14,AGAVE APARTMENTS,Alameda,N,14,85281,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE202492727,2024-08-29 10:51:10,2024,8,10,Thursday,459A,2,22,No place name,Kiwanis/The Lakes,S,22,85282,911 System,Community Generated,Alarm Call,Property,Morning
+TE202493071,2024-08-30 10:10:44,2024,8,10,Friday,488V,3,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Recovered Stolen Vehicle Call,Property,Morning
+TE202493196,2024-08-30 15:31:43,2024,8,15,Friday,VEHICL,2,15,No place name,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202493487,2024-08-31 08:22:47,2024,8,8,Saturday,487,2,14,SEVEN ELEVEN,Apache,N,14,85281,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE202493738,2024-08-31 21:41:19,2024,8,21,Saturday,900,2,15,APACHE SUBSTATION,Apache,N,15,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202493756,2024-08-31 22:11:07,2024,8,22,Saturday,415P,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202493768,2024-08-31 22:58:03,2024,8,22,Saturday,390L,3,DT,CASA SUNBA,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Liquor Violation Call,Code Violation,Evening
+TE202493776,2024-08-31 23:09:59,2024,8,23,Saturday,900,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE202493819,2024-09-01 00:35:28,2024,9,0,Sunday,VEHICL,2,21,Other place,Mills/Emerald,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202493905,2024-09-01 05:47:30,2024,9,5,Sunday,418T,2,15,CIRCLE K,Apache,N,15,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Night
+TE202493971,2024-09-01 10:17:19,2024,9,10,Sunday,459A,2,13,Other place,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202494045,2024-09-01 14:46:47,2024,9,14,Sunday,419,4,23,EXTRA SPACE STORAGE,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE202494400,2024-09-02 14:06:37,2024,9,14,Monday,901C,1,21,KIWANIS PARK,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Cutting/Stabbing Call,Assault/Homicide/Sex Related,Afternoon
+TE202494431,2024-09-02 15:28:41,2024,9,15,Monday,961,2,15,No place name,Apache,N,14,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE202494747,2024-09-03 12:21:38,2024,9,12,Tuesday,237,3,15,ESQUER PARK,Apache,N,15,85288,Non-Emergency Line,Community Generated,Drugs Call,Drugs/Alcohol,Afternoon
+TE202494906,2024-09-03 22:12:10,2024,9,22,Tuesday,416R,3,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Criminal Damage Call,Property,Evening
+TE202495094,2024-09-04 11:49:20,2024,9,11,Wednesday,917,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Abandoned Vehicle Call,Vehicle,Morning
+TE202495207,2024-09-04 16:03:52,2024,9,16,Wednesday,SUBJEC,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE202495249,2024-09-04 17:34:03,2024,9,17,Wednesday,415P,2,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Afternoon
+TE202495451,2024-09-05 09:39:29,2024,9,9,Thursday,417K,1,15,No place name,Apache,N,15,85281,911 System,Community Generated,Subject W/ Weapon Call,Threat,Morning
+TE202495598,2024-09-05 15:48:56,2024,9,15,Thursday,900,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202495613,2024-09-05 16:38:35,2024,9,16,Thursday,415J,3,15,TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Disturbing Juvenile Call,Juvenile,Afternoon
+TE202495688,2024-09-05 20:22:34,2024,9,20,Thursday,VEHICL,2,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202495775,2024-09-06 01:08:46,2024,9,1,Friday,SECCHK,2,21,Other place,Kiwanis/The Lakes,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE202495825,2024-09-06 07:05:47,2024,9,7,Friday,TRANS,9,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202495829,2024-09-06 07:13:20,2024,9,7,Friday,929,2,20,Other place,Unknown,Unknown,Unknown,Unknown,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE202495998,2024-09-06 16:17:00,2024,9,16,Friday,240R,3,20,TIDES ON EAST BROADWAY APARTMENTS,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Afternoon
+TE202496162,2024-09-06 23:58:13,2024,9,23,Friday,390D,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE202496432,2024-09-07 18:34:41,2024,9,18,Saturday,311,2,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Indecent Exposure Call,Assault/Homicide/Sex Related,Evening
+TE202496556,2024-09-07 23:38:57,2024,9,23,Saturday,415P,2,14,APOLLO TEMPE APARTMENTS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202496590,2024-09-08 00:56:52,2024,9,0,Sunday,961,2,15,No place name,Apache,N,15,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Night
+TE202496766,2024-09-08 13:12:48,2024,9,13,Sunday,900,2,13,No place name,Alameda,N,13,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE202496818,2024-09-08 17:32:59,2024,9,17,Sunday,901D,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Subject Down Call,Health and Welfare,Afternoon
+TE202496872,2024-09-08 21:22:08,2024,9,21,Sunday,390D,2,23,No place name,Mills/Emerald,S,23,85044,911 System,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE202496904,2024-09-09 00:31:39,2024,9,0,Monday,415E,3,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202497300,2024-09-10 07:50:19,2024,9,7,Tuesday,911,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,911 Hangup Call,Administrative,Morning
+TE202497305,2024-09-10 08:26:47,2024,9,8,Tuesday,459A,2,19,WALMART,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE202497410,2024-09-10 14:01:50,2024,9,14,Tuesday,ATL,5,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202497654,2024-09-11 09:08:14,2024,9,9,Wednesday,PRKCHK,2,14,PARQUE DE SOZA,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202497768,2024-09-11 14:30:32,2024,9,14,Wednesday,487B,2,22,CIRCLE K,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Afternoon
+TE202498087,2024-09-12 10:59:48,2024,9,10,Thursday,239F,2,21,CHAPARRAL TRAILER PARK,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Morning
+TE202498089,2024-09-12 11:11:11,2024,9,11,Thursday,VEHICL,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE202498283,2024-09-12 20:19:56,2024,9,20,Thursday,487B,2,15,TARGET in TEMPE MARKETPLACE,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Shoplifting Call,Property,Evening
+TE202498466,2024-09-13 08:30:31,2024,9,8,Friday,417G,1,22,FEES SCHOOL,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Subject W/ Weapon Call,Threat,Morning
+TE202498731,2024-09-13 19:57:14,2024,9,19,Friday,415P,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE202498805,2024-09-13 23:56:33,2024,9,23,Friday,SECCHK,2,14,Other place,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE202498917,2024-09-14 05:26:05,2024,9,5,Saturday,415E,3,15,METRO 101 APARTMENTS,Apache,N,15,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE202499077,2024-09-14 17:19:49,2024,9,17,Saturday,415P,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Loud Music/Noise/Party Call,Code Violation,Afternoon
+TE202499184,2024-09-14 22:25:37,2024,9,22,Saturday,910,1,21,No place name,Mills/Emerald,S,21,85283,911 System,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Evening
+TE202499391,2024-09-15 12:59:14,2024,9,12,Sunday,487R,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE202499426,2024-09-15 15:50:13,2024,9,15,Sunday,ATL,5,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE202499466,2024-09-15 19:01:11,2024,9,19,Sunday,239F,2,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE202499843,2024-09-16 20:08:38,2024,9,20,Monday,TRANS,9,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024100064,2024-09-17 13:37:35,2024,9,13,Tuesday,585M,2,15,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Hazard Call,Traffic,Afternoon
+TE2024100157,2024-09-17 18:14:37,2024,9,18,Tuesday,459A,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Alarm Call,Property,Evening
+TE2024100294,2024-09-18 07:20:26,2024,9,7,Wednesday,917,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Abandoned Vehicle Call,Vehicle,Morning
+TE2024100385,2024-09-18 12:18:07,2024,9,12,Wednesday,INVEST,2,CW,No place name,Unknown,Unknown,Unknown,Unknown,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024100547,2024-09-18 20:47:48,2024,9,20,Wednesday,419,4,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Evening
+TE2024100589,2024-09-19 00:13:41,2024,9,0,Thursday,PEND,5,15,APACHE SUBSTATION,Apache,N,15,85281,Non-Emergency Line,Community Generated,Null (No Type Listed),Undefined,Night
+TE2024100599,2024-09-19 01:23:17,2024,9,1,Thursday,239F,2,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Family Fight Call,Domestic,Night
+TE2024100817,2024-09-19 15:09:44,2024,9,15,Thursday,928,4,15,APACHE SUBSTATION,Apache,N,15,85281,Non-Emergency Line,Community Generated,Found Property Call,Property,Afternoon
+TE2024100981,2024-09-19 23:13:18,2024,9,23,Thursday,647,2,21,Other place,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024101311,2024-09-20 18:44:10,2024,9,18,Friday,961H,2,19,No place name,Diablo/Double Butte,S,21,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE2024101335,2024-09-20 20:11:30,2024,9,20,Friday,647,3,21,ARIZONA MILLS MALL,Mills/Emerald,S,21,85282,911 System,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024101389,2024-09-20 23:09:10,2024,9,23,Friday,239F,2,15,METRO 101 APARTMENTS,Apache,N,15,85281,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE2024101435,2024-09-21 00:30:59,2024,9,0,Saturday,507,2,15,No place name,Unknown,N,15,Unknown,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Night
+TE2024101667,2024-09-21 16:34:55,2024,9,16,Saturday,415E,3,24,Other place,Corona/South Tempe,S,24,85283,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Afternoon
+TE2024101984,2024-09-22 13:22:06,2024,9,13,Sunday,961,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024101998,2024-09-22 13:47:16,2024,9,13,Sunday,487VR,3,14,THE DISTRICT ON APACHE,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Stolen Vehicle Call,Property,Afternoon
+TE2024102031,2024-09-22 15:56:01,2024,9,15,Sunday,418T,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE2024102226,2024-09-23 07:15:53,2024,9,7,Monday,XPAT,5,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE2024102244,2024-09-23 08:03:11,2024,9,8,Monday,VEHICL,2,23,No place name,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024102282,2024-09-23 10:34:04,2024,9,10,Monday,XPAT,5,12,SCENE ONE CONDOS,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE2024102316,2024-09-23 12:30:22,2024,9,12,Monday,SECCHK,2,12,SPRINGHILL SUITES,Diablo/Double Butte,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024102360,2024-09-23 14:35:02,2024,9,14,Monday,SUPPLE,3,14,THE DISTRICT ON APACHE,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Other Officer Initiated Call,Other,Afternoon
+TE2024102771,2024-09-24 06:39:54,2024,9,6,Tuesday,419,4,24,CORONA DEL SOL,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE2024102733,2024-09-24 14:02:16,2024,9,14,Tuesday,502,4,12,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Afternoon
+TE2024102822,2024-09-24 17:50:42,2024,9,17,Tuesday,510,3,24,No place name,Corona/South Tempe,S,23,85284,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Afternoon
+TE2024102917,2024-09-24 23:55:31,2024,9,23,Tuesday,239F,2,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Evening
+TE2024102993,2024-09-25 08:10:27,2024,9,8,Wednesday,VEHICL,2,20,No place name,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024103520,2024-09-26 13:31:55,2024,9,13,Thursday,TRANS,9,12,Other place,Unknown,Unknown,Unknown,Unknown,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024103566,2024-09-26 15:09:29,2024,9,15,Thursday,459A,2,13,No place name,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE2024103600,2024-09-26 16:37:08,2024,9,16,Thursday,CODE5,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024103898,2024-09-27 11:08:34,2024,9,11,Friday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024103985,2024-09-27 15:58:33,2024,9,15,Friday,487BR,3,20,FRYS FOOD & DRUG STORE,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Afternoon
+TE2024104263,2024-09-28 08:26:23,2024,9,8,Saturday,418T,3,11,SHELL,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE2024104444,2024-09-28 19:26:26,2024,9,19,Saturday,418T,2,24,Other place,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Trespassing Call,Other,Evening
+TE2024104628,2024-09-29 03:42:46,2024,9,3,Sunday,961H,2,21,CHAPARRAL TRAILER PARK,Mills/Emerald,S,21,85283,911 System,Community Generated,Traffic Accident Call,Traffic,Night
+TE2024104683,2024-09-29 09:32:33,2024,9,9,Sunday,503,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Morning
+TE2024105437,2024-10-01 13:29:24,2024,10,13,Tuesday,237,3,DT,TEMPE TRANSIT CENTER,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Drugs Call,Drugs/Alcohol,Afternoon
+TE2024105819,2024-10-02 15:07:28,2024,10,15,Wednesday,487R,3,21,OMNIA BASELINE APARTMENTS,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE2024105847,2024-10-02 16:22:29,2024,10,16,Wednesday,900,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024105995,2024-10-03 01:45:40,2024,10,1,Thursday,239,2,11,No place name,Papago/North Tempe,N,11,85288,911 System,Community Generated,Fight Call,Assault/Homicide/Sex Related,Night
+TE2024106281,2024-10-03 21:11:14,2024,10,21,Thursday,VEHICL,2,15,No place name,Apache,N,14,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024106317,2024-10-03 22:34:17,2024,10,22,Thursday,928,4,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Found Property Call,Property,Evening
+TE2024106375,2024-10-04 03:29:44,2024,10,3,Friday,SECCHK,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024106390,2024-10-04 06:15:21,2024,10,6,Friday,459A,2,13,DALEY PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE2024106449,2024-10-04 09:48:48,2024,10,9,Friday,929,3,DT,JAIL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE2024106635,2024-10-04 20:09:11,2024,10,20,Friday,929,2,23,No place name,Mills/Emerald,S,23,85044,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Evening
+TE2024106672,2024-10-04 22:06:36,2024,10,22,Friday,240,2,15,TEMPE CASCADES TP,Apache,N,15,85288,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE2024106724,2024-10-05 00:20:44,2024,10,0,Saturday,239,2,DT,AURA NIGHTCLUB,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Fight Call,Assault/Homicide/Sex Related,Night
+TE2024106935,2024-10-05 15:13:28,2024,10,15,Saturday,310R,2,21,No place name,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,Molesting Call,Assault/Homicide/Sex Related,Afternoon
+TE2024107362,2024-10-06 15:43:22,2024,10,15,Sunday,961,2,19,No place name,Diablo/Double Butte,Unknown,Unknown,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024107466,2024-10-06 22:54:02,2024,10,22,Sunday,417D,2,21,CIRCLE K,Mills/Emerald,S,21,85283,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE2024107607,2024-10-07 11:43:25,2024,10,11,Monday,911,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE2024107993,2024-10-08 16:45:40,2024,10,16,Tuesday,487B,2,15,TARGET in TEMPE MARKETPLACE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Afternoon
+TE2024108027,2024-10-08 18:46:41,2024,10,18,Tuesday,390D,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,911 System,Community Generated,Drunk Driver Call,Drugs/Alcohol,Evening
+TE2024108413,2024-10-09 19:19:43,2024,10,19,Wednesday,900,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024108418,2024-10-09 19:36:59,2024,10,19,Wednesday,ATL,5,15,No place name,Alameda,N,15,85282,911 System,Community Generated,Attempt to Locate Call,Other,Evening
+TE2024108932,2024-10-11 08:17:13,2024,10,8,Friday,239F,2,14,Other place,Apache,N,14,85281,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Morning
+TE2024109029,2024-10-11 13:23:40,2024,10,13,Friday,487,2,19,NINETY NINE CENTS ONLY STORE,Alameda,S,19,85282,911 System,Community Generated,Theft Call,Property,Afternoon
+TE2024109115,2024-10-11 17:58:24,2024,10,17,Friday,647,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE2024109256,2024-10-12 00:52:01,2024,10,0,Saturday,901D,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Subject Down Call,Health and Welfare,Night
+TE2024109425,2024-10-12 14:05:17,2024,10,14,Saturday,508,3,19,No place name,Diablo/Double Butte,Unknown,Unknown,85282,Non-Emergency Line,Community Generated,Traffic Condition Call,Traffic,Afternoon
+TE2024109452,2024-10-12 15:32:06,2024,10,15,Saturday,237,3,21,Other place,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Drugs Call,Drugs/Alcohol,Afternoon
+TE2024109473,2024-10-12 16:58:14,2024,10,16,Saturday,487V,1,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Stolen Vehicle Call,Property,Afternoon
+TE2024109489,2024-10-12 17:57:56,2024,10,17,Saturday,459A,2,21,No place name,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE2024109507,2024-10-12 18:59:56,2024,10,18,Saturday,415P,2,11,Other place,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024109634,2024-10-13 00:55:17,2024,10,0,Sunday,VEHICL,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024109889,2024-10-13 21:30:59,2024,10,21,Sunday,245,1,11,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE2024110046,2024-10-14 09:40:44,2024,10,9,Monday,503R,3,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Morning
+TE2024110055,2024-10-14 10:02:43,2024,10,10,Monday,VEHICL,2,14,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024110113,2024-10-14 13:29:54,2024,10,13,Monday,ATL,5,15,No place name,Alameda,S,20,85282,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE2024110253,2024-10-14 22:22:04,2024,10,22,Monday,415H,3,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Animal Call,Other,Evening
+TE2024110271,2024-10-14 23:29:54,2024,10,23,Monday,901V,1,21,Other place,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Overdose Call,Health and Welfare,Evening
+TE2024110785,2024-10-16 11:22:57,2024,10,11,Wednesday,585M,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Traffic Hazard Call,Traffic,Morning
+TE2024110871,2024-10-16 16:04:12,2024,10,16,Wednesday,236R,3,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Threat Call,Threat,Afternoon
+TE2024110903,2024-10-16 17:55:44,2024,10,17,Wednesday,239,2,21,OVATION APARTMENTS,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Afternoon
+TE2024110999,2024-10-16 23:43:43,2024,10,23,Wednesday,415P,2,15,Other place,Apache,N,15,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024111202,2024-10-17 12:39:01,2024,10,12,Thursday,418,3,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE2024111386,2024-10-17 22:33:41,2024,10,22,Thursday,506,4,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Evening
+TE2024111436,2024-10-18 03:04:57,2024,10,3,Friday,586,4,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Night
+TE2024111535,2024-10-18 11:49:28,2024,10,11,Friday,961,2,15,No place name,Alameda,N,15,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Morning
+TE2024111803,2024-10-19 00:44:02,2024,10,0,Saturday,418G,3,12,WESTMOUNT AT DOWNTOWN TEMPE,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Night
+TE2024111951,2024-10-19 11:45:01,2024,10,11,Saturday,929,3,21,FRYS ELECTRONICS,Diablo/Double Butte,S,21,85283,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE2024112019,2024-10-19 15:20:34,2024,10,15,Saturday,961HZ,5,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024112205,2024-10-20 00:42:40,2024,10,0,Sunday,415E,3,14,DESERT PALM VILLAGE APARTMENTS,Alameda,N,14,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE2024112240,2024-10-20 03:05:43,2024,10,3,Sunday,910,1,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Shots Fired Call,Assault/Homicide/Sex Related,Night
+TE2024112307,2024-10-20 11:00:22,2024,10,11,Sunday,VEHICL,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024112327,2024-10-20 11:42:08,2024,10,11,Sunday,929,3,DT,JAIL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Morning
+TE2024112692,2024-10-21 11:54:58,2024,10,11,Monday,419,3,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Morning
+TE2024112774,2024-10-21 15:33:59,2024,10,15,Monday,418,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE2024112799,2024-10-21 16:26:09,2024,10,16,Monday,900,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024113045,2024-10-22 10:34:32,2024,10,10,Tuesday,506,4,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Morning
+TE2024113131,2024-10-22 14:17:59,2024,10,14,Tuesday,961,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024113144,2024-10-22 14:53:54,2024,10,14,Tuesday,419,4,19,No place name,Diablo/Double Butte,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Afternoon
+TE2024113223,2024-10-22 19:19:27,2024,10,19,Tuesday,SUBJEC,2,11,SHELL,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024113265,2024-10-22 22:12:57,2024,10,22,Tuesday,VEHICL,2,11,No place name,Unknown,Unknown,Unknown,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024113498,2024-10-23 13:06:06,2024,10,13,Wednesday,VEHICL,2,14,SAFEWAY,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024113997,2024-10-24 16:53:40,2024,10,16,Thursday,VEHICL,2,14,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024114145,2024-10-25 01:21:36,2024,10,1,Friday,245R,3,15,No place name,Apache,N,15,85288,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Night
+TE2024114690,2024-10-26 11:14:28,2024,10,11,Saturday,418T,3,13,CVS,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Trespassing Call,Other,Morning
+TE2024114765,2024-10-26 14:29:47,2024,10,14,Saturday,ATL,5,11,CIRCLE K,Papago/North Tempe,N,11,85288,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE2024114948,2024-10-26 22:55:22,2024,10,22,Saturday,SUBJEC,2,DT,VARSITY TAVERN,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024115145,2024-10-27 11:03:56,2024,10,11,Sunday,VEHICL,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024115213,2024-10-27 16:45:17,2024,10,16,Sunday,651A,3,21,Other place,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Animal Call,Other,Afternoon
+TE2024115234,2024-10-27 17:52:06,2024,10,17,Sunday,586,4,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Illegal Parking Call,Traffic,Afternoon
+TE2024115292,2024-10-27 21:47:36,2024,10,21,Sunday,VEHICL,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024115316,2024-10-27 23:09:05,2024,10,23,Sunday,240,2,DT,POST OFFICE,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE2024115375,2024-10-28 05:57:21,2024,10,5,Monday,415E,3,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE2024115444,2024-10-28 09:42:12,2024,10,9,Monday,900,2,14,THE CARMIN,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE2024115600,2024-10-28 17:15:21,2024,10,17,Monday,XPAT,5,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Extra Patrol Request Call,Administrative,Afternoon
+TE2024115669,2024-10-28 21:12:18,2024,10,21,Monday,SUBJEC,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024115808,2024-10-29 09:53:32,2024,10,9,Tuesday,487Z,5,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Theft Call,Property,Morning
+TE2024115815,2024-10-29 10:00:05,2024,10,10,Tuesday,417D,2,19,WALMART,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE2024115823,2024-10-29 10:21:55,2024,10,10,Tuesday,911,2,19,No place name,Diablo/Double Butte,S,19,85282,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE2024115983,2024-10-29 16:14:52,2024,10,16,Tuesday,419,4,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE2024116306,2024-10-30 12:44:45,2024,10,12,Wednesday,239,2,11,MOTEL 6,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Afternoon
+TE2024116478,2024-10-30 19:54:37,2024,10,19,Wednesday,417D,2,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE2024116573,2024-10-31 00:52:36,2024,10,0,Thursday,417D,2,DT,FAT TUESDAY in CENTERPOINT,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Night
+TE2024116950,2024-10-31 21:39:42,2024,10,21,Thursday,510,3,20,No place name,Alameda,S,19,85282,911 System,Community Generated,Vehicle Disturbance Call,Vehicle,Evening
+TE2024117180,2024-11-01 08:14:22,2024,11,8,Friday,418T,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Trespassing Call,Other,Morning
+TE2024117223,2024-11-01 10:13:01,2024,11,10,Friday,901H,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Dead Body Call,Health and Welfare,Morning
+TE2024117258,2024-11-01 11:49:45,2024,11,11,Friday,OTHER,9,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Other (rare call type),Administrative,Morning
+TE2024117262,2024-11-01 12:08:09,2024,11,12,Friday,TRANS,9,12,Other place,Unknown,Unknown,Unknown,Unknown,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024117382,2024-11-01 17:35:50,2024,11,17,Friday,647,6,11,SHELL,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE2024117456,2024-11-01 21:40:53,2024,11,21,Friday,SUBJEC,2,20,CVS,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024117483,2024-11-01 22:17:38,2024,11,22,Friday,510,3,14,RAISING CANE'S,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85288,Non-Emergency Line,Community Generated,Vehicle Disturbance Call,Vehicle,Evening
+TE2024117577,2024-11-02 01:33:35,2024,11,1,Saturday,415P,2,13,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Night
+TE2024118182,2024-11-03 14:54:16,2024,11,14,Sunday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024118229,2024-11-03 18:45:16,2024,11,18,Sunday,900,2,DT,TACO BELL CANTINA,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024118421,2024-11-04 10:03:26,2024,11,10,Monday,419,4,DT,TEMPE POLICE HEADQUARTERS,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE2024118562,2024-11-04 17:12:13,2024,11,17,Monday,900,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024118684,2024-11-05 06:25:26,2024,11,6,Tuesday,239F,2,23,No place name,Mills/Emerald,S,23,85283,911 System,Community Generated,Family Fight Call,Domestic,Morning
+TE2024118686,2024-11-05 06:39:00,2024,11,6,Tuesday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024118697,2024-11-05 07:15:10,2024,11,7,Tuesday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024118873,2024-11-05 14:06:52,2024,11,14,Tuesday,917,3,23,No place name,Corona/South Tempe,S,23,85283,Non-Emergency Line,Community Generated,Abandoned Vehicle Call,Vehicle,Afternoon
+TE2024118920,2024-11-05 15:35:53,2024,11,15,Tuesday,418,3,24,No place name,Kiwanis/The Lakes,S,24,85283,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE2024118994,2024-11-05 20:06:32,2024,11,20,Tuesday,240,2,15,Other place,Apache,N,15,85281,911 System,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE2024119081,2024-11-06 06:23:59,2024,11,6,Wednesday,SUBJEC,2,14,No place name,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024119091,2024-11-06 07:01:40,2024,11,7,Wednesday,487B,2,11,SHELL,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Morning
+TE2024119371,2024-11-06 21:17:05,2024,11,21,Wednesday,239F,2,15,No place name,Apache,N,15,85281,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE2024120047,2024-11-08 15:32:21,2024,11,15,Friday,961,2,21,No place name,Unknown,Unknown,Unknown,85283,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024120074,2024-11-08 16:36:39,2024,11,16,Friday,SUBJEC,2,19,No place name,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024120618,2024-11-10 00:33:07,2024,11,0,Sunday,417D,2,14,MCDONALDS,Apache,N,14,85288,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Night
+TE2024120632,2024-11-10 01:16:03,2024,11,1,Sunday,SUBJEC,2,DT,CASA SUNBA,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024120783,2024-11-10 15:46:11,2024,11,15,Sunday,929,3,21,AURORA BEHAVIORAL HEALTHCARE,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Afternoon
+TE2024120893,2024-11-11 01:58:41,2024,11,1,Monday,VEHICL,2,21,No place name,Unknown,S,21,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024120945,2024-11-11 07:24:03,2024,11,7,Monday,506,4,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Morning
+TE2024121152,2024-11-11 19:21:36,2024,11,19,Monday,647V,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024121342,2024-11-12 10:23:19,2024,11,10,Tuesday,INVEST,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024121446,2024-11-12 15:36:44,2024,11,15,Tuesday,901V,1,DT,TEMPE BEACH PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Overdose Call,Health and Welfare,Afternoon
+TE2024121657,2024-11-13 09:32:33,2024,11,9,Wednesday,917,4,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Abandoned Vehicle Call,Vehicle,Morning
+TE2024121803,2024-11-13 16:18:15,2024,11,16,Wednesday,506,4,15,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Afternoon
+TE2024122109,2024-11-14 13:29:45,2024,11,13,Thursday,961H,2,13,No place name,Diablo/Double Butte,N,13,85282,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024122412,2024-11-15 10:45:10,2024,11,10,Friday,917,4,24,No place name,Corona/South Tempe,S,24,85283,Officer Initiated (Self-Initiated),Officer Initiated,Abandoned Vehicle Call,Vehicle,Morning
+TE2024122661,2024-11-15 23:31:06,2024,11,23,Friday,415E,3,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024122840,2024-11-16 13:57:53,2024,11,13,Saturday,459A,2,DT,CITY HALL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Afternoon
+TE2024122890,2024-11-16 17:00:40,2024,11,17,Saturday,961,2,20,No place name,Alameda,N,14,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024122966,2024-11-16 20:31:37,2024,11,20,Saturday,VEHICL,2,22,No place name,Kiwanis/The Lakes,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024123102,2024-11-17 03:12:38,2024,11,3,Sunday,900,2,20,No place name,Alameda,S,20,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE2024123463,2024-11-18 09:35:07,2024,11,9,Monday,318,3,15,No place name,Apache,N,15,85288,Non-Emergency Line,Community Generated,Fraud Call,Fraud,Morning
+TE2024123616,2024-11-18 17:43:25,2024,11,17,Monday,647,2,15,VILLAGIO AT TEMPE,Apache,N,15,85288,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE2024123719,2024-11-18 23:56:43,2024,11,23,Monday,415E,3,21,TEMPE PARK PLACE APARTMENTS,Kiwanis/The Lakes,S,21,85282,911 System,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024123838,2024-11-19 12:37:10,2024,11,12,Tuesday,TRANS,9,12,Other place,Unknown,Unknown,Unknown,Unknown,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024123868,2024-11-19 13:54:48,2024,11,13,Tuesday,ATL,5,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Attempt to Locate Call,Other,Afternoon
+TE2024124117,2024-11-20 04:05:46,2024,11,4,Wednesday,SECCHK,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024124210,2024-11-20 10:12:15,2024,11,10,Wednesday,417D,2,23,GARDEN GROVE APARTMENTS,Mills/Emerald,S,23,85283,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE2024124216,2024-11-20 10:43:50,2024,11,10,Wednesday,XPAT,5,12,REDPOINT TEMPE,Diablo/Double Butte,N,12,85281,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE2024124326,2024-11-20 16:09:49,2024,11,16,Wednesday,961,2,19,No place name,Alameda,S,19,85282,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024124392,2024-11-20 19:30:30,2024,11,19,Wednesday,417D,2,21,JACK IN THE BOX,Kiwanis/The Lakes,S,21,85283,911 System,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE2024124729,2024-11-21 17:01:42,2024,11,17,Thursday,418G,2,23,Other place,Mills/Emerald,S,23,85284,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Afternoon
+TE2024125241,2024-11-22 21:33:28,2024,11,21,Friday,900,2,DT,HYATT HOUSE,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024125382,2024-11-23 04:43:17,2024,11,4,Saturday,901V,1,21,MERCURY ON MILL,Kiwanis/The Lakes,S,21,85282,911 System,Community Generated,Overdose Call,Health and Welfare,Night
+TE2024125665,2024-11-23 21:05:30,2024,11,21,Saturday,237,3,11,MOEUR PARK,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Drugs Call,Drugs/Alcohol,Evening
+TE2024125898,2024-11-24 10:57:44,2024,11,10,Sunday,927A,1,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE2024126016,2024-11-24 19:18:16,2024,11,19,Sunday,415E,3,DT,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024126189,2024-11-25 09:45:43,2024,11,9,Monday,211A,1,21,Other place,Mills/Emerald,S,21,85282,911 System,Community Generated,Alarm Call,Property,Morning
+TE2024126256,2024-11-25 12:53:09,2024,11,12,Monday,647,2,15,No place name,Apache,N,15,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Afternoon
+TE2024126350,2024-11-25 16:52:12,2024,11,16,Monday,418,3,15,No place name,Apache,N,15,85288,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Afternoon
+TE2024126404,2024-11-25 19:55:05,2024,11,19,Monday,900,2,15,THE RETREAT RIO SALADO,Apache,N,15,85288,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024126453,2024-11-25 23:59:14,2024,11,23,Monday,647V,2,23,No place name,Mills/Emerald,S,23,85284,911 System,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024126690,2024-11-26 15:23:45,2024,11,15,Tuesday,TRANS,9,23,HARDY SUBSTATION,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024126731,2024-11-26 16:55:19,2024,11,16,Tuesday,961H,2,15,No place name,Apache,N,15,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024126791,2024-11-26 19:27:55,2024,11,19,Tuesday,961,2,23,No place name,Unknown,Unknown,Unknown,Unknown,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE2024126823,2024-11-26 21:33:38,2024,11,21,Tuesday,647,2,19,Other place,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024126873,2024-11-27 00:22:01,2024,11,0,Wednesday,900,2,23,EOS FITNESS,Mills/Emerald,S,23,85284,911 System,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE2024126908,2024-11-27 06:19:35,2024,11,6,Wednesday,900,2,DT,UNIVERSITY HOUSE,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE2024127054,2024-11-27 13:56:40,2024,11,13,Wednesday,SECCHK,2,23,CIRCLE K,Mills/Emerald,S,23,85284,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024127110,2024-11-27 16:26:58,2024,11,16,Wednesday,PRKCHK,2,DT,TEMPE BEACH PARK,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024127688,2024-11-29 17:35:19,2024,11,17,Friday,418G,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Afternoon
+TE2024127711,2024-11-29 18:48:16,2024,11,18,Friday,PRKCHK,2,15,ALEGRE PARK,Apache,N,15,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024127727,2024-11-29 19:41:48,2024,11,19,Friday,961,2,15,No place name,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Traffic Accident Call,Traffic,Evening
+TE2024127743,2024-11-29 20:21:14,2024,11,20,Friday,487B,2,14,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,14,85281,911 System,Community Generated,Shoplifting Call,Property,Evening
+TE2024127896,2024-11-30 02:13:59,2024,11,2,Saturday,417D,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Subject Disturbing/Harassing Call,Threat,Night
+TE2024128072,2024-11-30 16:36:58,2024,11,16,Saturday,418G,3,15,Other place,Apache,N,15,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Afternoon
+TE2024128307,2024-12-01 08:44:41,2024,12,8,Sunday,VEHICL,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024128375,2024-12-01 14:54:13,2024,12,14,Sunday,487R,3,15,Other place,Apache,N,15,85288,Non-Emergency Line,Community Generated,Theft Call,Property,Afternoon
+TE2024128768,2024-12-02 17:27:56,2024,12,17,Monday,506,4,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Afternoon
+TE2024128827,2024-12-02 20:51:37,2024,12,20,Monday,900,2,20,No place name,Kiwanis/The Lakes,S,20,85282,911 System,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024128837,2024-12-02 22:08:55,2024,12,22,Monday,502,4,11,TEMPE TOWN LAKE MARINA,Rio Salado/DT/ASU/NW Neighborhoods,N,11,85288,Non-Emergency Line,Community Generated,Citizen Assist Call,Health and Welfare,Evening
+TE2024129360,2024-12-04 12:36:32,2024,12,12,Wednesday,900,2,19,TEMPE LIBRARY,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024129576,2024-12-04 23:54:04,2024,12,23,Wednesday,236,2,11,CIRCLE K,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Threat Call,Threat,Evening
+TE2024129652,2024-12-05 07:46:55,2024,12,7,Thursday,418,3,15,APACHE SUBSTATION,Apache,N,15,85281,Non-Emergency Line,Community Generated,Civil Matter/Standby/Dispute Call,Domestic,Morning
+TE2024129764,2024-12-05 13:39:02,2024,12,13,Thursday,SUBJEC,2,21,Other place,Kiwanis/The Lakes,S,21,85283,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Afternoon
+TE2024129791,2024-12-05 14:51:42,2024,12,14,Thursday,418T,2,24,SAFEWAY,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE2024130146,2024-12-06 12:53:58,2024,12,12,Friday,418T,3,19,No place name,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Trespassing Call,Other,Afternoon
+TE2024130226,2024-12-06 16:57:13,2024,12,16,Friday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024130363,2024-12-06 23:13:01,2024,12,23,Friday,239F,2,21,VILLAGIO APARTMENTS,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Evening
+TE2024130388,2024-12-07 00:55:28,2024,12,0,Saturday,SUBJEC,2,DT,RODEO RANCH,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024130589,2024-12-07 15:12:17,2024,12,15,Saturday,900,2,20,Other place,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024130653,2024-12-07 19:09:04,2024,12,19,Saturday,240,2,21,CIRCLE K,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Evening
+TE2024130689,2024-12-07 21:20:08,2024,12,21,Saturday,239,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Fight Call,Assault/Homicide/Sex Related,Evening
+TE2024130692,2024-12-07 21:35:54,2024,12,21,Saturday,900,2,21,No place name,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Evening
+TE2024130731,2024-12-07 23:19:12,2024,12,23,Saturday,SUBJEC,2,11,LIGHT RAIL STATION,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024130757,2024-12-08 00:35:47,2024,12,0,Sunday,SUBJEC,2,DT,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Night
+TE2024130799,2024-12-08 02:35:47,2024,12,2,Sunday,416R,3,19,No place name,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Criminal Damage Call,Property,Night
+TE2024130856,2024-12-08 09:34:40,2024,12,9,Sunday,VEHICL,2,20,No place name,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024131192,2024-12-09 11:28:04,2024,12,11,Monday,506,4,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,City Code Violation Call,Code Violation,Morning
+TE2024131293,2024-12-09 15:59:33,2024,12,15,Monday,418G,2,15,Other place,Alameda,N,15,85281,Non-Emergency Line,Community Generated,Unwanted Guest Call,Domestic,Afternoon
+TE2024131494,2024-12-10 09:54:41,2024,12,9,Tuesday,502,4,24,No place name,Corona/South Tempe,S,24,85284,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Morning
+TE2024131740,2024-12-10 20:26:09,2024,12,20,Tuesday,647,2,21,No place name,Mills/Emerald,S,21,85282,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024131749,2024-12-10 20:44:51,2024,12,20,Tuesday,415AZ,5,19,TIDES AT SOUTH MILL APARTMENTS,Alameda,S,19,85282,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Evening
+TE2024132426,2024-12-12 16:28:21,2024,12,16,Thursday,503R,3,24,Other place,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Afternoon
+TE2024132464,2024-12-12 18:12:44,2024,12,18,Thursday,415E,3,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Loud Music/Noise/Party Call,Code Violation,Evening
+TE2024132586,2024-12-13 02:47:33,2024,12,2,Friday,900,2,14,PRIDE,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Check Welfare Call,Health and Welfare,Night
+TE2024132866,2024-12-13 18:26:08,2024,12,18,Friday,VEHICL,2,15,TEMPE MARKETPLACE,Apache,N,15,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Evening
+TE2024133039,2024-12-14 08:53:45,2024,12,8,Saturday,417D,2,21,SONESTA SIMPLY SUITES,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Subject Disturbing/Harassing Call,Threat,Morning
+TE2024133057,2024-12-14 09:56:51,2024,12,9,Saturday,239F,2,23,SAN SONOMA,Mills/Emerald,S,23,85284,911 System,Community Generated,Family Fight Call,Domestic,Morning
+TE2024133059,2024-12-14 10:05:27,2024,12,10,Saturday,VEHICL,2,15,No place name,Apache,N,14,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024133376,2024-12-15 07:37:10,2024,12,7,Sunday,506,4,13,CIRCLE K,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Morning
+TE2024133384,2024-12-15 08:15:16,2024,12,8,Sunday,459A,2,DT,CITY HALL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Alarm Call,Property,Morning
+TE2024133413,2024-12-15 09:44:16,2024,12,9,Sunday,VEHICL,2,14,ONNIX APARTMENTS,Alameda,N,14,85282,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024133456,2024-12-15 12:02:02,2024,12,12,Sunday,901G,2,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,911 System,Community Generated,Shooting Call,Assault/Homicide/Sex Related,Afternoon
+TE2024133640,2024-12-16 00:41:34,2024,12,0,Monday,647,2,15,No place name,Alameda,S,20,85282,911 System,Community Generated,Suspicious Person/Vehicle Call,Other,Night
+TE2024133667,2024-12-16 04:25:50,2024,12,4,Monday,239F,2,19,GALLERIA PALMS APARTMENTS,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Family Fight Call,Domestic,Night
+TE2024133765,2024-12-16 11:15:33,2024,12,11,Monday,SUBJEC,2,13,Other place,Rio Salado/DT/ASU/NW Neighborhoods,N,13,85281,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024134272,2024-12-17 18:18:15,2024,12,18,Tuesday,961,2,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE2024134389,2024-12-18 07:29:59,2024,12,7,Wednesday,XPAT,5,22,No place name,Kiwanis/The Lakes,S,22,85283,Officer Initiated (Self-Initiated),Officer Initiated,Extra Patrol Request Call,Administrative,Morning
+TE2024134390,2024-12-18 07:30:55,2024,12,7,Wednesday,647V,2,12,No place name,Rio Salado/DT/ASU/NW Neighborhoods,N,12,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Morning
+TE2024134413,2024-12-18 09:02:37,2024,12,9,Wednesday,502,4,19,TIDES AT SOUTH TEMPE,Alameda,S,19,85282,Officer Initiated (Self-Initiated),Officer Initiated,Citizen Assist Call,Health and Welfare,Morning
+TE2024134712,2024-12-19 00:49:09,2024,12,0,Thursday,900,2,22,No place name,Kiwanis/The Lakes,S,22,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Night
+TE2024134743,2024-12-19 05:31:32,2024,12,5,Thursday,418T,2,19,CIRCLE K,Diablo/Double Butte,S,19,85282,911 System,Community Generated,Trespassing Call,Other,Night
+TE2024134840,2024-12-19 11:10:25,2024,12,11,Thursday,419,4,20,CONNOLLY MIDDLE SCHOOL,Alameda,S,20,85282,Officer Initiated (Self-Initiated),Officer Initiated,Criminal Information Call,Administrative,Morning
+TE2024135138,2024-12-20 01:55:43,2024,12,1,Friday,927,2,23,SAN SONOMA,Mills/Emerald,S,23,85284,911 System,Community Generated,Unknown Trouble Call,Other,Night
+TE2024135260,2024-12-20 12:06:16,2024,12,12,Friday,415J,3,23,No place name,Corona/South Tempe,S,23,85284,911 System,Community Generated,Disturbing Juvenile Call,Juvenile,Afternoon
+TE2024135331,2024-12-20 14:48:23,2024,12,14,Friday,900,2,23,No place name,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Afternoon
+TE2024135342,2024-12-20 15:38:30,2024,12,15,Friday,961,2,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Traffic Accident Call,Traffic,Afternoon
+TE2024135646,2024-12-21 09:54:34,2024,12,9,Saturday,911,2,13,LA QUINTA INN,Diablo/Double Butte,N,13,85281,911 System,Community Generated,911 Hangup Call,Administrative,Morning
+TE2024135767,2024-12-21 15:55:29,2024,12,15,Saturday,929,2,DT,JAIL,Rio Salado/DT/ASU/NW Neighborhoods,N,DT,85281,Non-Emergency Line,Community Generated,Agency Assist Call,Administrative,Afternoon
+TE2024136051,2024-12-22 13:38:03,2024,12,13,Sunday,240R,3,24,EOS FITNESS,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Assault Call,Assault/Homicide/Sex Related,Afternoon
+TE2024136169,2024-12-22 22:24:14,2024,12,22,Sunday,506,4,21,Other place,Kiwanis/The Lakes,S,21,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Evening
+TE2024136190,2024-12-23 00:43:16,2024,12,0,Monday,647,2,13,LA QUINTA INN,Diablo/Double Butte,N,13,85281,Non-Emergency Line,Community Generated,Suspicious Person/Vehicle Call,Other,Night
+TE2024136286,2024-12-23 10:25:06,2024,12,10,Monday,900,2,21,PARK VIEW APARTMENTS,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE2024136895,2024-12-25 06:24:50,2024,12,6,Wednesday,OTHER,3,15,No place name,Alameda,S,20,85282,911 System,Community Generated,Other (rare call type),Property,Morning
+TE2024136929,2024-12-25 11:12:20,2024,12,11,Wednesday,900,2,20,No place name,Alameda,S,20,85282,Non-Emergency Line,Community Generated,Check Welfare Call,Health and Welfare,Morning
+TE2024137629,2024-12-27 16:44:54,2024,12,16,Friday,419,2,22,No place name,Kiwanis/The Lakes,S,22,85282,Non-Emergency Line,Community Generated,Criminal Information Call,Administrative,Afternoon
+TE2024137659,2024-12-27 19:00:50,2024,12,19,Friday,239F,2,22,No place name,Kiwanis/The Lakes,S,22,85283,911 System,Community Generated,Family Fight Call,Domestic,Evening
+TE2024137663,2024-12-27 19:33:46,2024,12,19,Friday,647V,2,24,No place name,Corona/South Tempe,S,24,85284,911 System,Community Generated,Suspicious Person/Vehicle Call,Other,Evening
+TE2024137701,2024-12-27 22:16:29,2024,12,22,Friday,961HZ,5,11,Other place,Papago/North Tempe,N,11,85288,911 System,Community Generated,Traffic Accident Call,Traffic,Evening
+TE2024138086,2024-12-28 23:20:41,2024,12,23,Saturday,487B,2,11,CIRCLE K,Papago/North Tempe,N,11,85288,Non-Emergency Line,Community Generated,Shoplifting Call,Property,Evening
+TE2024138134,2024-12-29 02:24:25,2024,12,2,Sunday,459A,2,24,No place name,Corona/South Tempe,S,24,85284,Non-Emergency Line,Community Generated,Alarm Call,Property,Night
+TE2024138571,2024-12-30 13:06:44,2024,12,13,Monday,239F,2,22,No place name,Kiwanis/The Lakes,S,21,85283,Non-Emergency Line,Community Generated,Family Fight Call,Domestic,Afternoon
+TE2024138607,2024-12-30 14:54:55,2024,12,14,Monday,503R,3,23,ALLURE AT TEMPE APARTMENTS,Mills/Emerald,S,23,85283,Non-Emergency Line,Community Generated,Violation Court Order Call,Domestic,Afternoon
+TE2024138799,2024-12-31 07:59:09,2024,12,7,Tuesday,SECCHK,2,11,No place name,Papago/North Tempe,N,11,85288,Officer Initiated (Self-Initiated),Officer Initiated,Other Officer Initiated Call,Other,Morning
+TE2024138824,2024-12-31 09:19:23,2024,12,9,Tuesday,236R,3,21,505WEST,Mills/Emerald,S,21,85283,Non-Emergency Line,Community Generated,Threat Call,Threat,Morning
+TE2024138977,2024-12-31 18:11:31,2024,12,18,Tuesday,506F,3,20,MCCLINTOCK HIGH SCHOOL,Alameda,S,20,85282,Non-Emergency Line,Community Generated,City Code Violation Call,Code Violation,Evening
+TE2024138988,2024-12-31 18:38:30,2024,12,18,Tuesday,OTHER,2,19,Other place,Diablo/Double Butte,S,19,85282,Non-Emergency Line,Community Generated,Other (rare call type),Property,Evening
