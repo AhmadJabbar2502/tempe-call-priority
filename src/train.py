@@ -5,7 +5,8 @@ it is held back for one final check after a model is chosen.
 
 Models
   baseline  most common priority for each call type (no ML)
-  logreg    logistic regression on one-hot encoded inputs
+  logreg    logistic regression on one-hot encoded inputs, rare priorities weighted up
+  logreg_plain  logistic regression, every call weighted equally (chosen model)
   rf        random forest
   xgb       XGBoost, rare priorities weighted up (balanced sample weights)
   xgb_unweighted  XGBoost, every call weighted equally
@@ -88,8 +89,10 @@ def build(name):
     if name == "baseline":
         return CallTypeBaseline(), {}, False
 
-    if name == "logreg":
-        params = {"C": 1.0, "max_iter": 300, "class_weight": "balanced"}
+    if name in ("logreg", "logreg_plain"):
+        # "logreg": rare priorities weighted up; "logreg_plain": every call counts the same
+        params = {"C": 1.0, "max_iter": 1000,  # plain version converges at ~830 steps
+                  "class_weight": "balanced" if name == "logreg" else None}
         prep = ColumnTransformer([
             ("cat", OneHotEncoder(handle_unknown="ignore", min_frequency=20),
              CAT_COLS + ["OccurrenceHour"]),          # hour as category: 2am != "2 x 1am"
@@ -135,7 +138,7 @@ def evaluate(y_true, y_pred):
 
 
 def main():
-    names = sys.argv[1:] or ["baseline", "logreg", "rf", "xgb", "xgb_unweighted"]
+    names = sys.argv[1:] or ["baseline", "logreg_plain", "logreg", "rf", "xgb", "xgb_unweighted"]
     train = pd.read_parquet(DATA / "train.parquet")
     val = pd.read_parquet(DATA / "val.parquet")
     X_tr, y_tr = train[FEATURES], train[TARGET].to_numpy()
@@ -179,6 +182,7 @@ def main():
     cols = ["accuracy", "balanced_accuracy", "macro_f1"] + [f"recall_p{c}" for c in CLASSES] + ["fit_seconds"]
     table = table[cols].round(3).sort_values("balanced_accuracy", ascending=False)
     print("=== Validation (2024) comparison ===")
+    # NOTE: the table is re-written only for the models run in this call
     print(table.to_string())
     (REPORTS / "model_comparison.txt").write_text(
         "Train 2022-2023, validate 2024\n\n" + table.to_string() + "\n")

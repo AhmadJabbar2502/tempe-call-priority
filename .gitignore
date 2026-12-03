@@ -11,3 +11,6 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 mlflow.db
+
+# Generated reports kept local
+reports/model_report/*.pdf
