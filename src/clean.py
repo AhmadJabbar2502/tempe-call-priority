@@ -1,8 +1,7 @@
 """Clean the raw Tempe calls data and split it by year (step 4 of the plan).
 
 Reads  data/raw/calls.parquet   (made by src/ingest.py)
-Writes data/processed/calls_clean.parquet   all cleaned rows
-       data/processed/train.parquet         2022-2023  (fit models)
+Writes data/processed/train.parquet         2022-2023  (fit models)
        data/processed/val.parquet           2024       (compare models)
        data/processed/test.parquet          2025       (final score)
        data/processed/categories.json       kept call types / places, for the app
@@ -136,7 +135,6 @@ def main():
     df, categories = clean(pd.read_parquet(RAW), log)
 
     OUT.mkdir(parents=True, exist_ok=True)
-    df.to_parquet(OUT / "calls_clean.parquet", index=False)
     splits = {
         "train": df[df["OccurrenceYear"].between(*TRAIN_YEARS)],
         "val": df[df["OccurrenceYear"] == VAL_YEAR],
