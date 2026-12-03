@@ -1,0 +1,110 @@
+{
+  "model": "Logistic regression (unweighted), scikit-learn Pipeline: one-hot encoding + model",
+  "file": "models/logistic_regression.pkl",
+  "created": "2026-12-02",
+  "trained_on": "2022-2024 (Jul 2022 onward; earlier 2022 has no recorded priority)",
+  "n_train": 386354,
+  "tested_on": "2025",
+  "test_2025": {
+    "logistic_regression": {
+      "accuracy": 0.9560318605394873,
+      "balanced_accuracy": 0.8168611430007894,
+      "macro_f1": 0.8159974836947814,
+      "recall_p1": 0.9840674789128397,
+      "recall_p2": 0.9834855276993746,
+      "recall_p3": 0.8350833540681761,
+      "recall_p4": 0.9797687861271677,
+      "recall_p5": 0.9483780955702825,
+      "recall_p6": 0.0021008403361344537,
+      "recall_p9": 0.9851439182915506,
+      "wrong": 5912,
+      "downgrades": 1968,
+      "over_cautious": 3944,
+      "p1_missed": 51
+    },
+    "baseline": {
+      "accuracy": 0.9533396300786101,
+      "balanced_accuracy": 0.8082014399847637,
+      "macro_f1": 0.8125723040103281,
+      "recall_p1": 0.9756326148078726,
+      "recall_p2": 0.9905916210083568,
+      "recall_p3": 0.78397611346106,
+      "recall_p4": 0.9890815671162492,
+      "recall_p5": 0.9394837809557028,
+      "recall_p6": 0.0,
+      "recall_p9": 0.978644382544104,
+      "wrong": 6274,
+      "downgrades": 1421,
+      "over_cautious": 4853,
+      "p1_missed": 78
+    }
+  },
+  "features": [
+    "InitialCaseType",
+    "InitialCaseTypeGroup",
+    "CallReceivedType",
+    "CallReceivedGroup",
+    "Zone",
+    "ReportBeat",
+    "ReportDistrict",
+    "CharacterArea",
+    "PostalCode",
+    "PlaceName",
+    "OccurrenceWeekday",
+    "PartOfDay",
+    "OccurrenceHour",
+    "OccurrenceMonth"
+  ],
+  "feature_types": {
+    "categorical": [
+      "InitialCaseType",
+      "InitialCaseTypeGroup",
+      "CallReceivedType",
+      "CallReceivedGroup",
+      "Zone",
+      "ReportBeat",
+      "ReportDistrict",
+      "CharacterArea",
+      "PostalCode",
+      "PlaceName",
+      "OccurrenceWeekday",
+      "PartOfDay"
+    ],
+    "numeric": [
+      "OccurrenceHour",
+      "OccurrenceMonth"
+    ]
+  },
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "allowed_values": "data/processed/categories.json (copy in data/sample/categories.json)",
+  "unknown_values": "categories not seen in training are ignored by the encoder, not an error",
+  "IMPORTANT": "convert every categorical column to str before predicting, e.g. df[cat] = df[cat].astype(str). A CSV read with pandas turns ZIP codes into numbers, and numeric values in these columns make predict() crash.",
+  "how_to_use": [
+    "import joblib, json, pandas as pd",
+    "info = json.load(open('models/model_info.json'))",
+    "model = joblib.load('models/logistic_regression.pkl')",
+    "cat = info['feature_types']['categorical']",
+    "df[cat] = df[cat].astype(str)",
+    "df['predicted_priority'] = model.predict(df[info['features']])"
+  ],
+  "versions": {
+    "python": "3.11.7",
+    "scikit-learn": "1.2.2",
+    "pandas": "2.1.4",
+    "numpy": "1.26.4",
+    "joblib": "1.2.0"
+  },
+  "params": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "class_weight": null
+  }
+}
