@@ -59,6 +59,6 @@ ArcGIS FeatureServer
 src/         ingest.py, sanity_check.py, clean.py, train.py, export_model.py, model_report.py
 models/      logistic_regression.pkl + model_info.json (final model)
 data/        raw/ and processed/ (created by the scripts, not in git), sample/
-reports/     generated summaries, model comparison, model_report/ (PDF + charts)
+reports/     eda.ipynb (EDA), model_comparison.ipynb, summaries, model_report/ (PDF + charts)
 docs/        proposal
 ```
