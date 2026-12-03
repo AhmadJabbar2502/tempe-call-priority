@@ -31,11 +31,8 @@ ArcGIS FeatureServer
 ## Layout
 
 ```
-src/         ingest.py, sanity_check.py, clean.py
-data/        raw/, processed/ (not in git), sample/
-notebooks/   EDA
-app/         Streamlit app
-monitoring/  monitoring dashboard
-reports/     generated summaries
+src/         ingest.py, sanity_check.py, clean.py, train.py, model_report.py
+data/        raw/ and processed/ (created by the scripts, not in git), sample/
+reports/     generated summaries, model comparison, model_report/ (PDF + charts)
 docs/        proposal
 ```

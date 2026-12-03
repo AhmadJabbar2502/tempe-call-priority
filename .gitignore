@@ -1,16 +1,11 @@
 # Data is re-created by running src/ingest.py and src/clean.py
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+data/raw/
+data/processed/
 
 mlruns/
 mlartifacts/
+mlflow.db
 __pycache__/
 .venv/
 .DS_Store
 .ipynb_checkpoints/
-mlflow.db
-
-# Generated reports kept local
-reports/model_report/*.pdf
