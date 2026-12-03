@@ -178,15 +178,19 @@ def main():
               f"macro F1 {m['macro_f1']:.3f} | {fit_s:.0f}s")
         print(report)
 
-    table = pd.DataFrame(results).T
+    # Merge with earlier results so running one model doesn't erase the others from the table
+    comp_json = REPORTS / "model_comparison.json"
+    all_results = json.loads(comp_json.read_text()) if comp_json.exists() else {}
+    all_results.update(results)
+
+    table = pd.DataFrame(all_results).T
     cols = ["accuracy", "balanced_accuracy", "macro_f1"] + [f"recall_p{c}" for c in CLASSES] + ["fit_seconds"]
     table = table[cols].round(3).sort_values("balanced_accuracy", ascending=False)
     print("=== Validation (2024) comparison ===")
-    # NOTE: the table is re-written only for the models run in this call
     print(table.to_string())
     (REPORTS / "model_comparison.txt").write_text(
         "Train 2022-2023, validate 2024\n\n" + table.to_string() + "\n")
-    (REPORTS / "model_comparison.json").write_text(json.dumps(results, indent=2))
+    comp_json.write_text(json.dumps(all_results, indent=2))
 
 
 if __name__ == "__main__":
