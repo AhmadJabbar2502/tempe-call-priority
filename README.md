@@ -13,7 +13,37 @@ python src/sanity_check.py  # checks -> reports/sanity_check.txt
 python src/clean.py         # cleans + splits -> data/processed/{train,val,test}.parquet
 python src/train.py         # compares models on 2024 (logged to MLflow)
 python src/export_model.py  # final model: trained 2022-2024, tested once on 2025 -> models/
+python src/make_reference.py      # training-data profile for drift checks -> models/reference_profile.json
+python src/simulate_monitoring.py --clear  # replay 2025 calls through the model -> logs/predictions.csv
 ```
+
+## Run the app (prediction + monitoring dashboard)
+
+```bash
+streamlit run app/streamlit_app.py      # http://localhost:8501
+```
+
+- **Predict priority**: enter one call (call type, how it came in, zone, date and time,
+  optionally the priority the call-taker assigned) or upload a CSV/Parquet of calls.
+  With a `Priority` column, it lists calls whose assigned priority is less urgent than
+  the suggestion, for review.
+- **Monitoring dashboard**: the model's 2025 test scores vs the baseline; calls per month
+  and predicted-priority mix from `logs/predictions.csv` (or an uploaded file); data drift
+  per input (PSI against `models/reference_profile.json`; 0.1 = watch, 0.25 = drift);
+  monthly accuracy, balanced accuracy and priority-1 recall when the assigned priority is
+  known; an alert when drift appears or balanced accuracy falls 0.05 below the test score.
+
+## Run it in Docker
+
+```bash
+docker build -t tempe-priority .
+docker run -p 8501:8501 tempe-priority
+```
+
+The image uses Python 3.11 and the exact library versions the model was saved with
+(`requirements-app.txt`). It contains the app, `models/` and `categories.json`, not the data.
+To keep the prediction log after the container stops, mount a folder:
+`docker run -p 8501:8501 -v "${PWD}/logs:/app/logs" tempe-priority`.
 
 ## The final model
 
@@ -56,8 +86,10 @@ ArcGIS FeatureServer
 ## Layout
 
 ```
-src/         ingest.py, sanity_check.py, clean.py, train.py, export_model.py, model_report.py
-models/      logistic_regression.pkl + model_info.json (final model)
+src/         ingest.py, sanity_check.py, clean.py, train.py, export_model.py, model_report.py,
+             make_reference.py, simulate_monitoring.py
+app/         streamlit_app.py (entry), predict.py, monitor.py, common.py
+models/      logistic_regression.pkl + model_info.json (final model), reference_profile.json
 data/        raw/ and processed/ (created by the scripts, not in git), sample/
 reports/     eda.ipynb (EDA), model_comparison.ipynb, summaries, model_report/ (PDF + charts)
 docs/        proposal

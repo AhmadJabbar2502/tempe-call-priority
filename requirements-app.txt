@@ -1,0 +1,9 @@
+# Only what the Docker image needs to run the app.
+# scikit-learn, numpy, pandas and joblib must match models/model_info.json "versions",
+# or the saved model can fail to load.
+scikit-learn==1.2.2
+numpy==1.26.4
+pandas==2.1.4
+joblib==1.2.0
+pyarrow==14.0.2
+streamlit==1.40.2

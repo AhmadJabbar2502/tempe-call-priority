@@ -1,0 +1,291 @@
+{
+ "built_on": "2026-12-05",
+ "source": [
+  "train.parquet",
+  "val.parquet"
+ ],
+ "n_rows": 386354,
+ "priority_share": {
+  "2": 0.666971,
+  "3": 0.158487,
+  "4": 0.07614,
+  "5": 0.056371,
+  "1": 0.026069,
+  "9": 0.014254,
+  "6": 0.001708
+ },
+ "feature_share": {
+  "InitialCaseTypeGroup": {
+   "Other": 0.369032,
+   "Property": 0.114563,
+   "Health and Welfare": 0.097517,
+   "Traffic": 0.095765,
+   "Administrative": 0.083488,
+   "Domestic": 0.05701,
+   "Threat": 0.043825,
+   "Code Violation": 0.039309,
+   "Assault/Homicide/Sex Related": 0.033169,
+   "Vehicle": 0.021573,
+   "Drugs/Alcohol": 0.02009,
+   "Juvenile": 0.008811,
+   "Fraud": 0.00646,
+   "Undefined": 0.004926,
+   "Fire": 0.004462
+  },
+  "CallReceivedType": {
+   "Non-Emergency Line": 0.457435,
+   "Officer Initiated (Self-Initiated)": 0.309268,
+   "911 System": 0.232711,
+   "Ringdown Line": 0.000256,
+   "Internet/Email": 0.000135,
+   "Text to 911": 8.8e-05,
+   "Alarm": 2.6e-05,
+   "External Source": 2.6e-05,
+   "PSAP": 2.1e-05,
+   "Teletype": 1.8e-05,
+   "Front Counter": 1e-05,
+   "Catch-Up": 3e-06,
+   "Mail": 3e-06
+  },
+  "ReportDistrict": {
+   "N": 0.533793,
+   "S": 0.44102,
+   "Unknown": 0.025187
+  },
+  "Zone": {
+   "15": 0.126125,
+   "21": 0.109485,
+   "11": 0.105675,
+   "14": 0.098521,
+   "19": 0.095909,
+   "13": 0.086447,
+   "DT": 0.08479,
+   "20": 0.076805,
+   "23": 0.068476,
+   "22": 0.054877,
+   "12": 0.05152,
+   "24": 0.036122,
+   "CW": 0.003186,
+   "GUAD": 0.001869,
+   "9": 4.1e-05,
+   "A2": 3.9e-05,
+   "INV": 3.1e-05,
+   "1": 2.1e-05,
+   "A4": 1.6e-05,
+   "UI": 1.6e-05,
+   "6": 1e-05,
+   "3": 5e-06,
+   "5": 5e-06,
+   "2": 5e-06,
+   "4": 3e-06
+  },
+  "PartOfDay": {
+   "Afternoon": 0.302979,
+   "Evening": 0.276441,
+   "Morning": 0.26235,
+   "Night": 0.158231
+  },
+  "OccurrenceWeekday": {
+   "Friday": 0.154203,
+   "Saturday": 0.1514,
+   "Thursday": 0.14576,
+   "Tuesday": 0.142429,
+   "Wednesday": 0.139657,
+   "Monday": 0.136238,
+   "Sunday": 0.130313
+  },
+  "OccurrenceHour": {
+   "10": 0.052783,
+   "15": 0.051417,
+   "14": 0.051331,
+   "11": 0.051158,
+   "12": 0.050834,
+   "16": 0.050798,
+   "9": 0.050656,
+   "13": 0.049323,
+   "17": 0.049276,
+   "22": 0.049066,
+   "18": 0.046483,
+   "21": 0.046188,
+   "23": 0.045989,
+   "20": 0.044925,
+   "19": 0.043789,
+   "8": 0.043235,
+   "0": 0.041628,
+   "7": 0.038762,
+   "1": 0.036102,
+   "2": 0.029023,
+   "6": 0.025756,
+   "3": 0.018504,
+   "5": 0.016878,
+   "4": 0.016097
+  }
+ },
+ "zone_defaults": {
+  "1": {
+   "ReportBeat": "13",
+   "ReportDistrict": "N",
+   "CharacterArea": "Rio Salado/DT/ASU/NW Neighborhoods",
+   "PostalCode": "85281"
+  },
+  "11": {
+   "ReportBeat": "11",
+   "ReportDistrict": "N",
+   "CharacterArea": "Papago/North Tempe",
+   "PostalCode": "85288"
+  },
+  "12": {
+   "ReportBeat": "12",
+   "ReportDistrict": "N",
+   "CharacterArea": "Rio Salado/DT/ASU/NW Neighborhoods",
+   "PostalCode": "85281"
+  },
+  "13": {
+   "ReportBeat": "13",
+   "ReportDistrict": "N",
+   "CharacterArea": "Rio Salado/DT/ASU/NW Neighborhoods",
+   "PostalCode": "85281"
+  },
+  "14": {
+   "ReportBeat": "14",
+   "ReportDistrict": "N",
+   "CharacterArea": "Rio Salado/DT/ASU/NW Neighborhoods",
+   "PostalCode": "85281"
+  },
+  "15": {
+   "ReportBeat": "15",
+   "ReportDistrict": "N",
+   "CharacterArea": "Apache",
+   "PostalCode": "85288"
+  },
+  "19": {
+   "ReportBeat": "19",
+   "ReportDistrict": "S",
+   "CharacterArea": "Alameda",
+   "PostalCode": "85282"
+  },
+  "2": {
+   "ReportBeat": "11",
+   "ReportDistrict": "N",
+   "CharacterArea": "Apache",
+   "PostalCode": "85288"
+  },
+  "20": {
+   "ReportBeat": "20",
+   "ReportDistrict": "S",
+   "CharacterArea": "Alameda",
+   "PostalCode": "85282"
+  },
+  "21": {
+   "ReportBeat": "21",
+   "ReportDistrict": "S",
+   "CharacterArea": "Mills/Emerald",
+   "PostalCode": "85283"
+  },
+  "22": {
+   "ReportBeat": "22",
+   "ReportDistrict": "S",
+   "CharacterArea": "Kiwanis/The Lakes",
+   "PostalCode": "85283"
+  },
+  "23": {
+   "ReportBeat": "23",
+   "ReportDistrict": "S",
+   "CharacterArea": "Mills/Emerald",
+   "PostalCode": "85284"
+  },
+  "24": {
+   "ReportBeat": "24",
+   "ReportDistrict": "S",
+   "CharacterArea": "Corona/South Tempe",
+   "PostalCode": "85284"
+  },
+  "3": {
+   "ReportBeat": "19",
+   "ReportDistrict": "S",
+   "CharacterArea": "Diablo/Double Butte",
+   "PostalCode": "85282"
+  },
+  "4": {
+   "ReportBeat": "20",
+   "ReportDistrict": "S",
+   "CharacterArea": "Alameda",
+   "PostalCode": "85282"
+  },
+  "5": {
+   "ReportBeat": "21",
+   "ReportDistrict": "S",
+   "CharacterArea": "Kiwanis/The Lakes",
+   "PostalCode": "85283"
+  },
+  "6": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "9": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "A2": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "A4": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "S",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "CW": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "DT": {
+   "ReportBeat": "DT",
+   "ReportDistrict": "N",
+   "CharacterArea": "Rio Salado/DT/ASU/NW Neighborhoods",
+   "PostalCode": "85281"
+  },
+  "GUAD": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "85283"
+  },
+  "INV": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "Unknown"
+  },
+  "UI": {
+   "ReportBeat": "Unknown",
+   "ReportDistrict": "Unknown",
+   "CharacterArea": "Unknown",
+   "PostalCode": "85044"
+  }
+ },
+ "received_group": {
+  "911 System": "Community Generated",
+  "Alarm": "Community Generated",
+  "Catch-Up": "Community Generated",
+  "External Source": "Community Generated",
+  "Front Counter": "Community Generated",
+  "Internet/Email": "Community Generated",
+  "Mail": "Community Generated",
+  "Non-Emergency Line": "Community Generated",
+  "Officer Initiated (Self-Initiated)": "Officer Initiated",
+  "PSAP": "Community Generated",
+  "Ringdown Line": "Community Generated",
+  "Teletype": "Community Generated",
+  "Text to 911": "Community Generated"
+ }
+}
