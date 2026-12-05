@@ -9,6 +9,7 @@ RUN pip install --no-cache-dir -r requirements-app.txt
 COPY app/ app/
 COPY models/ models/
 COPY data/sample/categories.json data/sample/categories.json
+RUN mkdir -p logs && chmod 777 logs
 
 EXPOSE 8501
 
