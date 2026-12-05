@@ -11,3 +11,6 @@ pyarrow==14.0.2
 requests>=2.31
 xgboost>=2.0
 mlflow==3.18.0
+
+# App (Streamlit) - same versions as requirements-app.txt
+streamlit==1.40.2

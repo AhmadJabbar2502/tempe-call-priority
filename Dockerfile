@@ -1,0 +1,15 @@
+# Same Python and library versions the model was saved with (see models/model_info.json).
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements-app.txt .
+RUN pip install --no-cache-dir -r requirements-app.txt
+
+COPY app/ app/
+COPY models/ models/
+COPY data/sample/categories.json data/sample/categories.json
+
+EXPOSE 8501
+
+CMD ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]

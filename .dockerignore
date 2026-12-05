@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+logs/
+mlruns/
+mlartifacts/
+mlflow.db
+reports/
+docs/
+.venv/
+__pycache__/
+.git/

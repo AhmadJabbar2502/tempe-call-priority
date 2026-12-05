@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 .DS_Store
 .ipynb_checkpoints/
+
+# App prediction log (re-created by the app / simulate_monitoring.py)
+logs/
