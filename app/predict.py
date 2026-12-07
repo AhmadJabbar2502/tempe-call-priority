@@ -3,7 +3,7 @@
 import sys
 from pathlib import Path
 
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 import streamlit as st
@@ -12,6 +12,8 @@ from sklearn.metrics import balanced_accuracy_score
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (load_categories, load_info, load_model, load_reference,
                     log_predictions, missing_features, part_of_day, prepare)
+
+TEMPE_TIME = timezone(timedelta(hours=-7))  # Arizona: UTC-7 all year (no daylight saving); server is UTC
 
 model = load_model()
 info = load_info()
@@ -41,7 +43,7 @@ with tab_one:
         zone = st.selectbox("Zone", cats["Zone"],
                             index=cats["Zone"].index("14") if "14" in cats["Zone"] else 0)
     with right:
-        now = datetime.now()
+        now = datetime.now(TEMPE_TIME)
         day = st.date_input("Date of the call", now.date())
         clock = st.time_input("Time of the call", now.time().replace(second=0, microsecond=0))
         assigned = st.selectbox("Priority the call-taker assigned (optional)",
@@ -117,10 +119,12 @@ with tab_file:
             df["PredictedPriority"] = model.predict(df[info["features"]])
             st.success(f"Suggested a priority for {len(df):,} calls.")
 
-            if "Priority" in df.columns:
-                y = df["Priority"].astype(int)
-                p = df["PredictedPriority"].astype(int)
-                review = df[y > p]
+            known = (df[df["Priority"].notna()] if "Priority" in df.columns
+                     else df.iloc[0:0])  # rows with an assigned priority
+            if len(known):
+                y = known["Priority"].astype(int)
+                p = known["PredictedPriority"].astype(int)
+                review = known[y > p]
                 k1, k2, k3, k4 = st.columns(4)
                 k1.metric("Match the assigned priority", f"{(y == p).mean():.1%}")
                 k2.metric("Balanced accuracy", f"{balanced_accuracy_score(y, p):.3f}")

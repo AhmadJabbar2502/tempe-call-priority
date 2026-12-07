@@ -15,6 +15,7 @@ python src/train.py         # compares models on 2024 (logged to MLflow)
 python src/export_model.py  # final model: trained 2022-2024, tested once on 2025 -> models/
 python src/make_reference.py      # training-data profile for drift checks -> models/reference_profile.json
 python src/simulate_monitoring.py --clear  # replay 2025 calls through the model -> logs/predictions.csv
+python src/make_monitoring_sample.py     # 2025 calls the deployed dashboard ships with -> data/sample/
 ```
 
 ## Run the app (prediction + monitoring dashboard)
@@ -28,7 +29,8 @@ streamlit run app/streamlit_app.py      # http://localhost:8501
   With a `Priority` column, it lists calls whose assigned priority is less urgent than
   the suggestion, for review.
 - **Monitoring dashboard**: the model's 2025 test scores vs the baseline; calls per month
-  and predicted-priority mix from `logs/predictions.csv` (or an uploaded file); data drift
+  and predicted-priority mix for the built-in 2025 calls, `logs/predictions.csv` or an
+  uploaded file; data drift (checked from 500 calls on)
   per input (PSI against `models/reference_profile.json`; 0.1 = watch, 0.25 = drift);
   monthly accuracy, balanced accuracy and priority-1 recall when the assigned priority is
   known; an alert when drift appears or balanced accuracy falls 0.05 below the test score.
@@ -87,7 +89,7 @@ ArcGIS FeatureServer
 
 ```
 src/         ingest.py, sanity_check.py, clean.py, train.py, export_model.py, model_report.py,
-             make_reference.py, simulate_monitoring.py
+             make_reference.py, simulate_monitoring.py, make_monitoring_sample.py
 app/         streamlit_app.py (entry), predict.py, monitor.py, common.py
 models/      logistic_regression.pkl + model_info.json (final model), reference_profile.json
 data/        raw/ and processed/ (created by the scripts, not in git), sample/

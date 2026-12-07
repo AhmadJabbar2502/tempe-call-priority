@@ -10,7 +10,8 @@ import streamlit as st
 from sklearn.metrics import balanced_accuracy_score
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import LOG_PATH, load_info, load_model, load_reference, prepare
+from common import (DEMO_PATH, LOG_PATH, load_info, load_model, load_reference,
+                    missing_features, prepare)
 
 info = load_info()
 ref = load_reference()
@@ -19,6 +20,15 @@ LABELS = {"InitialCaseTypeGroup": "Call type group", "CallReceivedType": "How re
           "ReportDistrict": "District", "Zone": "Zone", "PartOfDay": "Part of day",
           "OccurrenceWeekday": "Weekday", "OccurrenceHour": "Hour"}
 PSI_WATCH, PSI_ALERT = 0.10, 0.25
+MIN_DRIFT_CALLS = 500  # PSI on a handful of calls is noise, not drift
+
+
+@st.cache_data
+def load_demo():
+    """The held-out 2025 calls, scored by the model: a year of 'live' use to monitor."""
+    df = prepare(pd.read_parquet(DEMO_PATH))
+    df["PredictedPriority"] = load_model().predict(df[info["features"]])
+    return df
 
 
 def psi(ref_share: dict, cur: pd.Series) -> float:
@@ -74,21 +84,31 @@ st.caption(f"Trained on {info['trained_on']}; {info['n_train']:,} calls. "
 
 # ------------------------------------------------------------- current data
 st.subheader("2. Calls the model has seen since")
-source = st.radio("Data to check", ["Prediction log", "Upload a file of newer calls"],
-                  horizontal=True)
-if source == "Prediction log":
+DEMO = "2025 calls (built in)"
+options = ([DEMO] if DEMO_PATH.exists() else []) + ["Prediction log", "Upload a file of newer calls"]
+source = st.radio("Data to check", options, horizontal=True)
+if source == DEMO:
+    cur = load_demo().copy()
+    st.caption(f"{len(cur):,} calls from 2025, the year the model never saw in training, "
+               "replayed through the model as if it had been in use all year.")
+elif source == "Prediction log":
     if not LOG_PATH.exists():
         st.info("No predictions logged yet. Use the Predict page, or run "
                 "`python src/simulate_monitoring.py` to replay 2025 calls through the model.")
         st.stop()
     cur = pd.read_csv(LOG_PATH)
-    st.caption(f"{len(cur):,} logged predictions from `{LOG_PATH.name}`.")
+    st.caption(f"{len(cur):,} prediction{'s' if len(cur) != 1 else ''} logged by this app (the Predict page and uploaded files). "
+               "The log starts empty whenever the app is redeployed.")
 else:
     up = st.file_uploader("Calls file (CSV or Parquet)", type=["csv", "parquet"])
     if up is None:
         st.stop()
     cur = pd.read_parquet(up) if up.name.endswith(".parquet") else pd.read_csv(up)
     cur = prepare(cur)
+    missing = missing_features(cur)
+    if missing:
+        st.error(f"Missing columns: {', '.join(missing)}")
+        st.stop()
     cur["PredictedPriority"] = load_model().predict(cur[info["features"]])
 
 if cur.empty:
@@ -105,7 +125,8 @@ labeled = cur.dropna(subset=["Priority"]) if "Priority" in cur else cur.iloc[0:0
 
 # Alerts first, so problems are seen before the charts.
 drift = []
-if ref:
+enough = len(cur) >= MIN_DRIFT_CALLS
+if ref and enough:
     for col, label in LABELS.items():
         if col in cur:
             v = psi(ref["feature_share"][col], cur[col])
@@ -125,7 +146,10 @@ if len(labeled) >= 50:
     if ba < lr["balanced_accuracy"] - 0.05:
         alerts.append(f"**Balanced accuracy is {ba:.3f}**, more than 0.05 below the 2025 test "
                       f"score of {lr['balanced_accuracy']:.3f}.")
-if alerts:
+if not enough:
+    st.info(f"Only {len(cur):,} call{'s' if len(cur) != 1 else ''} here. Drift is checked from {MIN_DRIFT_CALLS:,} calls "
+            "on, since a few calls can't show a real change in the mix.")
+elif alerts:
     st.error("Retraining check needed:\n\n- " + "\n- ".join(alerts))
 else:
     st.success("No drift alerts: inputs and predictions look like the training data.")
@@ -152,6 +176,8 @@ with c2:
 st.subheader("3. Data drift")
 if not ref:
     st.warning("No reference profile. Run `python src/make_reference.py`.")
+elif not enough:
+    st.info(f"Needs at least {MIN_DRIFT_CALLS:,} calls; this data has {len(cur):,}.")
 else:
     st.caption(f"Compared with {ref['n_rows']:,} training calls ({', '.join(ref['source'])}). "
                f"PSI under {PSI_WATCH} = stable, {PSI_WATCH} to {PSI_ALERT} = watch, "

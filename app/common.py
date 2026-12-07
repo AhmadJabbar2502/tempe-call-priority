@@ -14,6 +14,7 @@ INFO_PATH = ROOT / "models" / "model_info.json"
 REFERENCE_PATH = ROOT / "models" / "reference_profile.json"
 CATEGORIES_PATH = ROOT / "data" / "sample" / "categories.json"
 LOG_PATH = ROOT / "logs" / "predictions.csv"
+DEMO_PATH = ROOT / "data" / "sample" / "monitoring_2025.parquet"  # src/make_monitoring_sample.py
 
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
