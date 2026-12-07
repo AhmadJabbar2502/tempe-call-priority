@@ -25,15 +25,21 @@ MIN_DRIFT_CALLS = 500  # PSI on a handful of calls is noise, not drift
 
 @st.cache_data
 def load_demo():
-    """The held-out 2025 calls, scored by the model: a year of 'live' use to monitor."""
-    df = prepare(pd.read_parquet(DEMO_PATH))
-    df["PredictedPriority"] = load_model().predict(df[info["features"]])
-    return df
+    """The held-out 2025 calls, already scored by the model (src/make_monitoring_sample.py)."""
+    return pd.read_parquet(DEMO_PATH)
+
+
+def shares(cur: pd.Series) -> pd.Series:
+    """Share of each value, keyed as text like the reference profile. Counting first and
+    converting only the labels to text keeps memory low on 100k+ calls."""
+    out = cur.value_counts(normalize=True)
+    out.index = out.index.astype(str)
+    return out.groupby(level=0).sum()  # 14 and "14" are the same value
 
 
 def psi(ref_share: dict, cur: pd.Series) -> float:
     """Population stability index between the training mix and the current mix."""
-    cur_share = cur.astype(str).value_counts(normalize=True).to_dict()
+    cur_share = shares(cur).to_dict()
     keys = set(ref_share) | set(cur_share)
     r = np.array([ref_share.get(k, 0) for k in keys]) + 1e-4
     c = np.array([cur_share.get(k, 0) for k in keys]) + 1e-4
@@ -45,7 +51,7 @@ def status(v: float) -> str:
 
 
 def share_compare(ref_share: dict, cur: pd.Series, top: int = 12) -> pd.DataFrame:
-    cur_share = cur.astype(str).value_counts(normalize=True)
+    cur_share = shares(cur)
     frame = pd.DataFrame({"Training": pd.Series(ref_share), "Current": cur_share}).fillna(0)
     frame = frame.sort_values("Training", ascending=False).head(top)
     return frame.reset_index(names="Value").melt("Value", var_name="Data", value_name="Share")
@@ -88,7 +94,7 @@ DEMO = "2025 calls (built in)"
 options = ([DEMO] if DEMO_PATH.exists() else []) + ["Prediction log", "Upload a file of newer calls"]
 source = st.radio("Data to check", options, horizontal=True)
 if source == DEMO:
-    cur = load_demo().copy()
+    cur = load_demo().copy()  # copy: columns are added below
     st.caption(f"{len(cur):,} calls from 2025, the year the model never saw in training, "
                "replayed through the model as if it had been in use all year.")
 elif source == "Prediction log":
