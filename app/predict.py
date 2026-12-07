@@ -10,7 +10,7 @@ import streamlit as st
 from sklearn.metrics import balanced_accuracy_score
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (load_categories, load_info, load_model, load_reference,
+from common import (SAMPLE_PATH, load_categories, load_info, load_model, load_reference,
                     log_predictions, missing_features, part_of_day, prepare)
 
 TEMPE_TIME = timezone(timedelta(hours=-7))  # Arizona: UTC-7 all year (no daylight saving); server is UTC
@@ -86,7 +86,8 @@ with tab_one:
         m1, m2 = st.columns([1, 2])
         with m1:
             st.metric("Suggested priority", pred)
-            st.caption(f"Model confidence: {proba.max():.0%}")
+            conf = proba.max()
+            st.caption(f"Model confidence: {conf:.1%}" if conf < 0.995 else "Model confidence: over 99%")
             if assigned != "Not given":
                 if assigned > pred:
                     st.warning(f"Assigned priority {assigned} is **less urgent** than the "
@@ -100,6 +101,25 @@ with tab_one:
                                   "Probability": proba}).set_index("Priority")
             st.caption("How likely each priority is for a call like this")
             st.bar_chart(chart, height=220)
+
+        # Why: how past calls of this type were prioritized
+        hist = ref.get("call_type_priority", {}).get(ct["InitialCaseType"])
+        if hist:
+            share = {int(k): v for k, v in hist["share"].items()}
+            top_p, top_s = max(share.items(), key=lambda kv: kv[1])
+            parts = ", ".join(f"priority {k}: {v:.0%}" for k, v in
+                              sorted(share.items(), key=lambda kv: -kv[1]) if v >= 0.01)
+            msg = (f"**Why:** in 2022-2024 there were {hist['n']:,} *{ct['InitialCaseTypeTrans']}* "
+                   f"calls ({parts}).")
+            if top_s >= 0.9:
+                msg += " The call type alone mostly decides the priority."
+            else:
+                msg += (" This call type is mixed, so how the call came in, the time and the place "
+                        "matter more for this suggestion.")
+            if pred != top_p:
+                msg += (f" Here the model suggests {pred} rather than the usual {top_p}, "
+                        "because of those other details.")
+            st.info(msg)
         log_predictions(row, [pred], source="form")
 
 # ------------------------------------------------------------- file of calls
@@ -108,9 +128,23 @@ with tab_file:
              "`models/model_info.json`. If it has a `Priority` column, the app compares "
              "the assigned priority with the suggestion and lists calls to review.")
     upload = st.file_uploader("Calls file", type=["csv", "parquet"])
+    if SAMPLE_PATH.exists():
+        s1, s2 = st.columns(2)
+        s1.download_button("Download a sample file (1,000 calls from 2024)",
+                           SAMPLE_PATH.read_bytes(), SAMPLE_PATH.name, mime="text/csv")
+        if s2.button("Or try it with the sample now"):
+            st.session_state["use_sample"] = True
     if upload is not None:
-        raw = (pd.read_parquet(upload) if upload.name.endswith(".parquet")
-               else pd.read_csv(upload))
+        st.session_state["use_sample"] = False
+    use_sample = upload is None and st.session_state.get("use_sample", False)
+    if upload is not None or use_sample:
+        name = upload.name if upload is not None else SAMPLE_PATH.name
+        if upload is None:
+            raw = pd.read_csv(SAMPLE_PATH)
+        elif upload.name.endswith(".parquet"):
+            raw = pd.read_parquet(upload)
+        else:
+            raw = pd.read_csv(upload)
         df = prepare(raw)
         missing = missing_features(df)
         if missing:
@@ -142,5 +176,5 @@ with tab_file:
             st.download_button("Download results (CSV)", df.to_csv(index=False),
                                "priority_suggestions.csv")
             if st.button("Add these calls to the monitoring log"):
-                log_predictions(df, df["PredictedPriority"].tolist(), source=f"file:{upload.name}")
+                log_predictions(df, df["PredictedPriority"].tolist(), source=f"file:{name}")
                 st.toast(f"Logged {len(df):,} calls.")

@@ -2,7 +2,8 @@
 
 It records what the training data looked like: the share of each priority and of
 each value of the monitored inputs, plus a few lookups the app uses (default
-location details for each zone, and which "how received" types are officer-initiated).
+location details for each zone, which "how received" types are officer-initiated, and
+how past calls of each call type were prioritized).
 
 Usage:
     python src/make_reference.py                 # uses data/processed/train.parquet + val.parquet
@@ -72,6 +73,12 @@ def main():
         "zone_defaults": zone_defaults,
         "received_group": (df.groupby("CallReceivedType")["CallReceivedGroup"]
                            .agg(lambda s: s.mode().iat[0]).to_dict()),
+        # how past calls of each type were prioritized, shown next to a suggestion
+        "call_type_priority": {
+            ct: {"n": int(len(g)),
+                 "share": g["Priority"].astype(int).value_counts(normalize=True).round(4)
+                           .sort_index().rename(str).to_dict()}
+            for ct, g in df.groupby("InitialCaseType")},
     }
     OUT.write_text(json.dumps(profile, indent=1))
     print(f"Profiled {len(df):,} calls from {profile['source']} -> {OUT}")

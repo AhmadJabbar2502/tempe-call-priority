@@ -63,13 +63,20 @@ st.title("Monitoring dashboard")
 st.subheader("1. How the model scored on held-out 2025 calls")
 lr, bl = test["logistic_regression"], test["baseline"]
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Accuracy", f"{lr['accuracy']:.1%}", f"{lr['accuracy'] - bl['accuracy']:+.1%} vs baseline")
+k1.metric("Accuracy", f"{lr['accuracy']:.1%}", f"{lr['accuracy'] - bl['accuracy']:+.1%} vs baseline",
+          help="Share of 2025 calls where the suggestion equals the assigned priority. The baseline "
+               "always suggests the most common priority for the call type.")
 k2.metric("Balanced accuracy", f"{lr['balanced_accuracy']:.3f}",
-          f"{lr['balanced_accuracy'] - bl['balanced_accuracy']:+.3f} vs baseline")
-k3.metric("Priority-1 calls missed", f"{lr['p1_missed']}",
-          f"{lr['p1_missed'] - bl['p1_missed']:+d} vs baseline", delta_color="inverse")
-k4.metric("Calls ranked too low", f"{lr['downgrades']:,}",
-          f"{lr['downgrades'] - bl['downgrades']:+,} vs baseline", delta_color="inverse")
+          f"{lr['balanced_accuracy'] - bl['balanced_accuracy']:+.3f} vs baseline",
+          help="Average of the share right for each priority, so rare priorities count as much "
+               "as common ones.")
+k3.metric("P1 calls missed", f"{lr['p1_missed']}",
+          f"{lr['p1_missed'] - bl['p1_missed']:+d} vs baseline", delta_color="inverse",
+          help="Priority-1 (most urgent) calls that got a different suggestion. Lower is better.")
+k4.metric("Ranked too low", f"{lr['downgrades']:,}",
+          f"{lr['downgrades'] - bl['downgrades']:+,} vs baseline", delta_color="inverse",
+          help="Calls where the suggestion is less urgent than the assigned priority, the "
+               "riskier kind of mistake. Lower is better.")
 
 recall = pd.DataFrame([
     {"Priority": str(p), "Model": name, "Recall": res[f"recall_p{p}"]}
@@ -187,7 +194,9 @@ elif not enough:
 else:
     st.caption(f"Compared with {ref['n_rows']:,} training calls ({', '.join(ref['source'])}). "
                f"PSI under {PSI_WATCH} = stable, {PSI_WATCH} to {PSI_ALERT} = watch, "
-               f"{PSI_ALERT} or more = drift.")
+               f"{PSI_ALERT} or more = drift. PSI (population stability index) measures how much the "
+               "mix of values, such as the share of calls per district, has moved away from "
+               "the training data.")
     st.dataframe(drift.drop(columns="Column"), use_container_width=True, hide_index=True)
     pick = st.selectbox("Compare an input", [d for d in LABELS.values()
                                              if d in drift["Input"].tolist()])

@@ -27,7 +27,9 @@ streamlit run app/streamlit_app.py      # http://localhost:8501
 - **Predict priority**: enter one call (call type, how it came in, zone, date and time,
   optionally the priority the call-taker assigned) or upload a CSV/Parquet of calls.
   With a `Priority` column, it lists calls whose assigned priority is less urgent than
-  the suggestion, for review.
+  the suggestion, for review. Each suggestion shows how past calls of that type were
+  prioritized. A 1,000-call sample file can be downloaded or tried in one click.
+- **About**: what the app does, the data, the model's 2025 scores and its limits.
 - **Monitoring dashboard**: the model's 2025 test scores vs the baseline; calls per month
   and predicted-priority mix for the built-in 2025 calls, `logs/predictions.csv` or an
   uploaded file; data drift (checked from 500 calls on)
@@ -90,7 +92,7 @@ ArcGIS FeatureServer
 ```
 src/         ingest.py, sanity_check.py, clean.py, train.py, export_model.py, model_report.py,
              make_reference.py, simulate_monitoring.py, make_monitoring_sample.py
-app/         streamlit_app.py (entry), predict.py, monitor.py, common.py
+app/         streamlit_app.py (entry), predict.py, monitor.py, about.py, common.py
 models/      logistic_regression.pkl + model_info.json (final model), reference_profile.json
 data/        raw/ and processed/ (created by the scripts, not in git), sample/
 reports/     eda.ipynb (EDA), model_comparison.ipynb, summaries, model_report/ (PDF + charts)
