@@ -65,8 +65,8 @@ st.caption("Scores on the 134,461 calls of 2025. Balanced accuracy is the averag
 st.subheader("Limits")
 st.markdown(
     "- **The call type decides most of it.** About 93% of calls get the usual priority "
-    "for their call type, so the model mostly adds value on mixed call types "
-    "(for example Trespassing or Agency Assist).\n"
+    "for their call type. The hard cases are mixed call types (for example Trespassing or "
+    "Agency Assist), and the model gets those wrong more often.\n"
     "- **Priority 6 is almost never suggested.** It is about 0.2% of calls and looks like "
     "other priorities from the information available.\n"
     "- **It learns past practice.** If prioritization rules change, the model needs "
