@@ -160,10 +160,15 @@ with tab_file:
                 p = known["PredictedPriority"].astype(int)
                 review = known[y > p]
                 k1, k2, k3, k4 = st.columns(4)
-                k1.metric("Match the assigned priority", f"{(y == p).mean():.1%}")
-                k2.metric("Balanced accuracy", f"{balanced_accuracy_score(y, p):.3f}")
-                k3.metric("Assigned less urgent than suggested", f"{len(review):,}")
-                k4.metric("Of those, suggested priority 1", f"{(review['PredictedPriority'] == 1).sum():,}")
+                k1.metric("Matches", f"{(y == p).mean():.1%}",
+                          help="Share of calls where the suggestion equals the assigned priority.")
+                k2.metric("Balanced accuracy", f"{balanced_accuracy_score(y, p):.3f}",
+                          help="Average of the share right for each priority, so rare priorities "
+                               "count as much as common ones.")
+                k3.metric("To review", f"{len(review):,}",
+                          help="Calls whose assigned priority is less urgent than the suggestion.")
+                k4.metric("Of those, P1", f"{(review['PredictedPriority'] == 1).sum():,}",
+                          help="Calls to review where the suggestion is priority 1 (most urgent).")
                 st.subheader("Calls to review")
                 st.caption("Assigned priority is less urgent than the suggestion, most urgent suggestions first.")
                 show = ["OccurrenceDatetime", "InitialCaseType", "CallReceivedType", "Zone",
