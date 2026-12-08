@@ -1,0 +1,11 @@
+# App look (Streamlit reads this from the folder it is started in)
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f9"
+textColor = "#1d2532"
+font = "sans serif"
+
+[server]
+headless = true

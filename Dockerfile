@@ -6,6 +6,7 @@ WORKDIR /app
 COPY requirements-app.txt .
 RUN pip install --no-cache-dir -r requirements-app.txt
 
+COPY .streamlit/ .streamlit/
 COPY app/ app/
 COPY models/ models/
 COPY data/sample/categories.json data/sample/monitoring_2025.parquet data/sample/sample_calls_2024.csv data/sample/

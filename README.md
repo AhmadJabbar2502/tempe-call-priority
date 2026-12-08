@@ -21,21 +21,25 @@ python src/make_monitoring_sample.py     # 2025 calls the deployed dashboard shi
 ## Run the app (prediction + monitoring dashboard)
 
 ```bash
-streamlit run app/streamlit_app.py      # http://localhost:8501
+streamlit run app/streamlit_app.py      # from the repo root (uses .streamlit/config.toml); http://localhost:8501
 ```
 
-- **Predict priority**: enter one call (call type, how it came in, zone, date and time,
-  optionally the priority the call-taker assigned) or upload a CSV/Parquet of calls.
-  With a `Priority` column, it lists calls whose assigned priority is less urgent than
-  the suggestion, for review. Each suggestion shows how past calls of that type were
-  prioritized. A 1,000-call sample file can be downloaded or tried in one click.
-- **About**: what the app does, the data, the model's 2025 scores and its limits.
-- **Monitoring dashboard**: the model's 2025 test scores vs the baseline; calls per month
-  and predicted-priority mix for the built-in 2025 calls, `logs/predictions.csv` or an
-  uploaded file; data drift (checked from 500 calls on)
-  per input (PSI against `models/reference_profile.json`; 0.1 = watch, 0.25 = drift);
-  monthly accuracy, balanced accuracy and priority-1 recall when the assigned priority is
-  known; an alert when drift appears or balanced accuracy falls 0.05 below the test score.
+Three pages, in the left menu:
+
+- **About**: what the app does, the data, the model's 2025 scores next to the baseline, and its limits.
+- **Monitoring dashboard**: pick the calls to check: the built-in 2025 calls, calls entered in
+  this app (`logs/predictions.csv`, filled by the Predict page), or an uploaded file.
+  - Four cards: accuracy, balanced accuracy, priority-1 calls missed and calls ranked too low,
+    each vs the baseline on the same calls. They need 30 calls with an assigned priority;
+    until then they show the 2025 test results.
+  - Tabs: latest calls; data drift (PSI per input against `models/reference_profile.json`,
+    from 500 calls; 0.1 = watch, 0.25 = drift); monthly accuracy; recall by priority.
+  - A red alert when an input drifts or balanced accuracy falls 0.05 below the 2025 test
+    score (from 50 scored calls).
+- **Predict priority**: one call through a form (the suggestion, the chance of each priority,
+  and how past calls of that type were prioritized), or a CSV/Parquet file of calls; with a
+  `Priority` column it lists calls whose assigned priority is less urgent than the suggestion.
+  A 1,000-call sample file can be downloaded or tried in one click.
 
 ## Run it in Docker
 

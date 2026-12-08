@@ -19,6 +19,55 @@ DEMO_PATH = ROOT / "data" / "sample" / "monitoring_2025.parquet"  # src/make_mon
 
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
+# ---------------------------------------------------------------- look and feel
+BLUE, ORANGE, TEAL, GREY = "#257de0", "#f47230", "#1f9e89", "#9aa4b2"
+# 1 = most urgent ... 9 = least urgent
+PRIORITY_COLORS = {1: "#c8352e", 2: "#f47230", 3: "#e0a526", 4: "#257de0",
+                   5: "#1f9e89", 6: "#7d8794", 9: "#9aa4b2"}
+
+CSS = """
+<style>
+  .block-container { padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1180px; }
+  h1 { font-size: 2rem !important; font-weight: 700 !important; padding-bottom: .1rem !important; }
+  h2, h3 { font-weight: 650 !important; }
+  .page-sub { color: #5b6573; font-size: 1.02rem; line-height: 1.6; margin: .7rem 0 1.6rem 0; max-width: 820px; }
+  .section { font-size: 1.15rem; font-weight: 650; margin: 1.6rem 0 .2rem 0; }
+  .section-note { color: #5b6573; font-size: .9rem; margin-bottom: .6rem; }
+  [data-testid="stMetricValue"] { font-size: 1.7rem; }
+  [data-testid="stMetricLabel"] p { font-size: .85rem; color: #5b6573; }
+  [data-testid="stSidebarNav"] a span { font-size: .98rem; }
+  .side-brand { font-weight: 700; font-size: 1.05rem; margin-top: .6rem; }
+  .side-note { color: #5b6573; font-size: .85rem; margin-top: .2rem; }
+  .badge { display: inline-flex; align-items: center; justify-content: center;
+           width: 84px; height: 84px; border-radius: 18px; color: white;
+           font-size: 2.6rem; font-weight: 700; }
+  .card-title { font-weight: 650; margin-bottom: .25rem; }
+  .muted { color: #5b6573; font-size: .92rem; }
+</style>
+"""
+
+
+def apply_style():
+    st.markdown(CSS, unsafe_allow_html=True)
+
+
+def page_header(title: str, subtitle: str):
+    st.title(title)
+    st.markdown(f"<div class='page-sub'>{subtitle}</div>", unsafe_allow_html=True)
+
+
+def section(title: str, note: str = ""):
+    st.markdown(f"<div class='section'>{title}</div>", unsafe_allow_html=True)
+    if note:
+        st.markdown(f"<div class='section-note'>{note}</div>", unsafe_allow_html=True)
+
+
+def kpi(col, label, value, delta=None, help=None, delta_color="normal"):
+    """A metric in a bordered card. Fixed height so a row of cards lines up even when
+    only some of them have a change line."""
+    with col.container(border=True, height=128):
+        st.metric(label, value, delta, help=help, delta_color=delta_color)
+
 
 @st.cache_resource
 def load_model():
